@@ -1,0 +1,4 @@
+{
+    "terminal.integrated.stickyScroll.enabled": false,
+    "cmake.sourceDirectory": "C:/mpfs_LCD_Boot/mpfs-multiple-payload/middleware/lvgl"
+}
