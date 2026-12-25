@@ -1,0 +1,92 @@
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 1   DATE: 14:27:49 05-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 1 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+           2         1    N/A               Layout aborted  MPFS_DISCOVERY_KIT_timing_violations_max_r1_s2.rpt  MPFS_DISCOVERY_KIT_r1_s2
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 2   DATE: 15:05:12 05-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 3 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+           3         2    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r2_s3.rpt  MPFS_DISCOVERY_KIT_r2_s3
+           4         3    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r2_s4.rpt  MPFS_DISCOVERY_KIT_r2_s4
+           5         4    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r2_s5.rpt  MPFS_DISCOVERY_KIT_r2_s5
+           6         5    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r2_s6.rpt  MPFS_DISCOVERY_KIT_r2_s6
+           7         6    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r2_s7.rpt  MPFS_DISCOVERY_KIT_r2_s7
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 3   DATE: 15:13:26 05-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 8 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+           8         7    N/A                        1.556  MPFS_DISCOVERY_KIT_timing_violations_max_r3_s8.rpt  MPFS_DISCOVERY_KIT_r3_s8
+  The best result MPFS_DISCOVERY_KIT_r3_s8 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 4   DATE: 15:34:00 05-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 9 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+           9         8    N/A                        1.205  MPFS_DISCOVERY_KIT_timing_violations_max_r4_s9.rpt  MPFS_DISCOVERY_KIT_r4_s9
+  The best result MPFS_DISCOVERY_KIT_r4_s9 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 5   DATE: 16:35:45 05-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 10 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          10         9    N/A                        1.546  MPFS_DISCOVERY_KIT_timing_violations_max_r5_s10.rpt  MPFS_DISCOVERY_KIT_r5_s10
+  The best result MPFS_DISCOVERY_KIT_r5_s10 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 6   DATE: 10:18:34 06-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 11 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          11        10    N/A                        1.377  MPFS_DISCOVERY_KIT_timing_violations_max_r6_s11.rpt  MPFS_DISCOVERY_KIT_r6_s11
+  The best result MPFS_DISCOVERY_KIT_r6_s11 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 7   DATE: 13:01:24 06-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 12 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          12        11    N/A                        1.346  MPFS_DISCOVERY_KIT_timing_violations_max_r7_s12.rpt  MPFS_DISCOVERY_KIT_r7_s12
+  The best result MPFS_DISCOVERY_KIT_r7_s12 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 8   DATE: 14:17:17 06-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 13 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          13        12    N/A                        1.004  MPFS_DISCOVERY_KIT_timing_violations_max_r8_s13.rpt  MPFS_DISCOVERY_KIT_r8_s13
+  The best result MPFS_DISCOVERY_KIT_r8_s13 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 9   DATE: 14:54:42 06-Oct-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 14 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          14        13    N/A                        1.563  MPFS_DISCOVERY_KIT_timing_violations_max_r9_s14.rpt  MPFS_DISCOVERY_KIT_r9_s14
+  The best result MPFS_DISCOVERY_KIT_r9_s14 has been saved into the project.
+
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 10   DATE: 13:53:20 25-Dec-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 15 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          15        14    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r10_s15.rpt  MPFS_DISCOVERY_KIT_r10_s15
+          16        15    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r10_s16.rpt  MPFS_DISCOVERY_KIT_r10_s16
+          17        16    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r10_s17.rpt  MPFS_DISCOVERY_KIT_r10_s17
+          18        17    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r10_s18.rpt  MPFS_DISCOVERY_KIT_r10_s18
+          19        18    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r10_s19.rpt  MPFS_DISCOVERY_KIT_r10_s19

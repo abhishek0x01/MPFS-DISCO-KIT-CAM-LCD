@@ -1,0 +1,18 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Mon Oct  5 11:30:42 2026
+Project   :  C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY
+Component :  COREI2C_C0
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/Actel/DirectCore/COREI2C/7.2.101/rtl/vlog/core/corei2creal.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/COREI2C_C0/COREI2C_C0_0/rtl/vlog/core/corei2c.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/COREI2C_C0/COREI2C_C0.v
+
+Stimulus files for all Simulation tools:
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/Actel/DirectCore/COREI2C/7.2.101/rtl/vlog/test/user/i2c_spk.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/COREI2C_C0/COREI2C_C0_0/rtl/vlog/test/user/tb_user_corei2c.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/COREI2C_C0/COREI2C_C0_0/coreparameters.v
+

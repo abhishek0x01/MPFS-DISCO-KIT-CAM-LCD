@@ -1,0 +1,15 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Thu Dec 24 16:24:35 2026
+Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Component :  CORERESET_PF_C3
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/CORERESET_PF_C3/CORERESET_PF_C3_0_0/core/corereset_pf.v
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/CORERESET_PF_C3/CORERESET_PF_C3.v
+
+Stimulus files for all Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/CORERESET_PF_C3/CORERESET_PF_C3_0_0/test/corereset_pf_tb.v
+

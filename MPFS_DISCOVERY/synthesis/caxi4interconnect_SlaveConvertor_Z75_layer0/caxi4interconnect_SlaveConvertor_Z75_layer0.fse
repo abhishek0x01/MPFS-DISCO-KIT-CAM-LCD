@@ -1,0 +1,60 @@
+
+fsm_encoding {75183118320} sequential
+
+fsm_state_encoding {75183118320} IDLE {00}
+
+fsm_state_encoding {75183118320} NO_DAT {01}
+
+fsm_state_encoding {75183118320} TWO_DAT {10}
+
+fsm_state_encoding {75183118320} ONE_DAT {11}
+
+fsm_registers {75183118320} {currState[1]}  {currState[0]} 
+
+fsm_encoding {75183118321} sequential
+
+fsm_state_encoding {75183118321} IDLE {00}
+
+fsm_state_encoding {75183118321} NO_DAT {01}
+
+fsm_state_encoding {75183118321} TWO_DAT {10}
+
+fsm_state_encoding {75183118321} ONE_DAT {11}
+
+fsm_registers {75183118321} {currState[1]}  {currState[0]} 
+
+fsm_encoding {75183118322} sequential
+
+fsm_state_encoding {75183118322} IDLE {00}
+
+fsm_state_encoding {75183118322} NO_DAT {01}
+
+fsm_state_encoding {75183118322} TWO_DAT {10}
+
+fsm_state_encoding {75183118322} ONE_DAT {11}
+
+fsm_registers {75183118322} {currState[1]}  {currState[0]} 
+
+fsm_encoding {75183118348} sequential
+
+fsm_state_encoding {75183118348} IDLE {00}
+
+fsm_state_encoding {75183118348} NO_DAT {01}
+
+fsm_state_encoding {75183118348} TWO_DAT {10}
+
+fsm_state_encoding {75183118348} ONE_DAT {11}
+
+fsm_registers {75183118348} {currState[1]}  {currState[0]} 
+
+fsm_encoding {75183118348} sequential
+
+fsm_state_encoding {75183118348} IDLE {00}
+
+fsm_state_encoding {75183118348} NO_DAT {01}
+
+fsm_state_encoding {75183118348} TWO_DAT {10}
+
+fsm_state_encoding {75183118348} ONE_DAT {11}
+
+fsm_registers {75183118348} {currState[1]}  {currState[0]} 

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- *************************************************************************************
+FILE DESCRIPTION
+Max Top 5 critical clocks will be reported. For rest user needs to refer to Detailed report
+*******************************************************************************************-->
+<report_table display_priority="2" name="Timing Summary">
+<report_link name="Detailed report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\synlog\MPFS_DISCOVERY_KIT_fpga_mapper.srr</data>
+<title>START OF TIMING REPORT</title>
+</report_link>
+<row>
+<data tcl_name="clock_name">Clock Name</data>
+<data tcl_name="req_freq">Req Freq</data>
+<data tcl_name="est_freq">Est Freq</data>
+<data tcl_name="slack">Slack</data>
+</row>
+<row>
+<data>MPFS_DISCOVERY_KIT|REF_CLK_50MHz</data>
+<data>100.0 MHz</data>
+<data>NA</data>
+<data>NA</data>
+</row>
+<row>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>113.8 MHz</data>
+<data>1.209</data>
+</row>
+<row>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>NA</data>
+<data>NA</data>
+</row>
+<row>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>260.0 MHz</data>
+<data>6.154</data>
+</row>
+<row>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>91.2 MHz</data>
+<data>-0.964</data>
+</row>
+<row>
+<data>PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>207.8 MHz</data>
+<data>4.664</data>
+</row>
+<row>
+<data>PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>NA</data>
+<data>NA</data>
+</row>
+<row>
+<data>System</data>
+<data>100.0 MHz</data>
+<data>448.0 MHz</data>
+<data>7.768</data>
+</row>
+</report_table>

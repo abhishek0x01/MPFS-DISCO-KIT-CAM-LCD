@@ -1,0 +1,15 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Thu Dec 24 17:03:16 2026
+Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Component :  RGBtoYCbCr_C0
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microsemi/SolutionCore/RGBtoYCbCr/4.4.0/Encrypted/RGBtoYCbCr.vhd
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/RGBtoYCbCr_C0/RGBtoYCbCr_C0.vhd
+
+Stimulus files for all Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microsemi/SolutionCore/RGBtoYCbCr/4.4.0/Stimulus/RGBtoYCbCr_tb.vhd
+

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- *************************************************************************************
+FILE DESCRIPTION
+The file contains the job information from mapper to be displayed as part of the summary report.
+*******************************************************************************************-->
+<job_run_status name="Mapper">
+<report_link name="Detailed report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s.srr</data>
+<title></title>
+</report_link>
+<job_status>
+<data>Completed</data>
+</job_status>
+<job_info>
+<info name="Notes">
+<data>27</data>
+<report_link name="more">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s\report\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s_notes.txt</data>
+</report_link>
+</info>
+<info name="Warnings">
+<data>9</data>
+<report_link name="more">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s\report\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s_warnings.txt</data>
+</report_link>
+</info>
+<info name="Errors">
+<data>0</data>
+<report_link name="more">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s\report\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s_errors.txt</data>
+</report_link>
+</info>
+<info name="CPU Time">
+<data>0h:00m:05s</data>
+</info>
+<info name="Real Time">
+<data>0h:00m:05s</data>
+</info>
+<info name="Peak Memory">
+<data>285MB</data>
+</info>
+<info name="Date &amp; Time">
+<data type="timestamp">1798182321</data>
+</info>
+</job_info>
+</job_run_status>

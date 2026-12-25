@@ -1,0 +1,18 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Mon Oct  5 11:30:31 2026
+Project   :  C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY
+Component :  MSS_LSRAM
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/COREAXI4SRAM_0/rtl/vlog/core/CoreAXI4SRAM.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/COREAXI4SRAM_0/rtl/vlog/core/CoreAXI4SRAM_MAINCTRL.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/COREAXI4SRAM_0/rtl/vlog/core/CoreAXI4SRAM_MAINCTRL_RT.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/COREAXI4SRAM_0/rtl/vlog/core/CoreAXI4SRAM_MAINCTRL_ECC.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/COREAXI4SRAM_0/rtl/vlog/core/CoreAXI4SRAM_MAINCTRL_ECC_RT.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/COREAXI4SRAM_0/rtl/vlog/core/CoreAXI4SRAM_SLVIF.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/PF_TPSRAM_AHB_AXI_0/MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/MSS_LSRAM/MSS_LSRAM.v
+

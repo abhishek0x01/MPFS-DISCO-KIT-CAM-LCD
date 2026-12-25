@@ -1,0 +1,20 @@
+read_demux
+|read_mux|parameter g_ADDR_WIDTH 32;|
+request_scheduler
+write_demux
+|write_mux|parameter g_ADDR_WIDTH 32;,parameter g_DATA_WIDTH 512;|
+Bayer_Interpolation_C2
+data_packer
+data_packer_SDI_TX
+DDR_write_controller
+|Register_Config|parameter G_REGISTER_WIDTH 1;|
+RGBtoYCbCr_C0
+|video_fifo|parameter g_HALF_EMPTY_THRESHOLD 800;,parameter g_INPUT_VIDEO_DATA_BIT_WIDTH 512;,parameter g_VIDEO_FIFO_AWIDTH 10;|
+work.HS_IO_CLK
+work.ICB_CLKDIVDELAY
+work.IOD
+work.LANECTRL
+work.PLL
+work.INIT
+work.DRI
+work.MSS

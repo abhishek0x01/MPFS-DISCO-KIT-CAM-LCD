@@ -1,0 +1,919 @@
+Timing Violation Report Max Delay Analysis
+
+SmartTime Version 2025.2
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+Date: Tue Oct  6 10:25:53 2026
+
+
+Design: MPFS_DISCOVERY_KIT
+Family: PolarFireSoC
+Die: MPFS095T
+Package: FCSG325
+Temperature Range: 0 - 100 C
+Voltage Range: 0.97 - 1.03 V
+Speed Grade: -1
+Design State: Post-Layout
+Data source: Production
+Multi Corner Report Operating Conditions: slow_lv_lt,fast_hv_lt,slow_lv_ht
+
+
+Path 1
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R4C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.174
+  Slack (ns):              1.377
+  Arrival (ns):           12.448
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R13C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.152
+  Slack (ns):              1.417
+  Arrival (ns):           12.408
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R20C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.151
+  Slack (ns):              1.418
+  Arrival (ns):           12.407
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R30C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.120
+  Slack (ns):              1.424
+  Arrival (ns):           12.401
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R31C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.123
+  Slack (ns):              1.426
+  Arrival (ns):           12.399
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 6
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R27C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.120
+  Slack (ns):              1.430
+  Arrival (ns):           12.395
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 7
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R5C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.127
+  Slack (ns):              1.432
+  Arrival (ns):           12.393
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 8
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R34C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.103
+  Slack (ns):              1.441
+  Arrival (ns):           12.384
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 9
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R0C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.112
+  Slack (ns):              1.444
+  Arrival (ns):           12.381
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 10
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R7C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.090
+  Slack (ns):              1.459
+  Arrival (ns):           12.366
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 11
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R6C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.096
+  Slack (ns):              1.462
+  Arrival (ns):           12.363
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 12
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R29C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.081
+  Slack (ns):              1.468
+  Arrival (ns):           12.357
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 13
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R14C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.075
+  Slack (ns):              1.474
+  Arrival (ns):           12.351
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 14
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R19C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.102
+  Slack (ns):              1.477
+  Arrival (ns):           12.348
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 15
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R42C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.089
+  Slack (ns):              1.478
+  Arrival (ns):           12.365
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 16
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R39C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.060
+  Slack (ns):              1.483
+  Arrival (ns):           12.342
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 17
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R41C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.036
+  Slack (ns):              1.508
+  Arrival (ns):           12.317
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 18
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R35C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.033
+  Slack (ns):              1.513
+  Arrival (ns):           12.312
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 19
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R19C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              6.082
+  Slack (ns):              1.525
+  Arrival (ns):           12.330
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 20
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R32C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.016
+  Slack (ns):              1.528
+  Arrival (ns):           12.297
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 21
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R0C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              6.041
+  Slack (ns):              1.531
+  Arrival (ns):           12.312
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 22
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R0C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.035
+  Slack (ns):              1.537
+  Arrival (ns):           12.306
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 23
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R36C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.008
+  Slack (ns):              1.541
+  Arrival (ns):           12.284
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 24
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R37C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.997
+  Slack (ns):              1.545
+  Arrival (ns):           12.280
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 25
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R24C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.010
+  Slack (ns):              1.548
+  Arrival (ns):           12.277
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 26
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R12C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              6.044
+  Slack (ns):              1.551
+  Arrival (ns):           12.292
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 27
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R22C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.018
+  Slack (ns):              1.553
+  Arrival (ns):           12.272
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 28
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R12C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.999
+  Slack (ns):              1.555
+  Arrival (ns):           12.270
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 29
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R38C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.986
+  Slack (ns):              1.556
+  Arrival (ns):           12.269
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 30
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R40C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.977
+  Slack (ns):              1.560
+  Arrival (ns):           12.265
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 31
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              6.010
+  Slack (ns):              1.562
+  Arrival (ns):           12.263
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 32
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R2C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              6.023
+  Slack (ns):              1.563
+  Arrival (ns):           12.280
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 33
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R6C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              6.009
+  Slack (ns):              1.569
+  Arrival (ns):           12.274
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 34
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R26C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.972
+  Slack (ns):              1.571
+  Arrival (ns):           12.254
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 35
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R7C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              6.015
+  Slack (ns):              1.573
+  Arrival (ns):           12.270
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 36
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R11C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.996
+  Slack (ns):              1.578
+  Arrival (ns):           12.265
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 37
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R48C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.997
+  Slack (ns):              1.579
+  Arrival (ns):           12.264
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 38
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R49C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.986
+  Slack (ns):              1.581
+  Arrival (ns):           12.244
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 39
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R13C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.995
+  Slack (ns):              1.583
+  Arrival (ns):           12.260
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 40
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R28C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.966
+  Slack (ns):              1.586
+  Arrival (ns):           12.239
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 41
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R21C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.983
+  Slack (ns):              1.586
+  Arrival (ns):           12.239
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 42
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R33C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.956
+  Slack (ns):              1.587
+  Arrival (ns):           12.238
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 43
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R25C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.981
+  Slack (ns):              1.591
+  Arrival (ns):           12.252
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 44
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R15C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.993
+  Slack (ns):              1.592
+  Arrival (ns):           12.251
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 45
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R24C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.979
+  Slack (ns):              1.593
+  Arrival (ns):           12.250
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 46
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R20C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.998
+  Slack (ns):              1.596
+  Arrival (ns):           12.259
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 47
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R3C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.949
+  Slack (ns):              1.603
+  Arrival (ns):           12.222
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 48
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R13C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.971
+  Slack (ns):              1.607
+  Arrival (ns):           12.236
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 49
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R23C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.947
+  Slack (ns):              1.609
+  Arrival (ns):           12.216
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 50
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R55C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.955
+  Slack (ns):              1.613
+  Arrival (ns):           12.212
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 51
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R17C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.950
+  Slack (ns):              1.615
+  Arrival (ns):           12.210
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 52
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R7C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.972
+  Slack (ns):              1.616
+  Arrival (ns):           12.227
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 53
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R4C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.963
+  Slack (ns):              1.619
+  Arrival (ns):           12.224
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 54
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R23C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.969
+  Slack (ns):              1.619
+  Arrival (ns):           12.236
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 55
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R1C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.935
+  Slack (ns):              1.619
+  Arrival (ns):           12.206
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 56
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R22C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.964
+  Slack (ns):              1.632
+  Arrival (ns):           12.223
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 57
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R15C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[0]:D
+  Delay (ns):              5.946
+  Slack (ns):              1.638
+  Arrival (ns):           12.204
+  Required (ns):          13.842
+  Operating Conditions: slow_lv_ht
+
+Path 58
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R51C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.925
+  Slack (ns):              1.641
+  Arrival (ns):           12.184
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 59
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R26C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.927
+  Slack (ns):              1.641
+  Arrival (ns):           12.202
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 60
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R5C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.922
+  Slack (ns):              1.650
+  Arrival (ns):           12.193
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 61
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R16C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.914
+  Slack (ns):              1.656
+  Arrival (ns):           12.169
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 62
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R11C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.918
+  Slack (ns):              1.656
+  Arrival (ns):           12.187
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 63
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R8C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.916
+  Slack (ns):              1.660
+  Arrival (ns):           12.165
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 64
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R13C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[4]:D
+  Delay (ns):              5.946
+  Slack (ns):              1.660
+  Arrival (ns):           12.211
+  Required (ns):          13.871
+  Operating Conditions: slow_lv_ht
+
+Path 65
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R1C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.919
+  Slack (ns):              1.661
+  Arrival (ns):           12.182
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 66
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R2C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.924
+  Slack (ns):              1.662
+  Arrival (ns):           12.181
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 67
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R10C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.898
+  Slack (ns):              1.663
+  Arrival (ns):           12.162
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 68
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R11C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.894
+  Slack (ns):              1.665
+  Arrival (ns):           12.160
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 69
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R1C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.912
+  Slack (ns):              1.668
+  Arrival (ns):           12.175
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 70
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R53C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.888
+  Slack (ns):              1.669
+  Arrival (ns):           12.156
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 71
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R20C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[0]:D
+  Delay (ns):              5.899
+  Slack (ns):              1.669
+  Arrival (ns):           12.155
+  Required (ns):          13.824
+  Operating Conditions: slow_lv_ht
+
+Path 72
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R10C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.910
+  Slack (ns):              1.670
+  Arrival (ns):           12.173
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 73
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R23C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.913
+  Slack (ns):              1.675
+  Arrival (ns):           12.180
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 74
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R2C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.893
+  Slack (ns):              1.678
+  Arrival (ns):           12.147
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 75
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R4C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.899
+  Slack (ns):              1.683
+  Arrival (ns):           12.160
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 76
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R56C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.880
+  Slack (ns):              1.684
+  Arrival (ns):           12.141
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 77
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R55C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[7]:D
+  Delay (ns):              5.903
+  Slack (ns):              1.688
+  Arrival (ns):           12.154
+  Required (ns):          13.842
+  Operating Conditions: slow_lv_ht
+
+Path 78
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R25C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.887
+  Slack (ns):              1.690
+  Arrival (ns):           12.135
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 79
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R19C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.910
+  Slack (ns):              1.697
+  Arrival (ns):           12.158
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 80
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R58C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.876
+  Slack (ns):              1.698
+  Arrival (ns):           12.145
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 81
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R22C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.891
+  Slack (ns):              1.705
+  Arrival (ns):           12.150
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 82
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R8C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.870
+  Slack (ns):              1.709
+  Arrival (ns):           12.134
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 83
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R47C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.851
+  Slack (ns):              1.709
+  Arrival (ns):           12.116
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 84
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R3C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.876
+  Slack (ns):              1.711
+  Arrival (ns):           12.132
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 85
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[0]:D
+  Delay (ns):              5.855
+  Slack (ns):              1.716
+  Arrival (ns):           12.108
+  Required (ns):          13.824
+  Operating Conditions: slow_lv_ht
+
+Path 86
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R16C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.866
+  Slack (ns):              1.720
+  Arrival (ns):           12.135
+  Required (ns):          13.855
+  Operating Conditions: slow_lv_ht
+
+Path 87
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R14C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.863
+  Slack (ns):              1.721
+  Arrival (ns):           12.122
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 88
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R3C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.857
+  Slack (ns):              1.730
+  Arrival (ns):           12.113
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 89
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R24C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.841
+  Slack (ns):              1.731
+  Arrival (ns):           12.112
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 90
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R23C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[4]:D
+  Delay (ns):              5.870
+  Slack (ns):              1.734
+  Arrival (ns):           12.137
+  Required (ns):          13.871
+  Operating Conditions: slow_lv_ht
+
+Path 91
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R52C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.840
+  Slack (ns):              1.735
+  Arrival (ns):           12.108
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 92
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R45C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.814
+  Slack (ns):              1.737
+  Arrival (ns):           12.088
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 93
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R9C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.850
+  Slack (ns):              1.741
+  Arrival (ns):           12.102
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 94
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R4C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[0]:D
+  Delay (ns):              5.840
+  Slack (ns):              1.741
+  Arrival (ns):           12.101
+  Required (ns):          13.842
+  Operating Conditions: slow_lv_ht
+
+Path 95
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R19C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[4]:D
+  Delay (ns):              5.882
+  Slack (ns):              1.741
+  Arrival (ns):           12.130
+  Required (ns):          13.871
+  Operating Conditions: slow_lv_ht
+
+Path 96
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R9C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.811
+  Slack (ns):              1.743
+  Arrival (ns):           12.082
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+
+Path 97
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R15C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[4]:D
+  Delay (ns):              5.868
+  Slack (ns):              1.745
+  Arrival (ns):           12.126
+  Required (ns):          13.871
+  Operating Conditions: slow_lv_ht
+
+Path 98
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R15C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[1]:D
+  Delay (ns):              5.839
+  Slack (ns):              1.746
+  Arrival (ns):           12.097
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 99
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R25C1/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.825
+  Slack (ns):              1.747
+  Arrival (ns):           12.096
+  Required (ns):          13.843
+  Operating Conditions: slow_lv_ht
+
+Path 100
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[2]:D
+  Delay (ns):              5.825
+  Slack (ns):              1.747
+  Arrival (ns):           12.078
+  Required (ns):          13.825
+  Operating Conditions: slow_lv_ht
+

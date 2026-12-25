@@ -1,0 +1,88 @@
+{
+"Synplify Pro (R) Job Log" : {
+	"Date" : "12:36:00    25-Dec-2026",
+	"Working Directory" : "C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/synthesis",
+	"Install" : "C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Synplify_Pro"
+},
+"synthesis" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "12:31:25",
+   "Runtime" : "04m:35s",
+   "Executable Run Time" : "04m:33s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "12:31:25",
+      "Runtime" : "04m:35s",
+      "Executable Run Time" : "04m:33s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:31:25",
+         "Runtime" : "02m:52s",
+         "Executable Run Time" : "02m:50s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "12:31:25",
+            "Runtime" : "02m:26s",
+            "Executable Run Time" : "02m:25s",
+            "compiler" : {
+               "executable" : "bin64/c_hdl.exe",
+               "Run Directory" : "C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:31:25",
+               "Run Time" : "02m:23s",
+               "Exe Run Time" : "02m:22s",
+               "max_parallel_jobs" : "4",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin64/syn_nfilter.exe",
+               "Run Directory" : "C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Run Success" : "yes",
+               "Run Start Time" : "12:33:48",
+               "Run Time" : "03s",
+               "Exe Run Time" : "03s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "1",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:33:51",
+            "Run Time" : "26s",
+            "Exe Run Time" : "25s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "12:34:17",
+         "Runtime" : "01m:43s",
+         "Executable Run Time" : "01m:43s",
+         "fpga_mapper" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "1",
+            "Run Success" : "yes",
+            "Run Start Time" : "12:34:17",
+            "Run Time" : "01m:43s",
+            "Exe Run Time" : "01m:43s",
+            "max_parallel_jobs" : "4",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+}
+}

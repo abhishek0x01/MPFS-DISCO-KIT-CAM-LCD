@@ -1,0 +1,16 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Thu Dec 24 16:13:36 2026
+Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Component :  Bayer_Interpolation_C2
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microsemi/SolutionCore/Bayer_Interpolation/4.7.0/RTL/Bayer_Interpolation.vhd
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/Bayer_Interpolation_C2/Bayer_Interpolation_C2.vhd
+
+Stimulus files for all Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microsemi/SolutionCore/Bayer_Interpolation/4.7.0/Stimulus/Bayer_Interpolation_tb.v
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microsemi/SolutionCore/Bayer_Interpolation/4.7.0/Stimulus/CFA_in.txt
+

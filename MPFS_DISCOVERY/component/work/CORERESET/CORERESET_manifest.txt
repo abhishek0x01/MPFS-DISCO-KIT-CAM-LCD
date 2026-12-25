@@ -1,0 +1,15 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Mon Oct  5 11:29:52 2026
+Project   :  C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY
+Component :  CORERESET
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/CORERESET/CORERESET_0/core/corereset_pf.v
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/CORERESET/CORERESET.v
+
+Stimulus files for all Simulation tools:
+    C:/Microchip/FPGAs/DISCO_KIT/polarfire-soc-discovery-kit-reference-design-main/MPFS_DISCOVERY/component/work/CORERESET/CORERESET_0/test/corereset_pf_tb.v
+

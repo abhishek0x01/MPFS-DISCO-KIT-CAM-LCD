@@ -1,0 +1,425 @@
+@N: CD231 :"C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Synplify_Pro\lib\vhd2008\std1164.vhd":889:16:889:17|Using onehot encoding for type mvl9plus. For example, enumeration 'U' is mapped to "1000000000".
+@N: Setting default value for generic g_video_fifo_awidth to 10;
+@N: Setting default value for generic g_input_video_data_bit_width to 512;
+@N: Setting default value for generic g_half_empty_threshold to 800;
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":27:7:27:16|Synthesizing work.video_fifo.video_fifo.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":123:7:123:7|Signal i is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":124:7:124:7|Signal j is undriven. Either assign the signal a value or remove the signal declaration.
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\ram2port.vhd":27:7:27:14|Synthesizing work.ram2port.ram2port.
+Post processing for work.ram2port.ram2port
+Running optimization stage 1 on ram2port .......
+@N: CL134 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\ram2port.vhd":68:13:68:15|Found RAM ram, depth=1024, width=512
+Finished optimization stage 1 on ram2port (CPU Time 0h:00m:00s, Memory Used current: 162MB peak: 163MB)
+Post processing for work.video_fifo.video_fifo
+Running optimization stage 1 on work_video_fifo_video_fifo_10_512_800_1_g_VIDEO_FIFO_AWIDTHg_INPUT_VIDEO_DATA_BIT_WIDTHg_HALF_EMPTY_THRESHOLD .......
+@W: CL265 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":376:2:376:3|Removing unused bit 10 of wdata_count_2(10 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CL265 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":272:2:272:3|Removing unused bit 10 of rdata_count_2(10 downto 0). Either assign all bits or reduce the width of the signal.
+@W: CL260 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":223:2:223:3|Pruning register bit 10 of rptr(10 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@W: CL260 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd":323:2:323:3|Pruning register bit 10 of wptr(10 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+Finished optimization stage 1 on work_video_fifo_video_fifo_10_512_800_1_g_VIDEO_FIFO_AWIDTHg_INPUT_VIDEO_DATA_BIT_WIDTHg_HALF_EMPTY_THRESHOLD (CPU Time 0h:00m:00s, Memory Used current: 163MB peak: 164MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\RGBtoYCbCr_C0\RGBtoYCbCr_C0.vhd":31:7:31:19|Synthesizing work.rgbtoycbcr_c0.rtl.
+Post processing for work.rgb2ycbcr.rtl
+Running optimization stage 1 on RGB2YCbCr .......
+Finished optimization stage 1 on RGB2YCbCr (CPU Time 0h:00m:00s, Memory Used current: 164MB peak: 165MB)
+Post processing for work.rgbtoycbcr.rtl
+Running optimization stage 1 on RGBtoYCbCr .......
+Finished optimization stage 1 on RGBtoYCbCr (CPU Time 0h:00m:00s, Memory Used current: 164MB peak: 165MB)
+Post processing for work.rgbtoycbcr_c0.rtl
+Running optimization stage 1 on RGBtoYCbCr_C0 .......
+Finished optimization stage 1 on RGBtoYCbCr_C0 (CPU Time 0h:00m:00s, Memory Used current: 164MB peak: 165MB)
+@N: Setting default value for generic g_register_width to 1;
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\register_config.vhd":26:7:26:21|Synthesizing work.register_config.register_config.
+Post processing for work.register_config.register_config
+Running optimization stage 1 on work_register_config_register_config_1_1_G_REGISTER_WIDTH .......
+Finished optimization stage 1 on work_register_config_register_config_1_1_G_REGISTER_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 164MB peak: 165MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":27:7:27:26|Synthesizing work.ddr_write_controller.ddr_write_controller.
+@N: CD233 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":97:23:97:24|Using sequential encoding for type fsm_state.
+@N: CD604 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":230:24:230:37|OTHERS clause is not synthesized.
+Post processing for work.ddr_write_controller.ddr_write_controller
+Running optimization stage 1 on DDR_write_controller .......
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_count_max(12) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_count_max(13) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_count_max(14) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_count_max(15) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL279 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Pruning register bits 15 to 12 of s_count_max(15 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on DDR_write_controller (CPU Time 0h:00m:00s, Memory Used current: 165MB peak: 166MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer_SDI_TX.vhd":26:7:26:24|Synthesizing work.data_packer_sdi_tx.data_packer_sdi_tx_arch.
+Post processing for work.data_packer_sdi_tx.data_packer_sdi_tx_arch
+Running optimization stage 1 on data_packer_SDI_TX .......
+@W: CL169 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer_SDI_TX.vhd":232:12:232:13|Pruning unused register s_counter_3(3 downto 0). Make sure that there are no unused intermediate registers.
+Finished optimization stage 1 on data_packer_SDI_TX (CPU Time 0h:00m:00s, Memory Used current: 165MB peak: 166MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer.vhd":26:7:26:17|Synthesizing work.data_packer.data_packer_arch.
+Post processing for work.data_packer.data_packer_arch
+Running optimization stage 1 on data_packer .......
+@W: CL169 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer.vhd":204:2:204:3|Pruning unused register s_v_count_3(15 downto 0). Make sure that there are no unused intermediate registers.
+@W: CL169 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer.vhd":157:2:157:3|Pruning unused register eof_dly5_2. Make sure that there are no unused intermediate registers.
+@W: CL169 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer.vhd":157:2:157:3|Pruning unused register eof_dly4_2. Make sure that there are no unused intermediate registers.
+Finished optimization stage 1 on data_packer (CPU Time 0h:00m:00s, Memory Used current: 166MB peak: 167MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd":32:7:32:28|Synthesizing work.bayer_interpolation_c2.rtl.
+@W: CD276 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":176:4:176:9|Map for port data_o of component bayer_interpolation not found
+@W: CD730 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd":227:0:227:23|Component declaration has 67 ports but entity declares 68 ports
+@W: CD326 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd":227:0:227:23|Port data_o of entity work.bayer_interpolation is unconnected. If a port needs to remain unconnected, use the keyword open.
+@W: CD326 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd":227:0:227:23|Port tdata_o of entity work.bayer_interpolation is unconnected. If a port needs to remain unconnected, use the keyword open.
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":24:7:24:25|Synthesizing work.bayer_interpolation.rtl.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":321:9:321:17|Signal s_eof_slv is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":322:9:322:18|Signal s_eof_mstr is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":323:9:323:28|Signal s_bayer_format_axi4l is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":324:9:324:18|Signal s_data_slv is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":325:9:325:20|Signal s_dvalid_slv is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":326:9:326:21|Signal s_dvalid_mstr is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":327:9:327:21|Signal s_bayer_red_o is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":328:9:328:23|Signal s_bayer_green_o is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":329:9:329:22|Signal s_bayer_blue_o is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":333:9:333:17|Signal s_red_axi is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":334:9:334:19|Signal s_green_axi is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":335:9:335:18|Signal s_blue_axi is undriven. Either assign the signal a value or remove the signal declaration.
+@W: CD638 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":337:9:337:20|Signal s_data_o_axi is undriven. Either assign the signal a value or remove the signal declaration.
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":686:7:686:18|Synthesizing work.bayer_native.bayer_native_arch.
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":2412:7:2412:28|Synthesizing work.bayer_interpolation_4k.bayer_interpolation_4k.
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4372:7:4372:26|Synthesizing work.ramdualport_bayer_4k.rtl.
+Post processing for work.ramdualport_bayer_4k.rtl
+Running optimization stage 1 on ramDualPort_bayer_4k .......
+@N: CL134 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4395:9:4395:11|Found RAM ram, depth=2048, width=32
+Finished optimization stage 1 on ramDualPort_bayer_4k (CPU Time 0h:00m:00s, Memory Used current: 166MB peak: 167MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3004:7:3004:21|Synthesizing work.bayer_filter_4k.bayer_filter.
+Post processing for work.bayer_filter_4k.bayer_filter
+Running optimization stage 1 on BAYER_FILTER_4k .......
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_b_18(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_g_17(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_r_23(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 167MB peak: 169MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3004:7:3004:21|Synthesizing work.bayer_filter_4k.bayer_filter.
+Post processing for work.bayer_filter_4k.bayer_filter
+Running optimization stage 1 on BAYER_FILTER_4k .......
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_b_18(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_g_17(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_r_23(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 168MB peak: 169MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3004:7:3004:21|Synthesizing work.bayer_filter_4k.bayer_filter.
+Post processing for work.bayer_filter_4k.bayer_filter
+Running optimization stage 1 on BAYER_FILTER_4k .......
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_b_18(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_g_17(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_r_23(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 169MB peak: 170MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3004:7:3004:21|Synthesizing work.bayer_filter_4k.bayer_filter.
+Post processing for work.bayer_filter_4k.bayer_filter
+Running optimization stage 1 on BAYER_FILTER_4k .......
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_b_18(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_g_17(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_r_23(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 171MB peak: 175MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3598:7:3598:19|Synthesizing work.read_lsram_4k.read_lsram.
+@N: CD231 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3791:17:3791:18|Using onehot encoding for type fsm_state. For example, enumeration idle is mapped to "10000".
+@N: CD233 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3798:18:3798:19|Using sequential encoding for type read_state.
+@N: CD364 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4120:8:4120:21|Removing redundant assignment.
+@N: CD604 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4217:8:4217:21|OTHERS clause is not synthesized.
+@N: CD604 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4301:8:4301:21|OTHERS clause is not synthesized.
+Post processing for work.read_lsram_4k.read_lsram
+Running optimization stage 1 on READ_LSRAM_4k .......
+@A: CL282 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4072:4:4072:5|Feedback mux created for signal s_data_valid_o_dly3. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+Finished optimization stage 1 on READ_LSRAM_4k (CPU Time 0h:00m:00s, Memory Used current: 172MB peak: 175MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3337:7:3337:20|Synthesizing work.write_lsram_4k.write_lsram.
+@N: CD364 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3555:8:3555:20|Removing redundant assignment.
+Post processing for work.write_lsram_4k.write_lsram
+Running optimization stage 1 on WRITE_LSRAM_4k .......
+Finished optimization stage 1 on WRITE_LSRAM_4k (CPU Time 0h:00m:00s, Memory Used current: 172MB peak: 175MB)
+Post processing for work.bayer_interpolation_4k.bayer_interpolation_4k
+Running optimization stage 1 on Bayer_Interpolation_4k .......
+Finished optimization stage 1 on Bayer_Interpolation_4k (CPU Time 0h:00m:00s, Memory Used current: 172MB peak: 175MB)
+Post processing for work.bayer_native.bayer_native_arch
+Running optimization stage 1 on Bayer_Native .......
+Finished optimization stage 1 on Bayer_Native (CPU Time 0h:00m:00s, Memory Used current: 172MB peak: 175MB)
+Post processing for work.bayer_interpolation.rtl
+Running optimization stage 1 on Bayer_Interpolation .......
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":191:4:191:11|Signal TVALID_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":189:4:189:10|Signal TLAST_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":187:4:187:10|Signal TKEEP_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":185:4:185:10|Signal TSTRB_O is floating; a simulation mismatch is possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 0 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 1 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 2 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 3 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 4 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 5 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 6 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 7 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 8 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 9 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 10 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 11 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 12 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 13 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 14 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 15 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 16 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 17 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 18 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 19 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 20 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 21 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 22 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 23 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 24 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 25 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 26 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 27 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 28 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 29 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 30 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 31 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 32 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 33 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 34 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 35 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 36 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 37 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 38 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 39 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 40 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 41 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 42 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 43 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 44 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 45 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 46 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 47 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 48 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 49 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 50 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 51 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 52 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 53 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 54 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 55 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 56 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 57 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 58 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 59 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 60 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 61 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 62 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 63 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 64 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 65 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 66 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 67 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 68 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 69 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 70 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 71 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 72 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 73 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 74 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 75 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 76 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 77 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 78 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 79 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 80 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 81 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 82 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 83 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 84 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 85 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 86 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 87 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 88 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 89 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 90 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 91 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 92 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 93 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 94 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":183:4:183:10|Bit 95 of signal TDATA_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":181:4:181:10|Bit 0 of signal TUSER_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":181:4:181:10|Bit 1 of signal TUSER_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":181:4:181:10|Bit 2 of signal TUSER_O is floating -- simulation mismatch possible.
+@W: CL252 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":181:4:181:10|Bit 3 of signal TUSER_O is floating -- simulation mismatch possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":176:4:176:9|Signal DATA_O is floating; a simulation mismatch is possible.
+
+Only the first 100 messages of id 'CL252' are reported. To see all messages use 'report_messages -log C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\synlog\MPFS_DISCOVERY_KIT_compiler.srr -id CL252' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {CL252} -count unlimited' in the Tcl shell.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":146:4:146:14|Signal AXI_RLAST_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":142:4:142:14|Signal AXI_RUSER_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":138:4:138:14|Signal AXI_BUSER_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":112:4:112:15|Signal AXI_RVALID_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":102:4:102:16|Signal AXI_ARREADY_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":94:4:94:15|Signal AXI_BVALID_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":90:4:90:15|Signal AXI_WREADY_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":78:4:78:16|Signal AXI_AWREADY_O is floating; a simulation mismatch is possible.
+@W: CL240 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":57:4:57:11|Signal TREADY_O is floating; a simulation mismatch is possible.
+Finished optimization stage 1 on Bayer_Interpolation (CPU Time 0h:00m:00s, Memory Used current: 172MB peak: 175MB)
+Post processing for work.bayer_interpolation_c2.rtl
+Running optimization stage 1 on Bayer_Interpolation_C2 .......
+Finished optimization stage 1 on Bayer_Interpolation_C2 (CPU Time 0h:00m:00s, Memory Used current: 172MB peak: 175MB)
+@N: Setting default value for generic g_data_width to 512;
+@N: Setting default value for generic g_addr_width to 32;
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_mux.vhd":26:7:26:15|Synthesizing work.write_mux.write_mux.
+Post processing for work.write_mux.write_mux
+Running optimization stage 1 on work_write_mux_write_mux_512_32_8_1_g_DATA_WIDTHg_ADDR_WIDTH .......
+Finished optimization stage 1 on work_write_mux_write_mux_512_32_8_1_g_DATA_WIDTHg_ADDR_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_demux.vhd":26:7:26:17|Synthesizing work.write_demux.write_demux.
+Post processing for work.write_demux.write_demux
+Running optimization stage 1 on write_demux .......
+Finished optimization stage 1 on write_demux (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd":26:7:26:23|Synthesizing work.request_scheduler.request_scheduler.
+@N: CD231 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd":75:25:75:26|Using onehot encoding for type scheduler_states. For example, enumeration idle is mapped to "100000".
+@N: CD604 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd":337:20:337:33|OTHERS clause is not synthesized.
+Post processing for work.request_scheduler.request_scheduler
+Running optimization stage 1 on request_scheduler .......
+Finished optimization stage 1 on request_scheduler (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+@N: Setting default value for generic g_addr_width to 32;
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_mux.vhd":26:7:26:14|Synthesizing work.read_mux.read_mux.
+Post processing for work.read_mux.read_mux
+Running optimization stage 1 on work_read_mux_read_mux_32_8_1_g_ADDR_WIDTH .......
+Finished optimization stage 1 on work_read_mux_read_mux_32_8_1_g_ADDR_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+@N: CD630 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_demux.vhd":26:7:26:16|Synthesizing work.read_demux.read_demux.
+Post processing for work.read_demux.read_demux
+Running optimization stage 1 on read_demux .......
+Finished optimization stage 1 on read_demux (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+Running optimization stage 2 on read_demux .......
+Finished optimization stage 2 on read_demux (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+Running optimization stage 2 on work_read_mux_read_mux_32_8_1_g_ADDR_WIDTH .......
+Finished optimization stage 2 on work_read_mux_read_mux_32_8_1_g_ADDR_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 176MB peak: 255MB)
+Running optimization stage 2 on request_scheduler .......
+@N: CL201 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd":253:12:253:13|Trying to extract state machine for register s_state.
+Extracted state machine for register s_state
+State machine has 6 reachable states with original encodings of:
+   000001
+   000010
+   000100
+   001000
+   010000
+   100000
+Finished optimization stage 2 on request_scheduler (CPU Time 0h:00m:00s, Memory Used current: 173MB peak: 255MB)
+Running optimization stage 2 on write_demux .......
+Finished optimization stage 2 on write_demux (CPU Time 0h:00m:00s, Memory Used current: 173MB peak: 255MB)
+Running optimization stage 2 on work_write_mux_write_mux_512_32_8_1_g_DATA_WIDTHg_ADDR_WIDTH .......
+Finished optimization stage 2 on work_write_mux_write_mux_512_32_8_1_g_DATA_WIDTHg_ADDR_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 184MB peak: 264MB)
+Running optimization stage 2 on WRITE_LSRAM_4k_16 .......
+@N: CL162 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3545:4:3545:5|Found a potential sequential shift s_ram_counter with address depth of 2 words and data bit width of 1.
+Finished optimization stage 2 on WRITE_LSRAM_4k_16 (CPU Time 0h:00m:00s, Memory Used current: 184MB peak: 264MB)
+Running optimization stage 2 on READ_LSRAM_4k_8_16 .......
+@N: CL135 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4072:4:4072:5|Found sequential shift s_v_counter_dly3 with address depth of 3 words and data bit width of 16.
+@N: CL135 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4072:4:4072:5|Found sequential shift s_h_counter_dly3 with address depth of 3 words and data bit width of 16.
+@N: CL201 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4235:4:4235:5|Trying to extract state machine for register s_state.
+Extracted state machine for register s_state
+State machine has 5 reachable states with original encodings of:
+   00001
+   00010
+   00100
+   01000
+   10000
+@N: CL201 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4157:4:4157:5|Trying to extract state machine for register s_r_state.
+Extracted state machine for register s_r_state
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   10
+@N: CL162 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":4110:4:4110:5|Found a potential sequential shift s_mod3_counter with address depth of 2 words and data bit width of 1.
+Finished optimization stage 2 on READ_LSRAM_4k_8_16 (CPU Time 0h:00m:00s, Memory Used current: 178MB peak: 264MB)
+Running optimization stage 2 on BAYER_FILTER_4k_8_0 .......
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3034:4:3034:10|Input H_MAX_I is unused.
+Finished optimization stage 2 on BAYER_FILTER_4k_8_0 (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Running optimization stage 2 on BAYER_FILTER_4k_8_1 .......
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3028:4:3028:7|Input HC_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3034:4:3034:10|Input H_MAX_I is unused.
+Finished optimization stage 2 on BAYER_FILTER_4k_8_1 (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Running optimization stage 2 on BAYER_FILTER_4k_8_2 .......
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3028:4:3028:7|Input HC_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3034:4:3034:10|Input H_MAX_I is unused.
+Finished optimization stage 2 on BAYER_FILTER_4k_8_2 (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Running optimization stage 2 on BAYER_FILTER_4k_8_3 .......
+Finished optimization stage 2 on BAYER_FILTER_4k_8_3 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+Running optimization stage 2 on ramDualPort_bayer_4k_32_16_2048 .......
+Finished optimization stage 2 on ramDualPort_bayer_4k_32_16_2048 (CPU Time 0h:00m:00s, Memory Used current: 179MB peak: 264MB)
+Running optimization stage 2 on Bayer_Interpolation_4k_work_bayer_interpolation_c2_rtl_0layer1 .......
+Finished optimization stage 2 on Bayer_Interpolation_4k_work_bayer_interpolation_c2_rtl_0layer1 (CPU Time 0h:00m:00s, Memory Used current: 179MB peak: 264MB)
+Running optimization stage 2 on Bayer_Native_4_8_2048 .......
+Finished optimization stage 2 on Bayer_Native_4_8_2048 (CPU Time 0h:00m:00s, Memory Used current: 179MB peak: 264MB)
+Running optimization stage 2 on Bayer_Interpolation_4_8_2048_0_0 .......
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":52:4:52:10|Input TDATA_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":55:4:55:11|Input TVALID_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":59:4:59:10|Input TUSER_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":71:4:71:15|Input AXI_RESETN_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":73:4:73:12|Input AXI_CLK_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":76:4:76:16|Input AXI_AWVALID_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":80:4:80:15|Input AXI_AWADDR_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":82:4:82:15|Input AXI_AWPROT_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":84:4:84:16|Input AXI_AWBURST_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":86:4:86:14|Input AXI_WDATA_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":88:4:88:15|Input AXI_WVALID_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":92:4:92:14|Input AXI_WSTRB_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":96:4:96:15|Input AXI_BREADY_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":100:4:100:16|Input AXI_ARVALID_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":104:4:104:15|Input AXI_ARADDR_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":106:4:106:15|Input AXI_ARPROT_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":108:4:108:16|Input AXI_ARBURST_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":114:4:114:15|Input AXI_RREADY_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":118:4:118:13|Input AXI_AWID_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":120:4:120:14|Input AXI_AWLEN_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":122:4:122:15|Input AXI_AWSIZE_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":124:4:124:15|Input AXI_AWLOCK_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":126:4:126:16|Input AXI_AWCACHE_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":128:4:128:15|Input AXI_AWUSER_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":130:4:130:14|Input AXI_AWQOS_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":132:4:132:17|Input AXI_AWREGION_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":134:4:134:14|Input AXI_WLAST_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":136:4:136:14|Input AXI_WUSER_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":140:4:140:15|Input AXI_ARUSER_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":150:4:150:13|Input AXI_ARID_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":152:4:152:14|Input AXI_ARLEN_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":154:4:154:15|Input AXI_ARSIZE_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":156:4:156:15|Input AXI_ARLOCK_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":158:4:158:16|Input AXI_ARCACHE_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":160:4:160:14|Input AXI_ARQOS_I is unused.
+@N: CL159 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":162:4:162:17|Input AXI_ARREGION_I is unused.
+Finished optimization stage 2 on Bayer_Interpolation_4_8_2048_0_0 (CPU Time 0h:00m:00s, Memory Used current: 179MB peak: 264MB)
+Running optimization stage 2 on Bayer_Interpolation_C2 .......
+Finished optimization stage 2 on Bayer_Interpolation_C2 (CPU Time 0h:00m:00s, Memory Used current: 179MB peak: 264MB)
+Running optimization stage 2 on data_packer .......
+Finished optimization stage 2 on data_packer (CPU Time 0h:00m:00s, Memory Used current: 180MB peak: 264MB)
+Running optimization stage 2 on data_packer_SDI_TX .......
+@W: CL177 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer_SDI_TX.vhd":250:12:250:13|Sharing sequential element s_data_valid and merging s_data_valid_dly1. Add a syn_preserve attribute to the element to prevent sharing.
+Finished optimization stage 2 on data_packer_SDI_TX (CPU Time 0h:00m:00s, Memory Used current: 180MB peak: 264MB)
+Running optimization stage 2 on DDR_write_controller .......
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(0) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(1) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(2) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(3) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(4) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(5) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(6) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(7) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(8) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(9) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(10) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(11) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Optimizing register bit s_line_counter(12) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL279 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Pruning register bits 12 to 0 of s_line_counter(24 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CL201 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":179:12:179:13|Trying to extract state machine for register s_state.
+Extracted state machine for register s_state
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   10
+@W: CL246 :"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":57:4:57:19|Input port bits 2 to 0 of frame_ddr_addr_i(7 downto 0) are unused. Assign logic for all port bits or change the input port size.
+Finished optimization stage 2 on DDR_write_controller (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Running optimization stage 2 on work_register_config_register_config_1_1_G_REGISTER_WIDTH .......
+Finished optimization stage 2 on work_register_config_register_config_1_1_G_REGISTER_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Running optimization stage 2 on RGB2YCbCr_8_8 .......
+Finished optimization stage 2 on RGB2YCbCr_8_8 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+Running optimization stage 2 on RGBtoYCbCr_8_8_3_0_1 .......
+Finished optimization stage 2 on RGBtoYCbCr_8_8_3_0_1 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+Running optimization stage 2 on RGBtoYCbCr_C0 .......
+Finished optimization stage 2 on RGBtoYCbCr_C0 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+Running optimization stage 2 on ram2port_10_512 .......
+Finished optimization stage 2 on ram2port_10_512 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+Running optimization stage 2 on work_video_fifo_video_fifo_10_512_800_1_g_VIDEO_FIFO_AWIDTHg_INPUT_VIDEO_DATA_BIT_WIDTHg_HALF_EMPTY_THRESHOLD .......
+Finished optimization stage 2 on work_video_fifo_video_fifo_10_512_800_1_g_VIDEO_FIFO_AWIDTHg_INPUT_VIDEO_DATA_BIT_WIDTHg_HALF_EMPTY_THRESHOLD (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\synwork\layer1.duruntime
+
+

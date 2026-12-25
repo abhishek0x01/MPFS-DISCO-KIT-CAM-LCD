@@ -1,0 +1,55 @@
+Runtime Summary:
+================
+
+	The following design units have negligible CPU times:
+	=====================================================
+		*Library: work, Entity: read_demux, Architecture: read_demux
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: work_read_mux_read_mux_32_8_1_g_ADDR_WIDTH, Architecture: read_mux
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: request_scheduler, Architecture: request_scheduler
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: write_demux, Architecture: write_demux
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: work_write_mux_write_mux_512_32_8_1_g_DATA_WIDTHg_ADDR_WIDTH, Architecture: write_mux
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: WRITE_LSRAM_4k_16, Architecture: write_lsram
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: READ_LSRAM_4k_8_16, Architecture: read_lsram
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: BAYER_FILTER_4k_8_0, Architecture: bayer_filter
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: BAYER_FILTER_4k_8_1, Architecture: bayer_filter
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: BAYER_FILTER_4k_8_2, Architecture: bayer_filter
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: BAYER_FILTER_4k_8_3, Architecture: bayer_filter
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: ramDualPort_bayer_4k_32_16_2048, Architecture: rtl
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: Bayer_Interpolation_4k_work_bayer_interpolation_c2_rtl_0layer1, Architecture: bayer_interpolation_4k
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: Bayer_Native_4_8_2048, Architecture: bayer_native_arch
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: Bayer_Interpolation_4_8_2048_0_0, Architecture: rtl
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: Bayer_Interpolation_C2, Architecture: rtl
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: data_packer, Architecture: data_packer_arch
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: data_packer_SDI_TX, Architecture: data_packer_sdi_tx_arch
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: DDR_write_controller, Architecture: ddr_write_controller
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: work_register_config_register_config_1_1_G_REGISTER_WIDTH, Architecture: register_config
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: RGB2YCbCr_8_8, Architecture: rtl
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: RGBtoYCbCr_8_8_3_0_1, Architecture: rtl
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: RGBtoYCbCr_C0, Architecture: rtl
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: ram2port_10_512, Architecture: ram2port
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		*Library: work, Entity: work_video_fifo_video_fifo_10_512_800_1_g_VIDEO_FIFO_AWIDTHg_INPUT_VIDEO_DATA_BIT_WIDTHg_HALF_EMPTY_THRESHOLD, Architecture: video_fifo
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time

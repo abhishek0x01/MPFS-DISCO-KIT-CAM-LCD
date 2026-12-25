@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<?xml-stylesheet type="text/xsl" href="drcss.xsl"?>
+<drcreport>
+  <header>IMX219_IF_TOP</header>
+  <drc>
+    <status>C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Designer/data/drcreport\warn.png</status>
+    <StatusMessage>Warning</StatusMessage>
+    <message>Floating Driver</message>
+    <detail>Floating output bus pin mipicsi2rxdecoderPF_C0_0:DATA_O[39:0]</detail>
+    <crossprobe>liberoaction://cross_probe/smartdesign/IMX219_IF_TOP/pins/mipicsi2rxdecoderPF_C0_0:DATA_O</crossprobe>
+  </drc>
+</drcreport>

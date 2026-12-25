@@ -1,0 +1,139 @@
+#defaultlanguage:vhdl
+#OPTIONS:"|-mixedhdl|-top|work.video_fifo|-top|work.RGBtoYCbCr_C0|-top|work.Register_Config|-top|work.DDR_write_controller|-top|work.data_packer_SDI_TX|-top|work.data_packer|-top|work.Bayer_Interpolation_C2|-top|work.write_mux|-top|work.write_demux|-top|work.request_scheduler|-top|work.read_mux|-top|work.read_demux|-mpparams|C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\synthesis\\synwork\\_mh_params|-layerid|1|-orig_srs|C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\synthesis\\synwork\\MPFS_DISCOVERY_KIT_comp.srs|-prodtype|synplify_pro|-infer_seqShift|-primux|-dspmac|-pqdpadd|-fixsmult|-sdff_counter|-divnmod|-nram|-actel|-work_is_curlib|1|-encrypt|-pro|-lite|-ui|-fid2|-ram|-sharing|on|-ll|2000|-autosm|-vhdl2008|-work_is_curlib|1|-ignore_undefined_lib|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work"
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\bin64\\c_vhdl.exe":1763486032
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\location.map":1763485106
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\std.vhd":1763485108
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd\\snps_haps_pkg.vhd":1763485106
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\std1164.vhd":1763485108
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\std_textio.vhd":1763485108
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\numeric.vhd":1763486234
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd\\umr_capim.vhd":1763485106
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\arith.vhd":1763485106
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\unsigned.vhd":1763485108
+#CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd\\hyperents.vhd":1763485106
+0 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_demux.vhd" vhdl
+1 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_mux.vhd" vhdl
+2 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd" vhdl
+3 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_demux.vhd" vhdl
+4 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_mux.vhd" vhdl
+5 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd" vhdl
+6 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd" vhdl
+7 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd" vhdl
+8 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\RGBtoYCbCr\4.4.0\Encrypted\RGBtoYCbCr.vhd" vhdl
+9 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\RGBtoYCbCr_C0\RGBtoYCbCr_C0.vhd" vhdl
+10 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer.vhd" vhdl
+11 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer_SDI_TX.vhd" vhdl
+12 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\register_config.vhd" vhdl
+13 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\ram2port.vhd" vhdl
+14 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd" vhdl
+
+# Dependency Lists (Uses list)
+0 -1
+1 -1
+2 -1
+3 -1
+4 -1
+5 -1
+6 5 
+7 -1
+8 -1
+9 8 
+10 -1
+11 -1
+12 -1
+13 -1
+14 13 
+
+# Dependency Lists (Users Of)
+0 -1
+1 -1
+2 -1
+3 -1
+4 -1
+5 6 
+6 -1
+7 -1
+8 9 
+9 -1
+10 -1
+11 -1
+12 -1
+13 14 
+14 -1
+
+# Design Unit to File Association
+arch work read_demux read_demux 0
+module work read_demux 0
+arch work read_mux read_mux 1
+module work read_mux 1
+arch work request_scheduler request_scheduler 2
+module work request_scheduler 2
+arch work write_demux write_demux 3
+module work write_demux 3
+arch work write_mux write_mux 4
+module work write_mux 4
+arch work axi4s_target_bayer axi4s_target_bayer 5
+module work axi4s_target_bayer 5
+arch work axi4s_initiator_bayer axi4s_initiator_bayer 5
+module work axi4s_initiator_bayer 5
+arch work axi4lite_usr_blk_bi axi4lite_usr_blk_bi 5
+module work axi4lite_usr_blk_bi 5
+arch work axi4lite_sub_blk_bi axi4lite_sub_blk_bi 5
+module work axi4lite_sub_blk_bi 5
+arch work axi4lite_if_bi axi4lite_if_bi 5
+module work axi4lite_if_bi 5
+arch work ramdualport_bayer_4k rtl 5
+module work ramdualport_bayer_4k 5
+arch work read_lsram_4k read_lsram 5
+module work read_lsram_4k 5
+arch work write_lsram_4k write_lsram 5
+module work write_lsram_4k 5
+arch work bayer_filter_4k bayer_filter 5
+module work bayer_filter_4k 5
+arch work bayer_interpolation_4k bayer_interpolation_4k 5
+module work bayer_interpolation_4k 5
+arch work ramdualport_bayer rtl 5
+module work ramdualport_bayer 5
+arch work read_lsram read_lsram 5
+module work read_lsram 5
+arch work write_lsram write_lsram 5
+module work write_lsram 5
+arch work bayer_filter bayer_filter 5
+module work bayer_filter 5
+arch work bayer_interpolation_1p bayer_interpolation_1p 5
+module work bayer_interpolation_1p 5
+arch work bayer_native bayer_native_arch 5
+module work bayer_native 5
+arch work bayer_interpolation rtl 5
+module work bayer_interpolation 5
+arch work bayer_interpolation_c2 rtl 6
+module work bayer_interpolation_c2 6
+arch work ddr_write_controller ddr_write_controller 7
+module work ddr_write_controller 7
+arch work axi4s_target_rgb2ycbcr axi4s_target_rgb2ycbcr 8
+module work axi4s_target_rgb2ycbcr 8
+arch work axi4s_initiator_rgb2ycbcr axi4s_initiator_rgb2ycbcr 8
+module work axi4s_initiator_rgb2ycbcr 8
+arch work ycbcr_444to422 rtl 8
+module work ycbcr_444to422 8
+arch work rgb2ycbcr rtl 8
+module work rgb2ycbcr 8
+arch work rgbtoycbcr rtl 8
+module work rgbtoycbcr 8
+arch work rgbtoycbcr_c0 rtl 9
+module work rgbtoycbcr_c0 9
+arch work data_packer data_packer_arch 10
+module work data_packer 10
+arch work data_packer_sdi_tx data_packer_sdi_tx_arch 11
+module work data_packer_sdi_tx 11
+arch work register_config register_config 12
+module work register_config 12
+arch work ram2port ram2port 13
+module work ram2port 13
+arch work video_fifo video_fifo 14
+module work video_fifo 14
+
+# Unbound Instances to File Association
+
+#identified top module
+top_module read_demux

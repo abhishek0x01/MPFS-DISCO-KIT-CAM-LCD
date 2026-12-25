@@ -1,0 +1,14 @@
+Library, Design Unit ,Compile time , Hardware Gen ,Optimization Stg1 ,Optimization Stg2 , Peak Mem Usage, Incr Mem Usage, Hardware Gen ,Optimization Stg1 ,Optimization Stg2
+work, miv_ihc_core_Z93_layer0,0h:00m:01s,0h:00m:01s,0h:00m:00s,0h:00m:00s,   360 MB,     0 MB,     0 MB,     0 MB,     0 MB
+work, miv_ihc_address_controller_Z91_layer0,0h:00m:01s,0h:00m:00s,0h:00m:00s,0h:00m:01s,   371 MB,    17 MB,     0 MB,     3 MB,    14 MB
+work, caxi4interconnect_SlvProtocolConverter_Z69_layer0,0h:00m:01s,0h:00m:01s,-,0h:00m:00s,   384 MB,     3 MB,     3 MB,     0 MB,     0 MB
+work, caxi4interconnect_SlvDataWidthConverter_Z67_layer0,0h:00m:02s,0h:00m:02s,-,0h:00m:00s,   430 MB,     3 MB,     3 MB,     0 MB,     0 MB
+work, COREAXI4INTERCONNECT_Z63_layer0,0h:00m:05s,0h:00m:05s,-,0h:00m:00s,   430 MB,     8 MB,     8 MB,     0 MB,     0 MB
+work, caxi4interconnect_Axi4CrossBar_Z46_layer0,0h:00m:03s,0h:00m:03s,-,0h:00m:00s,   430 MB,     5 MB,     5 MB,     0 MB,     0 MB
+work, caxi4interconnect_MstrDataWidthConv_Z37_layer0,0h:00m:03s,0h:00m:03s,-,0h:00m:00s,   430 MB,     2 MB,     2 MB,     0 MB,     0 MB
+work, COREAXI4INTERCONNECT_Z36_layer0,0h:00m:06s,0h:00m:06s,-,0h:00m:00s,   430 MB,     3 MB,     3 MB,     0 MB,     0 MB
+work, mipicsi2rxdecoderPF_10s_2s_4s_0s_12s_1s_0s,0h:00m:01s,0h:00m:01s,-,0h:00m:00s,   430 MB,     9 MB,     9 MB,     0 MB,     0 MB
+work, caxi4interconnect_DWC_DownConv_widthConvwr_512s_64s_1s_41s_64s_8s_4s,0h:00m:02s,0h:00m:00s,0h:00m:00s,0h:00m:02s,   515 MB,    40 MB,     0 MB,     4 MB,    37 MB
+work, caxi4interconnect_MstrDataWidthConv_Z10_layer0,0h:00m:02s,0h:00m:02s,-,0h:00m:00s,   515 MB,    37 MB,    37 MB,     0 MB,     0 MB
+work, COREAXI4INTERCONNECT_Z9_layer0,0h:00m:05s,0h:00m:05s,-,0h:00m:00s,   515 MB,    41 MB,    40 MB,     0 MB,     2 MB
+work, DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s,0h:00m:02s,0h:00m:02s,-,0h:00m:00s,   515 MB,     8 MB,     8 MB,     0 MB,     0 MB

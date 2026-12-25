@@ -1,0 +1,12 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Thu Dec 24 16:20:55 2026
+Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Component :  MIPI_TRAINING_LITE_C0
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microchip/SolutionCore/MIPI_TRAINING_LITE/1.0.0/RTL/MIPI_TRAINING_LITE.v
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/MIPI_TRAINING_LITE_C0/MIPI_TRAINING_LITE_C0.v
+

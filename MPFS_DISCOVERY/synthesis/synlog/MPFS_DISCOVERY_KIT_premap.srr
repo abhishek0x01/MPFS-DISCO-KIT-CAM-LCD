@@ -1,0 +1,1128 @@
+# Fri Dec 25 13:45:27 2026
+
+
+Copyright (C) 1994-2025 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: W-2025.03M-SP1-1
+Install: C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: DESKTOP-09D3QNJ
+
+Implementation : synthesis
+Synopsys Microchip Technology Pre-mapping, Version map202503actsp1, Build 108R, Built Nov 18 2025 06:37:26, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 186MB peak: 186MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 352MB peak: 352MB)
+
+Reading constraint file: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\synthesis.fdc
+@L: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT_scck.rpt 
+See clock summary report "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT_scck.rpt"
+@N: MF472 |Synthesis running in Automatic Compile Point mode
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 566MB peak: 566MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 566MB peak: 567MB)
+
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z67_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z69_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z72_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z77_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z78_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z79_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z74_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z75_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z44_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_8s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances genblk2\.mstrProtConv. Apply syn_hier to module using name v:caxi4interconnect_MstrProtocolConverter_4s_0s_32s_64s_0_1s_8s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z64_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z65_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\wdatacontroller.v":21:7:21:39|syn_hier attribute not currently supported on instances iWrConSh\.wrFif. Apply syn_hier to module using name v:caxi4interconnect_FifoDualPort_0_2s_5s_3s_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\wdatacontroller.v":21:7:21:39|syn_hier attribute not currently supported on instances iWrConSh\.wrDMux. Apply syn_hier to module using name v:caxi4interconnect_WriteDataMux_Z59_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances mstctrlBlk\[0\]\.mstctrl. Apply syn_hier to module using name v:caxi4interconnect_MasterControl_Z57_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances trgmx. Apply syn_hier to module using name v:caxi4interconnect_TargetMuxController_Z47_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances depck. Apply syn_hier to module using name v:caxi4interconnect_DependenceChecker_Z49_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances trnscon. Apply syn_hier to module using name v:caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\rdatacontroller.v":21:7:21:39|syn_hier attribute not currently supported on instances SD\.rdcon. Apply syn_hier to module using name v:caxi4interconnect_ReadDataController_Z55_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\readdatacontroller.v":21:7:21:42|syn_hier attribute not currently supported on instances rdmx. Apply syn_hier to module using name v:caxi4interconnect_ReadDataMux_1s_4s_2s_8s_64s_0s_1s_15_9s_11s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances mstctrlBlk\[0\]\.mstctrl. Apply syn_hier to module using name v:caxi4interconnect_MasterControl_Z53_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances trgmx. Apply syn_hier to module using name v:caxi4interconnect_TargetMuxController_Z47_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances depck. Apply syn_hier to module using name v:caxi4interconnect_DependenceChecker_Z49_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances trnscon. Apply syn_hier to module using name v:caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z42_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z43_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z44_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_8s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances genblk2\.mstrProtConv. Apply syn_hier to module using name v:caxi4interconnect_MstrProtocolConverter_4s_0s_32s_32s_0_1s_8s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z37_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z40_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_5s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z14_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z15_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z16_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances genblk2\.mstrProtConv. Apply syn_hier to module using name v:caxi4interconnect_MstrProtocolConverter_4s_0s_32s_512s_0_1s_4s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z10_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z12_layer0.
+
+Start loading timing files (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 578MB peak: 578MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 578MB peak: 580MB)
+
+NConnInternalConnection caching is on
+
+Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\hdl\data_packer_sdi_tx.vhd":204:12:204:13|Removing sequential instance CAMERA_DDR_1.DDR_Write_0.data_packer_SDI_TX_0.s_dv_fe_ctr_en because it is equivalent to instance CAMERA_DDR_1.DDR_Write_0.data_packer_SDI_TX_0.s_ddr_start. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\hdl\data_packer.vhd":256:2:256:3|Removing sequential instance CAMERA_DDR_1.DDR_Write_0.data_packer_0.s_dv_fe_ctr_en because it is equivalent to instance CAMERA_DDR_1.DDR_Write_0.data_packer_0.s_ddr_start. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.SLAVE_ASIZE[2:0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.ASIZE_reg[2:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.max_length_comb_pre[8:0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.length_comb_pre[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.SLAVE_ASIZE[2:0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.ASIZE_reg[2:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.max_length_comb_pre[8:0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.length_comb_pre[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: FX1183 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset_pf_c2\corereset_pf_c2_0\core\corereset_pf.v":58:0:58:5|User-specified initial value set for instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.CORERESET_PF_C2_0.CORERESET_PF_C2_0.dff cannot be supported due to limitations in architecture. Please remove the initial value set on the instance to avoid the warning. 
+@W: BN114 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_iod_generic_rx_c0\pf_iod_clk_training\pf_iod_generic_rx_c0_pf_iod_clk_training_pf_iod.v":32:8:32:15|Removing instance vcc_inst (in view: work.PF_IOD_GENERIC_RX_C0_PF_IOD_CLK_TRAINING_PF_IOD(verilog)) because it does not drive other instances.
+@W: BN114 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_iod_generic_rx_c0\pf_iod_rx\pf_iod_generic_rx_c0_pf_iod_rx_pf_iod.v":122:8:122:15|Removing instance vcc_inst (in view: work.PF_IOD_GENERIC_RX_C0_PF_IOD_RX_PF_IOD(verilog)) because it does not drive other instances.
+@W: FX1183 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset_pf_c3\corereset_pf_c3_0_0\core\corereset_pf.v":58:0:58:5|User-specified initial value set for instance CAMERA_DDR_1.IMX219_IF_TOP_0.CORERESET_PF_C3_0.CORERESET_PF_C3_0_0.dff cannot be supported due to limitations in architecture. Please remove the initial value set on the instance to avoid the warning. 
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipicsi2rxdecoderpf\4.7.0\rtl_combined\mipicsi2rxdecoderpf.v":4870:8:4870:13|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.genblk2.frame_number_VC3_o[15:0] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.genblk2.frame_number_VC2_o[15:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipicsi2rxdecoderpf\4.7.0\rtl_combined\mipicsi2rxdecoderpf.v":4870:8:4870:13|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.genblk2.frame_number_VC2_o[15:0] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.genblk2.frame_number_VC1_o[15:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipicsi2rxdecoderpf\4.7.0\rtl_combined\mipicsi2rxdecoderpf.v":4870:8:4870:13|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.genblk2.frame_number_VC1_o[15:0] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.genblk2.frame_number_VC0_o[15:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN114 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\init_monitor\init_monitor_0\init_monitor_init_monitor_0_pfsoc_init_monitor.v":47:8:47:15|Removing instance vcc_inst (in view: work.INIT_MONITOR_INIT_MONITOR_0_PFSOC_INIT_MONITOR(verilog)) because it does not drive other instances.
+@W: BN114 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\init_monitor\init_monitor_0\init_monitor_init_monitor_0_pfsoc_init_monitor.v":48:8:48:15|Removing instance gnd_inst (in view: work.INIT_MONITOR_INIT_MONITOR_0_PFSOC_INIT_MONITOR(verilog)) because it does not drive other instances.
+@W: FX1183 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|User-specified initial value set for instance CLOCKS_AND_RESETS_0.RESET_FIC_3_CLK.CORERESET_0.dff cannot be supported due to limitations in architecture. Please remove the initial value set on the instance to avoid the warning. 
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.SLAVE_ASIZE[2:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.ASIZE_reg[2:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.max_length_comb_pre[8:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.length_comb_pre[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.SLAVE_ASIZE[2:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.ASIZE_reg[2:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.max_length_comb_pre[8:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.length_comb_pre[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":276:6:276:11|Removing sequential instance FIC_0_PERIPHERALS_0.MSS_LSRAM_inst_0.COREAXI4SRAM_0.genblk1.genblk1.U_MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1.waddrchset_mc because it is equivalent to instance FIC_0_PERIPHERALS_0.MSS_LSRAM_inst_0.COREAXI4SRAM_0.genblk1.genblk1.U_MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1.awready_mc. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":1353:6:1353:11|Removing sequential instance FIC_0_PERIPHERALS_0.MSS_LSRAM_inst_0.COREAXI4SRAM_0.genblk1.genblk1.U_MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk2.raddrchset_mc because it is equivalent to instance FIC_0_PERIPHERALS_0.MSS_LSRAM_inst_0.COREAXI4SRAM_0.genblk1.genblk1.U_MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk2.arready_mc. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":276:6:276:11|Removing sequential instance FIC_0_PERIPHERALS_0.PF_SRAM_AHBL_AXI_C0_0.COREAXI4SRAM_0.genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1.waddrchset_mc because it is equivalent to instance FIC_0_PERIPHERALS_0.PF_SRAM_AHBL_AXI_C0_0.COREAXI4SRAM_0.genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1.awready_mc. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":1353:6:1353:11|Removing sequential instance FIC_0_PERIPHERALS_0.PF_SRAM_AHBL_AXI_C0_0.COREAXI4SRAM_0.genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk2.raddrchset_mc because it is equivalent to instance FIC_0_PERIPHERALS_0.PF_SRAM_AHBL_AXI_C0_0.COREAXI4SRAM_0.genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk2.arready_mc. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN114 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\coreuartapb_c0\coreuartapb_c0_0\rtl\vlog\core\fifo_256x8_g5.v":237:4:237:12|Removing instance VCC_1_net (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5(verilog)) because it does not drive other instances.
+@W: BN114 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\coreuartapb_c0\coreuartapb_c0_0\rtl\vlog\core\fifo_256x8_g5.v":238:4:238:12|Removing instance GND_1_net (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5(verilog)) because it does not drive other instances.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_3.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z67_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z69_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z72_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_2.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z77_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z78_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z79_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z74_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z75_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z44_layer0_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_8s_32s_64s_0s_1s_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances genblk2\.mstrProtConv. Apply syn_hier to module using name v:caxi4interconnect_MstrProtocolConverter_4s_0s_32s_64s_0_1s_8s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z64_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z65_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\wdatacontroller.v":21:7:21:39|syn_hier attribute not currently supported on instances iWrConSh\.wrFif. Apply syn_hier to module using name v:caxi4interconnect_FifoDualPort_0_2s_5s_3s_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\wdatacontroller.v":21:7:21:39|syn_hier attribute not currently supported on instances iWrConSh\.wrDMux. Apply syn_hier to module using name v:caxi4interconnect_WriteDataMux_Z59_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances mstctrlBlk\[0\]\.mstctrl. Apply syn_hier to module using name v:caxi4interconnect_MasterControl_Z57_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances trgmx. Apply syn_hier to module using name v:caxi4interconnect_TargetMuxController_Z47_layer0_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances depck. Apply syn_hier to module using name v:caxi4interconnect_DependenceChecker_Z49_layer0_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances trnscon. Apply syn_hier to module using name v:caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\rdatacontroller.v":21:7:21:39|syn_hier attribute not currently supported on instances SD\.rdcon. Apply syn_hier to module using name v:caxi4interconnect_ReadDataController_Z55_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\readdatacontroller.v":21:7:21:42|syn_hier attribute not currently supported on instances rdmx. Apply syn_hier to module using name v:caxi4interconnect_ReadDataMux_1s_4s_2s_8s_64s_0s_1s_15_9s_11s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances mstctrlBlk\[0\]\.mstctrl. Apply syn_hier to module using name v:caxi4interconnect_MasterControl_Z53_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\addresscontroller.v":21:7:21:41|syn_hier attribute not currently supported on instances trgmx. Apply syn_hier to module using name v:caxi4interconnect_TargetMuxController_Z47_layer0_0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances depck. Apply syn_hier to module using name v:caxi4interconnect_DependenceChecker_Z49_layer0_0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\mastercontrol.v":20:7:20:37|syn_hier attribute not currently supported on instances trnscon. Apply syn_hier to module using name v:caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z42_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z43_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z44_layer0_0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_8s_32s_64s_0s_1s_0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances genblk2\.mstrProtConv. Apply syn_hier to module using name v:caxi4interconnect_MstrProtocolConverter_4s_0s_32s_32s_0_1s_8s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z37_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z40_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_5s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z14_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z15_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z16_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances genblk2\.mstrProtConv. Apply syn_hier to module using name v:caxi4interconnect_MstrProtocolConverter_4s_0s_32s_512s_0_1s_4s.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z10_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z12_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_3.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z67_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z69_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z72_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_2.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z77_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z78_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z79_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_1.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z74_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvProtConv. Apply syn_hier to module using name v:caxi4interconnect_SlvProtocolConverter_Z75_layer0.
+@W: BN108 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvCDC. Apply syn_hier to module using name v:caxi4interconnect_SlvClockDomainCrossing_Z44_layer0_1.
+
+Only the first 100 messages of id 'BN108' are reported. To see all messages use 'report_messages -log C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\synlog\MPFS_DISCOVERY_KIT_premap.srr -id BN108' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {BN108} -count unlimited' in the Tcl shell.
+
+Starting HSTDM IP insertion (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 662MB peak: 662MB)
+
+
+Finished HSTDM IP insertion (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 662MB peak: 663MB)
+
+
+Start optimization across hierarchy (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 664MB peak: 664MB)
+
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_15[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_14[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_13[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_12[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_11[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_10[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_9[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_8[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_7[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_6[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_5[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_4[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_3[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_2[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_1[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_0[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset.v":81:35:81:45|Removing instance CORERESET_0 (in view: work.CORERESET_2(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\clocks_and_resets\clocks_and_resets.v":192:10:192:24|Removing instance RESET_FIC_1_CLK (in view: work.CLOCKS_AND_RESETS(verilog)) because it does not drive other instances.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram.v":166:30:166:38|Tristate driver FAULT_DET (in view: work.MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0(verilog)) on net FAULT_DET (in view: work.MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0(verilog)) has its enable tied to GND.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance AWSIZE_slvif[2:0] (in view: work.MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance AWLEN_slvif[7:0] (in view: work.MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance AWADDR_slvif[31:0] (in view: work.MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance ARBURST_slvif[1:0] (in view: work.MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance ARSIZE_slvif[2:0] (in view: work.MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance ARADDR_slvif[31:0] (in view: work.MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram.v":166:30:166:38|Tristate driver FAULT_DET (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0(verilog)) on net FAULT_DET (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0(verilog)) has its enable tied to GND.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance AWSIZE_slvif[2:0] (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance AWLEN_slvif[7:0] (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance AWADDR_slvif[31:0] (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance ARBURST_slvif[1:0] (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance ARSIZE_slvif[2:0] (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_slvif.v":221:2:221:7|Removing sequential instance ARADDR_slvif[31:0] (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1833:2:1833:15|Tristate driver SLAVE31_WVALID (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WVALID (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1832:2:1832:14|Tristate driver SLAVE31_WUSER_1 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WUSER_1 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1830:2:1830:14|Tristate driver SLAVE31_WSTRB_8 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WSTRB_8 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1830:2:1830:14|Tristate driver SLAVE31_WSTRB_7 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WSTRB_7 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1830:2:1830:14|Tristate driver SLAVE31_WSTRB_6 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WSTRB_6 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1830:2:1830:14|Tristate driver SLAVE31_WSTRB_5 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WSTRB_5 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1830:2:1830:14|Tristate driver SLAVE31_WSTRB_4 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WSTRB_4 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: MO111 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":1830:2:1830:14|Tristate driver SLAVE31_WSTRB_3 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) on net SLAVE31_WSTRB_3 (in view: work.COREAXI4INTERCONNECT_Z63_layer0(verilog)) has its enable tied to GND.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":635:4:635:15|Removing instance genblk2\.mstrProtConv (in view: work.caxi4interconnect_MasterConvertor_Z66_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":869:4:869:10|Removing instance mstrCDC (in view: work.caxi4interconnect_MasterConvertor_Z66_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":758:4:758:10|Removing instance mstrDWC (in view: work.caxi4interconnect_MasterConvertor_Z66_layer0(verilog)) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvread.v":315:1:315:6|Removing sequential instance latARLOCK[1:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvread.v":315:1:315:6|Removing sequential instance latARPROT[2:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvread.v":315:1:315:6|Removing sequential instance latARCACHE[3:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":319:0:319:5|Removing sequential instance fifoOneAvail (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_43s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":268:0:268:5|Removing sequential instance fifoRdValid (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_43s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoNearFull (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_43s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoOverRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_43s_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoUnderRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_43s_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":319:0:319:5|Removing sequential instance fifoOneAvail (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":268:0:268:5|Removing sequential instance fifoRdValid (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoNearFull (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoOverRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoUnderRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvwrite.v":393:0:393:5|Removing sequential instance latAWLOCK[1:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvwrite.v":393:0:393:5|Removing sequential instance latAWCACHE[3:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvwrite.v":393:0:393:5|Removing sequential instance latAWPROT[2:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvwrite.v":636:0:636:5|Removing sequential instance countWrData[3:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":319:0:319:5|Removing sequential instance fifoOneAvail (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_37s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":268:0:268:5|Removing sequential instance fifoRdValid (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_37s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoNearFull (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_37s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoOverRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_37s_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoUnderRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_9s_37s_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":319:0:319:5|Removing sequential instance fifoOneAvail (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":268:0:268:5|Removing sequential instance fifoRdValid (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoNearFull (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoOverRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_0(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\fifodualport.v":169:0:169:5|Removing sequential instance fifoUnderRunErr (in view: work.caxi4interconnect_FifoDualPort_0_2s_8s_17s_1_0(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ALEN_out[7:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[0].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.max_length[8:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[0].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.length[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_ACACHE[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_ALOCK[1:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_APROT[2:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_AQOS[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_AREGION[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_AUSER[0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_nearly_empty (in view: work.caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_0_1(verilog)) of type view:PrimLib.dffse(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_one_from_full (in view: work.caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_0_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_readwidthconv.v":490:33:490:45|Removing instance genblk1\.byte2bit_inst (in view: work.caxi4interconnect_DWC_DownConv_readWidthConv_32s_16s_46s_64s_32s_9s_1s_0_1s_1(verilog)) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ACACHE_out[3:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ALOCK_out[1:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_APROT_out[2:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_AQOS_out[3:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_AREGION_out[3:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_AUSER_out[0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ALEN_out[7:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_nearly_empty (in view: work.caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_1_1_1(verilog)) of type view:PrimLib.dffse(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_one_from_full (in view: work.caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_1_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[0].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.max_length[8:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[0].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.length[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_ACACHE[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_ALOCK[1:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_APROT[2:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_AQOS[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_AREGION[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_AUSER[0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":398:3:398:8|Removing sequential instance SLAVE_WID[8:0] (in view: work.caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":379:3:379:8|Removing sequential instance SLAVE_WUSER[0] (in view: work.caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":817:3:817:8|Removing sequential instance MASTER_WUSER_reg[0] (in view: work.caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_nearly_empty (in view: work.caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_1_0_1(verilog)) of type view:PrimLib.dffse(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_one_from_full (in view: work.caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_1_0_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ACACHE_out[3:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ALOCK_out[1:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_APROT_out[2:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_AQOS_out[3:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_AREGION_out[3:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_AUSER_out[0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":751:4:751:9|Removing instance slvCDC (in view: work.caxi4interconnect_SlaveConvertor_Z73_layer0(verilog)) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvwrite.v":798:0:798:5|Removing sequential instance latBID[8:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_nearly_empty (in view: work.caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_1_2(verilog)) of type view:PrimLib.dffse(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_one_from_full (in view: work.caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_1_2(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_nearly_empty (in view: work.caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_1_3(verilog)) of type view:PrimLib.dffse(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_ctrl.v":96:0:96:5|Removing sequential instance fifo_one_from_full (in view: work.caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_1_3(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":519:4:519:9|Removing instance slvdwc (in view: work.caxi4interconnect_SlaveConvertor_Z76_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":751:4:751:9|Removing instance slvCDC (in view: work.caxi4interconnect_SlaveConvertor_Z76_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvprotocolconverter.v":214:6:214:20|Removing instance genblk1\.u_SlvAxi4ReadID (in view: work.caxi4interconnect_SlvProtocolConverter_Z78_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvprotocolconverter.v":254:6:254:21|Removing instance genblk1\.u_SlvAxi4WriteID (in view: work.caxi4interconnect_SlvProtocolConverter_Z78_layer0(verilog)) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance MASTER_ALEN_out[7:0] (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.max_length[8:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.length[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance SLAVE_ABURST[1:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_ACACHE[3:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_ALOCK[1:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":583:3:583:8|Removing sequential instance SLAVE_APROT[2:0] (in view: work.caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+
+Only the first 100 messages of id 'BN362' are reported. To see all messages use 'report_messages -log C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\synlog\MPFS_DISCOVERY_KIT_premap.srr -id BN362' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {BN362} -count unlimited' in the Tcl shell.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_readwidthconv.v":490:33:490:45|Removing instance genblk1\.byte2bit_inst (in view: work.caxi4interconnect_DWC_DownConv_readWidthConv_32s_16s_46s_64s_32s_9s_1s_0_1s_0(verilog)) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.max_length[8:0] because it is equivalent to instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.SlvConvertor_loop[2].slvcnv.slvdwc.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.length[8:0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":640:4:640:14|Removing instance slvProtConv (in view: work.caxi4interconnect_SlaveConvertor_Z80_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":751:4:751:9|Removing instance slvCDC (in view: work.caxi4interconnect_SlaveConvertor_Z80_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\readdatacontroller.v":190:6:190:12|Removing instance rdFif\.reqQual (in view: work.caxi4interconnect_ReadDataController_Z55_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\derr_slave.v":104:27:104:29|Removing instance rev (in view: work.caxi4interconnect_DERR_Slave_Z62_layer0(verilog)) because it does not drive other instances.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\rdatacontroller.v":315:3:315:8|Sequential instance FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.axicb.cb.rDCon.SD.targetMasterQ1[0] is reduced to a combinational gate by constant propagation.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo_upsizing.v":136:6:136:15|Removing instance genblk2\.user_block (in view: work.caxi4interconnect_FIFO_upsizing_16s_36s_72s_9s_15s_11s_16s_4s_11s_15s(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":635:4:635:15|Removing instance genblk2\.mstrProtConv (in view: work.caxi4interconnect_MasterConvertor_Z41_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":869:4:869:10|Removing instance mstrCDC (in view: work.caxi4interconnect_MasterConvertor_Z41_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":519:4:519:9|Removing instance slvdwc (in view: work.caxi4interconnect_SlaveConvertor_Z45_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":751:4:751:9|Removing instance slvCDC (in view: work.caxi4interconnect_SlaveConvertor_Z45_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":9611:2:9611:6|Removing instance axicb (in view: work.COREAXI4INTERCONNECT_Z36_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo.v":99:6:99:8|Removing instance genblk1\[0\]\.ram (in view: work.caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo.v":99:6:99:8|Removing instance genblk1\[0\]\.ram (in view: work.caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_1(verilog)) because it does not drive other instances.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_cache.v":147:0:147:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_memoryMapDMACache.error_flag_db_cache1 is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_cache.v":147:0:147:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_memoryMapDMACache.error_flag_sb_cache1 is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_cache.v":147:0:147:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_memoryMapDMACache.error_flag_db_cache0 is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_cache.v":147:0:147:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_memoryMapDMACache.error_flag_sb_cache0 is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_wr_tran_ctrl.v":604:0:604:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_DMAController.DMATranCtrl.wrTranCtrl_inst.strDataNReadyReg is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_int_error_ctrl_fsm.v":545:0:545:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_DMAController.DMATranCtrl.intErrorCtrl_inst.strMemMapWrDoneReg is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_int_error_ctrl_fsm.v":561:0:561:5|Sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_DMAController.DMATranCtrl.intErrorCtrl_inst.strMemMapWrErrorReg is reduced to a combinational gate by constant propagation.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_int_error_ctrl_fsm.v":353:0:353:5|Removing sequential instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_DMAController.DMATranCtrl.intErrorCtrl_inst.clrExtDscrptrDataValidReg because it is equivalent to instance FIC_0_PERIPHERALS_0.DMA_CONTROLLER_inst_0.DMA_CONTROLLER_0.U_DMAController.DMATranCtrl.intErrorCtrl_inst.configRegByte2Reg[7]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo.v":99:6:99:8|Removing instance genblk1\[0\]\.ram (in view: work.caxi4interconnect_FIFO_4s_9s_9s_3s_0s_4s_2s_0s_3s(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\miv_ihc_c0\miv_ihc_c0_0\rtl\core\core_merged\miv_ihc_core_merged.v":593:1:593:17|Removing instance apb_arbiter_top_0 (in view: work.MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\miv_ihc_c0\miv_ihc_c0_0\rtl\core\core_merged\miv_ihc_core_merged.v":647:3:647:14|Removing instance apb_tgt0\.apb_target_0 (in view: work.MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0(verilog)) because it does not drive other instances.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":304:12:304:17|Sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[4].gpin1[4] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":304:12:304:17|Sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[5].gpin1[5] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":304:12:304:17|Sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[6].gpin1[6] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":317:12:317:17|Sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[4].gpin3[4] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":317:12:317:17|Sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[5].gpin3[5] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":317:12:317:17|Sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[6].gpin3[6] is reduced to a combinational gate by constant propagation.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\coreuartapb_c0\coreuartapb_c0_0\rtl\vlog\core\coreuart.v":278:0:278:5|Removing sequential instance FIC_3_PERIPHERALS_0.CoreUARTapb_C0_0.CoreUARTapb_C0_0.uUART.clear_framing_error_reg0 because it is equivalent to instance FIC_3_PERIPHERALS_0.CoreUARTapb_C0_0.CoreUARTapb_C0_0.uUART.clear_parity_reg0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\coreuartapb_c0\coreuartapb_c0_0\rtl\vlog\core\coreuart.v":278:0:278:5|Removing sequential instance FIC_3_PERIPHERALS_0.CoreUARTapb_C0_0.CoreUARTapb_C0_0.uUART.clear_framing_error_reg because it is equivalent to instance FIC_3_PERIPHERALS_0.CoreUARTapb_C0_0.CoreUARTapb_C0_0.uUART.clear_parity_reg. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":1098:0:1098:5|Sequential instance FIC_3_PERIPHERALS_0.SPI_FOR_7_SEG_0.SPI_FOR_7_SEG_0.USPI.UCC.data_rx_q2 is reduced to a combinational gate by constant propagation.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\fic_3_address_generation\fic_3_address_generation.v":292:17:292:34|Removing instance APB_PASS_THROUGH_0 (in view: work.FIC_3_ADDRESS_GENERATION(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\camera_ddr\camera_ddr.v":720:10:720:20|Removing instance DDR_Write_0 (in view: work.CAMERA_DDR(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\camera_ddr\camera_ddr.v":662:23:662:46|Removing instance DDR_AXI4_ARBITER_PF_C0_0 (in view: work.CAMERA_DDR(verilog)) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.length_comb_pre[4] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.to_boundary_master_pre[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.unaligned_fixed_len_iter_pre[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.WrapLogLen_comb_pre[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.SameMstSlvSize_pre because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":251:32:251:62|Removing instance DWC_DownConv_Calc_Hold_Reg_Ctrl (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_64s_512s_32s_1s_4s_0_6s_63s_7s(verilog)) because it does not drive other instances.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.max_length[4] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.length[4] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.WrapLogLen_reg[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.rdCmdFifoWriteCtrl.SameMstSlvSize_reg is reduced to a combinational gate by constant propagation.
+Multibit Mux Optimization Enabled. 
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_readwidthconv.v":490:33:490:45|Removing instance genblk1\.byte2bit_inst (in view: work.caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s(verilog)) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_hold_reg_rd.v":79:2:79:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.genblk1.caxi4interconnect_DWC_DownConv_Hold_Reg_Rd.slaveSize_one_hot_hold[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.genblk1.caxi4interconnect_DWC_DownConv_Hold_Reg_Rd.sizeCnt_comb_P1[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_hold_reg_rd.v":79:2:79:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.genblk1.caxi4interconnect_DWC_DownConv_Hold_Reg_Rd.sizeCnt_comb_EQ_SizeMax because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.readWidthConv.genblk1.caxi4interconnect_DWC_DownConv_Hold_Reg_Rd.sizeCnt_comb_P1[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo.v":99:6:99:8|Removing instance genblk1\[0\]\.ram (in view: work.caxi4interconnect_FIFO_64s_41s_41s_63s_128s_64s_6s_128s_63s_1(verilog)) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.length_comb_pre[4] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.to_boundary_master_pre[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.unaligned_fixed_len_iter_pre[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.WrapLogLen_comb_pre[0] because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":125:2:125:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.SameMstSlvSize_pre because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.DWC_DownConv_preCalcCmdFifoWrCtrl_inst.tot_len_pre[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_precalccmdfifowrctrl.v":251:32:251:62|Removing instance DWC_DownConv_Calc_Hold_Reg_Ctrl (in view: work.caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_64s_512s_32s_1s_4s_1_6s_63s_7s(verilog)) because it does not drive other instances.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.max_length[4] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.length[4] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.WrapLogLen_reg[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.wrCmdFifoWriteCtrl.SameMstSlvSize_reg is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":379:3:379:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.widthConvwr.SLAVE_WUSER[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":800:3:800:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.widthConvwr.master_valid_data_reg is reduced to a combinational gate by constant propagation.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_hold_reg_wr.v":73:2:73:7|Removing sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.caxi4interconnect_DWC_DownConv_Hold_Reg_Wr.sizeCnt_comb_EQ_SizeMax because it is equivalent to instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.caxi4interconnect_DWC_DownConv_Hold_Reg_Wr.sizeCnt_comb_P1[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":913:3:913:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.widthConvwr.fixed_burst_f1 is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":905:3:905:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.widthConvwr.fixed_burst_det_reg is reduced to a combinational gate by constant propagation.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":635:4:635:15|Removing instance genblk2\.mstrProtConv (in view: work.caxi4interconnect_MasterConvertor_Z13_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":869:4:869:10|Removing instance mstrCDC (in view: work.caxi4interconnect_MasterConvertor_Z13_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":519:4:519:9|Removing instance slvdwc (in view: work.caxi4interconnect_SlaveConvertor_Z17_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":751:4:751:9|Removing instance slvCDC (in view: work.caxi4interconnect_SlaveConvertor_Z17_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\coreaxi4interconnect.v":9611:2:9611:6|Removing instance axicb (in view: work.COREAXI4INTERCONNECT_Z9_layer0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo.v":99:6:99:8|Removing instance genblk1\[0\]\.ram (in view: work.caxi4interconnect_FIFO_256s_5s_5s_255s_0s_256s_8s_0s_255s_0(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\fifo.v":99:6:99:8|Removing instance genblk1\[0\]\.ram (in view: work.caxi4interconnect_FIFO_256s_5s_5s_255s_0s_256s_8s_0s_255s_1(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\imx219_if_top\imx219_if_top.v":207:23:207:46|Removing instance mipicsi2rxdecoderPF_C0_0 (in view: work.IMX219_IF_TOP(verilog)) because it does not drive other instances.
+@N: BN115 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\imx219_if_top\imx219_if_top.v":190:16:190:32|Removing instance CORERESET_PF_C3_0 (in view: work.IMX219_IF_TOP(verilog)) because it does not drive other instances.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipi_training_lite\1.0.0\rtl\mipi_training_lite.v":133:0:133:5|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.delay_data_reg[3] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.delay_data_reg[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipi_training_lite\1.0.0\rtl\mipi_training_lite.v":133:0:133:5|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.delay_data_reg[4] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.delay_data_reg[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipi_training_lite\1.0.0\rtl\mipi_training_lite.v":133:0:133:5|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.flg_threshold_reg[3] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.flg_threshold_reg[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipi_training_lite\1.0.0\rtl\mipi_training_lite.v":133:0:133:5|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C1_0.MIPI_TRAINING_LITE_C1_0.delay_data_reg[3] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C1_0.MIPI_TRAINING_LITE_C1_0.delay_data_reg[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipi_training_lite\1.0.0\rtl\mipi_training_lite.v":133:0:133:5|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C1_0.MIPI_TRAINING_LITE_C1_0.delay_data_reg[4] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C1_0.MIPI_TRAINING_LITE_C1_0.delay_data_reg[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\microchip\solutioncore\mipi_training_lite\1.0.0\rtl\mipi_training_lite.v":133:0:133:5|Removing sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C1_0.MIPI_TRAINING_LITE_C1_0.flg_threshold_reg[3] because it is equivalent to instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C1_0.MIPI_TRAINING_LITE_C1_0.flg_threshold_reg[1]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":1203:3:1203:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.restart_reg_0[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":1214:3:1214:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.skip_trng_reg_0[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":1203:3:1203:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.restart_reg_2[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":1214:3:1214:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.skip_trng_reg[2] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":1203:3:1203:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.restart_edge_reg_0[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":1203:3:1203:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.restart_edge_reg_2[0] is reduced to a combinational gate by constant propagation.
+@W: MO129 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":652:3:652:8|Sequential instance CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.COREBCLKSCLKALIGN_0.PF_IOD_GENERIC_RX_C0_TR_0.genblk1.U_ICB_BCLKSCLKALIGN.internal_rst_en_1 is reduced to a combinational gate by constant propagation.
+
+Finished optimization across hierarchy (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 664MB peak: 664MB)
+
+
+Started DisTri Cleanup (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 664MB peak: 665MB)
+
+
+Finished DisTri Cleanup (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 664MB peak: 665MB)
+
+@N: FP130 |Promoting Net FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.arst_aclk_sync.sysReset_arst on CLKINT  I_2 
+@N: FP130 |Promoting Net CLOCKS_AND_RESETS_0.RESET_FIC_0_CLK.CORERESET_0.dff_arst on CLKINT  I_2 
+@N: FP130 |Promoting Net FIC_0_PERIPHERALS_0.DMA_INITIATOR_inst_0.DMA_INITIATOR_0.arst_aclk_sync.sysReset_arst on CLKINT  I_2 
+@N: FP130 |Promoting Net CLOCKS_AND_RESETS_0.RESET_FIC_3_CLK.CORERESET_0.dff_arst on CLKINT  I_2 
+@N: FP130 |Promoting Net CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.arst_aclk_sync.sysReset_arst on CLKINT  I_2 
+@N: FP130 |Promoting Net CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_FIFO_Y on CLKINT  I_1 
+@N: FP130 |Promoting Net CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0.RX_DQS_90[0] on CLKINT  I_1 
+@N: FP130 |Promoting Net CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_CASCADED_Y on CLKINT  I_2 
+@N: FX1185 |Applying syn_allowed_resources blockrams=2 on compile point caxi4interconnect_MasterConvertor_Z13_layer0 
+@N: FX1185 |Applying syn_allowed_resources blockrams=12 on compile point COREAXI4INTERCONNECT_Z36_layer0 
+@N: FX1185 |Applying syn_allowed_resources blockrams=5 on compile point caxi4interconnect_SlaveConvertor_Z80_layer0 
+@N: FX1185 |Applying syn_allowed_resources blockrams=12 on compile point caxi4interconnect_SlaveConvertor_Z73_layer0 
+@N: FX1185 |Applying syn_allowed_resources blockrams=3 on compile point COREAXI4INTERCONNECT_Z63_layer0 
+@N: FX1185 |Applying syn_allowed_resources blockrams=2 on compile point miv_ihc_core_Z93_layer0 
+@N: FX1184 |Applying syn_allowed_resources blockrams=308 on top level netlist MPFS_DISCOVERY_KIT 
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:15s; CPU Time elapsed 0h:00m:15s; Memory used current: 675MB peak: 675MB)
+
+
+
+Clock Summary
+******************
+
+          Start                                                                                Requested     Requested     Clock        Clock                                           Clock
+Level     Clock                                                                                Frequency     Period        Type         Group                                           Load 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+0 -       System                                                                               100.0 MHz     10.000        system       system_clkgroup                                 0    
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_3, Inferred_clkgroup_0_4      10300
+                                                                                                                                                                                             
+0 -       PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     100.0 MHz     10.000        inferred     Inferred_clkgroup_7, Inferred_clkgroup_0_8      1277 
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     100.0 MHz     10.000        inferred     Inferred_clkgroup_0, Inferred_clkgroup_0_1      1206 
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_1, Inferred_clkgroup_0_2      927  
+                                                                                                                                                                                             
+0 -       PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          100.0 MHz     10.000        inferred     Inferred_clkgroup_9, Inferred_clkgroup_0_10     9    
+                                                                                                                                                                                             
+0 -       MPFS_DISCOVERY_KIT|REF_CLK_50MHz                                                     100.0 MHz     10.000        inferred     Inferred_clkgroup_4, Inferred_clkgroup_0_5      2    
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_2, Inferred_clkgroup_0_3      1    
+=============================================================================================================================================================================================
+
+
+
+Clock Load Summary
+***********************
+
+                                                                                     Clock     Source                                                                                                                 Clock Pin                                                                                                       Non-clock Pin     Non-clock Pin                                                                                        
+Clock                                                                                Load      Pin                                                                                                                    Seq Example                                                                                                     Seq Example       Comb Example                                                                                         
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                                                               0         -                                                                                                                      -                                                                                                               -                 -                                                                                                    
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      10300     CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT0(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_0_ACLK                                                         -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_0.I(BUFG)                                       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     1277      CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_CLK_DIV_FIFO.I_CDD.Y_DIV(ICB_CLKDIVDELAY)     CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0.I_LANECTRL.FAB_CLK          -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLKINT_0.I(BUFG)               
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     1206      CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT3(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_3_PCLK                                                         -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_12.I(BUFG)                                      
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      927       CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT2(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_2_ACLK                                                         -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_8.I(BUFG)                                       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          9         CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLK_0.Y(INBUF_DIFF)                              CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0.I_LANECTRL.HS_IO_CLK[1]     -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_CASCADED.A(HS_IO_CLK)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+MPFS_DISCOVERY_KIT|REF_CLK_50MHz                                                     2         REF_CLK_50MHz(port)                                                                                                    CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.REF_CLK_0                                              -                 CLOCKS_AND_RESETS_0.CLKINT_REF_CLK_50MHz.I(BUFG)                                                     
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                      1         CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT1(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_1_ACLK                                                         -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_4.I(BUFG)                                       
+=============================================================================================================================================================================================================================================================================================================================================================================================================================================================
+
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock which controls 1206 sequential elements including CLOCKS_AND_RESETS_0.RESET_FIC_3_CLK.CORERESET_0.dff_15[0]. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4crossbar\resetsycnc.v":43:0:43:5|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock which controls 927 sequential elements including CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.arst_aclk_sync.sysReset_f1. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\mpfs_discovery_kit_mss\mpfs_discovery_kit_mss.v":1098:40:1098:44|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock which controls 1 sequential elements including MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock which controls 10300 sequential elements including CLOCKS_AND_RESETS_0.RESET_FIC_0_CLK.CORERESET_0.dff_15[0]. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_ccc_c2\pf_ccc_c2_0\pf_ccc_c2_pf_ccc_c2_0_pf_ccc.v":39:12:39:21|Found inferred clock MPFS_DISCOVERY_KIT|REF_CLK_50MHz which controls 2 sequential elements including CAMERA_DDR_1.IMX219_IF_TOP_0.PF_CCC_C2_0.PF_CCC_C2_0.pll_inst_0. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\corereset_pf_c2\corereset_pf_c2_0\core\corereset_pf.v":58:0:58:5|Found inferred clock PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock which controls 1277 sequential elements including CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.CORERESET_PF_C2_0.CORERESET_PF_C2_0.dff_15[0]. This clock has no specified timing constraint which may adversely impact design performance. 
+@W: MT530 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\pf_iod_generic_rx_c0\pf_clk_div_fifo\pf_iod_generic_rx_c0_pf_clk_div_fifo_pf_clk_div_delay.v":26:60:26:64|Found inferred clock PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock which controls 9 sequential elements including CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_CLK_DIV_FIFO.I_CDD. This clock has no specified timing constraint which may adversely impact design performance. 
+
+@N: MF670 |Compile point name of library lib:work is being changed from DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAController_Z31_layer0 to DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle
+@N: MF670 |Compile point name of library lib:work is being changed from caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s to caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:20s; CPU Time elapsed 0h:00m:20s; Memory used current: 604MB peak: 675MB)
+
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_67s_0_1_3_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_67s_0_1_3_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_67s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_67s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_78s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_78s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_7s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_7s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_68s_0_1_3_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_68s_0_1_3_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_68s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_68s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_73s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_73s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_79s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_79s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_8s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_8s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine clkalign_curr_state[63:0] (in view: work.ICB_BCLKSCLKALIGN_Z19_layer0(verilog))
+original code -> new code
+   000000 -> 000000
+   000001 -> 000001
+   000010 -> 000011
+   000011 -> 000010
+   000100 -> 000110
+   000101 -> 000111
+   000110 -> 000101
+   000111 -> 000100
+   001000 -> 001100
+   001001 -> 001101
+   001010 -> 001111
+   001011 -> 001110
+   001100 -> 001010
+   001101 -> 001011
+   001110 -> 001001
+   001111 -> 001000
+   010000 -> 011000
+   010001 -> 011001
+   010010 -> 011011
+   010011 -> 011010
+   010100 -> 011110
+   010101 -> 011111
+   010110 -> 011101
+   010111 -> 011100
+   011000 -> 010100
+   011001 -> 010101
+   011010 -> 010111
+   011011 -> 010110
+   011100 -> 010010
+   011101 -> 010011
+   011110 -> 010001
+   011111 -> 010000
+   100000 -> 110000
+   100001 -> 110001
+   100010 -> 110011
+   100011 -> 110010
+   100100 -> 110110
+   100101 -> 110111
+   100110 -> 110101
+   100111 -> 110100
+   101000 -> 111100
+   101001 -> 111101
+   101010 -> 111111
+   101011 -> 111110
+   101100 -> 111010
+   101101 -> 111011
+   101110 -> 111001
+   101111 -> 111000
+   110000 -> 101000
+   110001 -> 101001
+   110010 -> 101011
+   110011 -> 101010
+   110100 -> 101110
+   110101 -> 101111
+   110110 -> 101101
+   110111 -> 101100
+   111000 -> 100100
+   111001 -> 100101
+   111010 -> 100111
+   111011 -> 100110
+   111100 -> 100010
+   111101 -> 100011
+   111110 -> 100001
+   111111 -> 100000
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\corebclksclkalign\3.0.100\rtl\vlog\core\icb_bclksclkalign.v":214:3:214:8|There are no possible illegal states for state machine clkalign_curr_state[63:0] (in view: work.ICB_BCLKSCLKALIGN_Z19_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[8:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4LiteTARGETCtrl(verilog))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine currRdState[21:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_bufferDescriptors_Z23_layer0(verilog))
+original code -> new code
+   0000000000000000000001 -> 0000000000000000000001
+   0000000000000000000010 -> 0000000000000000000010
+   0000000000000000000100 -> 0000000000000000000100
+   0000000000000000001000 -> 0000000000000000001000
+   0000000000000000010000 -> 0000000000000000010000
+   0000000000000000100000 -> 0000000000000000100000
+   0000000000000001000000 -> 0000000000000001000000
+   0000000000000010000000 -> 0000000000000010000000
+   0000000000000100000000 -> 0000000000000100000000
+   0000000000001000000000 -> 0000000000001000000000
+   0000000000010000000000 -> 0000000000010000000000
+   0000000000100000000000 -> 0000000000100000000000
+   0000000001000000000000 -> 0000000001000000000000
+   0000000010000000000000 -> 0000000010000000000000
+   0000000100000000000000 -> 0000000100000000000000
+   0000001000000000000000 -> 0000001000000000000000
+   0000010000000000000000 -> 0000010000000000000000
+   0000100000000000000000 -> 0000100000000000000000
+   0001000000000000000000 -> 0001000000000000000000
+   0010000000000000000000 -> 0010000000000000000000
+   0100000000000000000000 -> 0100000000000000000000
+   1000000000000000000000 -> 1000000000000000000000
+Encoding state machine currWrState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_bufferDescriptors_Z23_layer0(verilog))
+original code -> new code
+   01 -> 0
+   10 -> 1
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_buffer_descriptors.v":453:0:453:5|There are no possible illegal states for state machine currWrState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_bufferDescriptors_Z23_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiterWAck_4s_1_2(verilog))
+original code -> new code
+   01 -> 0
+   10 -> 1
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_round_robin_arbiter_w_ack.v":166:0:166:5|There are no possible illegal states for state machine currState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiterWAck_4s_1_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiterWAck_3s_1_2(verilog))
+original code -> new code
+   01 -> 0
+   10 -> 1
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_round_robin_arbiter_w_ack.v":166:0:166:5|There are no possible illegal states for state machine currState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiterWAck_3s_1_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[4:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_dscrptrSrcMux_Z24_layer0(verilog))
+original code -> new code
+   00001 -> 00001
+   00010 -> 00010
+   00100 -> 00100
+   01000 -> 01000
+   10000 -> 10000
+Encoding state machine currState[7:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_extDscrptrFetchFSM_Z25_layer0(verilog))
+original code -> new code
+   00000001 -> 00000001
+   00000010 -> 00000010
+   00000100 -> 00000100
+   00001000 -> 00001000
+   00010000 -> 00010000
+   00100000 -> 00100000
+   01000000 -> 01000000
+   10000000 -> 10000000
+Encoding state machine currState[2:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAArbiter_Z26_layer0(verilog))
+original code -> new code
+   000 -> 00
+   010 -> 01
+   100 -> 10
+Encoding state machine currState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intStatusMux_2s_1_2(verilog))
+original code -> new code
+   01 -> 0
+   10 -> 1
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\dma_controller\dma_controller_0\rtl\vlog\core\coreaxi4dmacontroller_int_status_mux.v":97:0:97:5|There are no possible illegal states for state machine currState[1:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intStatusMux_2s_1_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[13:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intErrorCtrl_Z27_layer0(verilog))
+original code -> new code
+   00000000000001 -> 00000000000001
+   00000000000010 -> 00000000000010
+   00000000000100 -> 00000000000100
+   00000000001000 -> 00000000001000
+   00000000010000 -> 00000000010000
+   00000000100000 -> 00000000100000
+   00000001000000 -> 00000001000000
+   00000010000000 -> 00000010000000
+   00000100000000 -> 00000100000000
+   00001000000000 -> 00001000000000
+   00010000000000 -> 00010000000000
+   00100000000000 -> 00100000000000
+   01000000000000 -> 01000000000000
+   10000000000000 -> 10000000000000
+Encoding state machine currState[7:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_rdTranCtrl_Z28_layer0(verilog))
+original code -> new code
+   00000001 -> 00000001
+   00000010 -> 00000010
+   00000100 -> 00000100
+   00001000 -> 00001000
+   00010000 -> 00010000
+   00100000 -> 00100000
+   01000000 -> 01000000
+   10000000 -> 10000000
+Encoding state machine currState[2:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1(verilog))
+original code -> new code
+   001 -> 00
+   010 -> 01
+   100 -> 10
+Encoding state machine currState[8:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranCtrl_Z29_layer0(verilog))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine currStateWr[10:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0(verilog))
+original code -> new code
+   0000000000001 -> 00000000001
+   0000000000010 -> 00000000010
+   0000000000100 -> 00000000100
+   0000000001000 -> 00000001000
+   0000000010000 -> 00000010000
+   0000000100000 -> 00000100000
+   0000001000000 -> 00001000000
+   0000010000000 -> 00010000000
+   0000100000000 -> 00100000000
+   0001000000000 -> 01000000000
+   0010000000000 -> 10000000000
+Encoding state machine currStateRd[8:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0(verilog))
+original code -> new code
+   0000000000001 -> 000000001
+   0000000000010 -> 000000010
+   0000000000100 -> 000000100
+   0000000001000 -> 000001000
+   0000000010000 -> 000010000
+   0000000100000 -> 000100000
+   0000001000000 -> 001000000
+   0000010000000 -> 010000000
+   0000100000000 -> 100000000
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_4(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_4(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_76s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_76s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_82s_0_1_3_2_COREAXI4INTERCONNECT_Z36_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_82s_0_1_3_2_COREAXI4INTERCONNECT_Z36_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_11s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_11s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_2(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_2(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_4_COREAXI4INTERCONNECT_Z36_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_4_COREAXI4INTERCONNECT_Z36_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[7:0] (in view: work.caxi4interconnect_DERR_Slave_Z62_layer0(verilog))
+original code -> new code
+   000 -> 00000001
+   001 -> 00000010
+   010 -> 00000100
+   011 -> 00001000
+   100 -> 00010000
+   101 -> 00100000
+   110 -> 01000000
+   111 -> 10000000
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_3(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_3(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_71s_0_1_3_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_76s_0_1_3_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_76s_0_1_3_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_82s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_82s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_11s_0_1_3_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_11s_0_1_3_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_6(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_6(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_5(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_5(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_4_COREAXI4INTERCONNECT_Z63_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_4_COREAXI4INTERCONNECT_Z63_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z80_layer0_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z80_layer0_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z80_layer0_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z80_layer0_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z80_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z80_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z80_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z80_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z80_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z80_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z73_layer0_1(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z73_layer0_1(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z73_layer0_0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_72s_0_1_3_caxi4interconnect_SlaveConvertor_Z73_layer0_0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_4(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_77s_0_1_3_4(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z73_layer0(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_83s_0_1_3_2_caxi4interconnect_SlaveConvertor_Z73_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_4(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\regslicefull.v":183:1:183:6|There are no possible illegal states for state machine currState[3:0] (in view: work.caxi4interconnect_RegSliceFull_12s_0_1_3_4(verilog)); safe FSM implementation is not required.
+Encoding state machine currStateAWr[1:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog))
+original code -> new code
+   00 -> 0
+   01 -> 1
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvwrite.v":426:1:426:6|There are no possible illegal states for state machine currStateAWr[1:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine currStateARd[1:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0(verilog))
+original code -> new code
+   00 -> 0
+   01 -> 1
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slvaxi4protconvread.v":343:1:343:6|There are no possible illegal states for state machine currStateARd[1:0] (in view: work.caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0(verilog)); safe FSM implementation is not required.
+Encoding state machine main_state[15:0] (in view: work.lcd_controller_top(verilog))
+original code -> new code
+   0000 -> 0000000000000001
+   0001 -> 0000000000000010
+   0010 -> 0000000000000100
+   0011 -> 0000000000001000
+   0100 -> 0000000000010000
+   0101 -> 0000000000100000
+   0110 -> 0000000001000000
+   0111 -> 0000000010000000
+   1000 -> 0000000100000000
+   1001 -> 0000001000000000
+   1010 -> 0000010000000000
+   1011 -> 0000100000000000
+   1100 -> 0001000000000000
+   1101 -> 0010000000000000
+   1110 -> 0100000000000000
+   1111 -> 1000000000000000
+Encoding state machine seq_step[8:0] (in view: work.lcd_controller_top(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine tx_state[7:0] (in view: work.lcd_controller_top(verilog))
+original code -> new code
+   000 -> 000
+   001 -> 001
+   010 -> 010
+   011 -> 011
+   100 -> 100
+   101 -> 101
+   110 -> 110
+   111 -> 111
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\hdl\lcd_controller.v":80:4:80:9|There are no possible illegal states for state machine tx_state[7:0] (in view: work.lcd_controller_top(verilog)); safe FSM implementation is not required.
+Encoding state machine xmit_state[6:0] (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_Tx_async_0s_1s_0s_1s_2s_3s_4s_5s_6s(verilog))
+original code -> new code
+   00000000000000000000000000000000 -> 0000001
+   00000000000000000000000000000001 -> 0000010
+   00000000000000000000000000000010 -> 0000100
+   00000000000000000000000000000011 -> 0001000
+   00000000000000000000000000000100 -> 0010000
+   00000000000000000000000000000101 -> 0100000
+   00000000000000000000000000000110 -> 1000000
+Encoding state machine rx_state[3:0] (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_Rx_async_0s_1s_0s_1s_2s_3s(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\coreuartapb_c0\coreuartapb_c0_0\rtl\vlog\core\rx_async.v":286:0:286:5|There are no possible illegal states for state machine rx_state[3:0] (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_Rx_async_0s_1s_0s_1s_2s_3s(verilog)); safe FSM implementation is not required.
+Encoding state machine rx_state[3:0] (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\coreuartapb_c0\coreuartapb_c0_0\rtl\vlog\core\coreuart.v":293:0:293:5|There are no possible illegal states for state machine rx_state[3:0] (in view: work.CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s(verilog)); safe FSM implementation is not required.
+Encoding state machine fsm[3:0] (in view: work.miv_ihc_apb_target_0s_32s_32s(verilog))
+original code -> new code
+   00 -> 00
+   01 -> 01
+   10 -> 10
+   11 -> 11
+@N: MO225 :"c:\discovery-kit-reference-design-lcd-lvgl\mpfs_discovery\component\work\miv_ihc_c0\miv_ihc_c0_0\rtl\core\core_merged\miv_ihc_core_merged.v":3403:0:3403:5|There are no possible illegal states for state machine fsm[3:0] (in view: work.miv_ihc_apb_target_0s_32s_32s(verilog)); safe FSM implementation is not required.
+Encoding state machine mtx_state[5:0] (in view: CORESPI_LIB.spi_chanctrl_Z107_layer0(verilog))
+original code -> new code
+   0000 -> 000001
+   0001 -> 000010
+   0010 -> 000100
+   0111 -> 001000
+   1000 -> 010000
+   1001 -> 100000
+Encoding state machine SCLI_ff_reg_0[13:0] (in view: work.COREI2C_COREI2CREAL_Z86_layer0(verilog))
+original code -> new code
+   0000 -> 00000000000001
+   0001 -> 00000000000010
+   0010 -> 00000000000100
+   0011 -> 00000000001000
+   0100 -> 00000000010000
+   0101 -> 00000000100000
+   0110 -> 00000001000000
+   0111 -> 00000010000000
+   1000 -> 00000100000000
+   1001 -> 00001000000000
+   1010 -> 00010000000000
+   1011 -> 00100000000000
+   1100 -> 01000000000000
+   1101 -> 10000000000000
+Encoding state machine fsmsync[7:0] (in view: work.COREI2C_COREI2CREAL_Z86_layer0(verilog))
+original code -> new code
+   000 -> 00000001
+   001 -> 00000010
+   010 -> 00000100
+   011 -> 00001000
+   100 -> 00010000
+   101 -> 00100000
+   110 -> 01000000
+   111 -> 10000000
+Encoding state machine fsmdet[6:0] (in view: work.COREI2C_COREI2CREAL_Z86_layer0(verilog))
+original code -> new code
+   000 -> 0000001
+   001 -> 0000010
+   010 -> 0000100
+   011 -> 0001000
+   100 -> 0010000
+   101 -> 0100000
+   110 -> 1000000
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:20s; CPU Time elapsed 0h:00m:20s; Memory used current: 610MB peak: 675MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:21s; CPU Time elapsed 0h:00m:21s; Memory used current: 618MB peak: 675MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:22s; CPU Time elapsed 0h:00m:22s; Memory used current: 386MB peak: 675MB)
+
+Process took 0h:00m:22s realtime, 0h:00m:22s cputime
+# Fri Dec 25 13:45:50 2026
+
+###########################################################]

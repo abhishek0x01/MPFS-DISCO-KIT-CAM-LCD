@@ -1,0 +1,62 @@
+Resource Usage Report for MPFS_DISCOVERY_KIT 
+
+Mapping to part: mpfs095tfcvg784-1
+Cell usage:
+AND2            4 uses
+AND3            1 use
+AND4            2 uses
+CLKINT          13 uses
+DRI             1 use
+HS_IO_CLK       3 uses
+ICB_CLKDIVDELAY  2 uses
+INBUF_DIFF_MIPI  2 uses
+INIT            1 use
+INV             8 uses
+IOD             3 uses
+LANECTRL        1 use
+MSS             1 use
+MX2             18 uses
+OR2             7 uses
+OR3             64 uses
+OR4             1600 uses
+PLL             2 uses
+CFG1           118 uses
+CFG2           2292 uses
+CFG3           4716 uses
+CFG4           5602 uses
+
+Carry cells:
+ARI1            2447 uses - used for arithmetic functions
+ARI1            814 uses - used for Wide-Mux implementation
+Total ARI1      3261 uses
+
+
+Sequential Cells: 
+SLE            11102 uses
+
+DSP Blocks:    0 of 292 (0%)
+
+I/O ports: 141
+I/O primitives: 130
+BIBUF          34 uses
+BIBUF_DIFF     2 uses
+INBUF          19 uses
+INBUF_DIFF     3 uses
+OUTBUF         70 uses
+OUTBUF_DIFF    2 uses
+
+
+Global Clock Buffers: 13
+
+Total LUTs:    15989
+
+Extra resources required for RAM and MACC_PA interface logic during P&R:
+
+RAM64X12 Interface Logic : SLEs = 720; LUTs = 720;
+RAM1K20  Interface Logic : SLEs = 6228; LUTs = 6228;
+MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
+
+Total number of SLEs after P&R:  11102 + 720 + 6228 + 0 = 18050;
+Total number of LUTs after P&R:  15989 + 720 + 6228 + 0 = 22937;
+

@@ -1,0 +1,16 @@
+
+fsm_encoding {11253122531} onehot
+
+fsm_state_encoding {11253122531} idle {000001}
+
+fsm_state_encoding {11253122531} scan {000010}
+
+fsm_state_encoding {11253122531} assign_req {000100}
+
+fsm_state_encoding {11253122531} assign_req_1 {001000}
+
+fsm_state_encoding {11253122531} wait_for_ack {010000}
+
+fsm_state_encoding {11253122531} wait_for_done {100000}
+
+fsm_registers {11253122531} {s_state[0]}  {s_state[1]}  {s_state[2]}  {s_state[3]}  {s_state[4]}  {s_state[5]} 

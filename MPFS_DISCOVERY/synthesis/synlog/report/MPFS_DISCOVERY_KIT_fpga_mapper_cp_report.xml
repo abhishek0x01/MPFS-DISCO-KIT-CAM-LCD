@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- *************************************************************************************
+FILE DESCRIPTION
+The file contains the information about all compile points from mapper to be displayed as part of the summary report.
+*******************************************************************************************-->
+<report_table display_priority="4" name="Compile Points Summary">
+<row>
+<data>Name</data>
+<data>Status</data>
+<data>Reason</data>
+<data>Real Time</data>
+<data>CPU Time</data>
+</row>
+<row>
+<data>
+<value>caxi4interconnect_SlaveConvertor_Z73_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_SlaveConvertor_Z73_layer0\caxi4interconnect_SlaveConvertor_Z73_layer0.srr</data>
+</report_link>
+</data>
+<data>Unchanged</data>
+<data>-</data>
+<data>0h:00m:24s</data>
+<data>0h:00m:24s</data>
+</row>
+<row>
+<data>
+<value>DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle\DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Design changed</data>
+<data>0h:00m:08s</data>
+<data>0h:00m:09s</data>
+</row>
+<row>
+<data>
+<value>DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0\DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Design changed</data>
+<data>0h:00m:14s</data>
+<data>0h:00m:14s</data>
+</row>
+<row>
+<data>
+<value>miv_ihc_core_Z93_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\miv_ihc_core_Z93_layer0\miv_ihc_core_Z93_layer0.srr</data>
+</report_link>
+</data>
+<data>Unchanged</data>
+<data>-</data>
+<data>0h:00m:07s</data>
+<data>0h:00m:08s</data>
+</row>
+<row>
+<data>
+<value>caxi4interconnect_SlaveConvertor_Z80_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_SlaveConvertor_Z80_layer0\caxi4interconnect_SlaveConvertor_Z80_layer0.srr</data>
+</report_link>
+</data>
+<data>Unchanged</data>
+<data>-</data>
+<data>0h:00m:21s</data>
+<data>0h:00m:21s</data>
+</row>
+<row>
+<data>
+<value>caxi4interconnect_MasterConvertor_Z13_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_MasterConvertor_Z13_layer0\caxi4interconnect_MasterConvertor_Z13_layer0.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Design changed</data>
+<data>0h:00m:06s</data>
+<data>0h:00m:06s</data>
+</row>
+<row>
+<data>
+<value>caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Design changed</data>
+<data>0h:00m:02s</data>
+<data>0h:00m:02s</data>
+</row>
+<row>
+<data>
+<value>COREAXI4INTERCONNECT_Z36_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\COREAXI4INTERCONNECT_Z36_layer0\COREAXI4INTERCONNECT_Z36_layer0.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Interface of Compile Point changed</data>
+<data>0h:00m:22s</data>
+<data>0h:00m:22s</data>
+</row>
+<row>
+<data>
+<value>COREAXI4INTERCONNECT_Z63_layer0</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\COREAXI4INTERCONNECT_Z63_layer0\COREAXI4INTERCONNECT_Z63_layer0.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Interface of Compile Point changed</data>
+<data>0h:00m:50s</data>
+<data>0h:00m:50s</data>
+</row>
+<row>
+<data>
+<value>MPFS_DISCOVERY_KIT</value>
+<report_link name="Report">
+<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.srr</data>
+</report_link>
+</data>
+<data>Remapped</data>
+<data>Interface of a contained Compile Point changed</data>
+<data>0h:00m:54s</data>
+<data>0h:00m:54s</data>
+</row>
+</report_table>

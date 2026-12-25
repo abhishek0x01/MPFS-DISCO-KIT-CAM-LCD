@@ -1,0 +1,303 @@
+
+Copyright (C) 1994-2025 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: W-2025.03M-SP1-1
+Install: C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: DESKTOP-09D3QNJ
+
+Implementation : synthesis
+
+# Written on Fri Dec 25 13:45:49 2026
+
+##### DESIGN INFO #######################################################
+
+Top View:                "MPFS_DISCOVERY_KIT"
+Constraint File(s):      "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\synthesis.fdc"
+
+
+
+
+##### SUMMARY ############################################################
+
+Found 0 issues in 0 out of 22 constraints
+
+
+##### DETAILS ############################################################
+
+
+Clock Summary
+*************
+
+          Start                                                                                Requested     Requested     Clock        Clock                                           Clock
+Level     Clock                                                                                Frequency     Period        Type         Group                                           Load 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_3, Inferred_clkgroup_0_4      10227
+                                                                                                                                                                                             
+0 -       PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     100.0 MHz     10.000        inferred     Inferred_clkgroup_7, Inferred_clkgroup_0_8      1219 
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     100.0 MHz     10.000        inferred     Inferred_clkgroup_0, Inferred_clkgroup_0_1      1200 
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_1, Inferred_clkgroup_0_2      907  
+                                                                                                                                                                                             
+0 -       PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          100.0 MHz     10.000        inferred     Inferred_clkgroup_9, Inferred_clkgroup_0_10     9    
+                                                                                                                                                                                             
+0 -       MPFS_DISCOVERY_KIT|REF_CLK_50MHz                                                     100.0 MHz     10.000        inferred     Inferred_clkgroup_4, Inferred_clkgroup_0_5      2    
+                                                                                                                                                                                             
+0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_2, Inferred_clkgroup_0_3      1    
+=============================================================================================================================================================================================
+
+
+Clock Load Summary
+******************
+
+                                                                                     Clock     Source                                                                                                                 Clock Pin                                                                                                              Non-clock Pin     Non-clock Pin                                                                                        
+Clock                                                                                Load      Pin                                                                                                                    Seq Example                                                                                                            Seq Example       Comb Example                                                                                         
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      10227     CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT0(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_0_ACLK                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_0.I(BUFG)                                       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     1219      CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_CLK_DIV_FIFO.I_CDD.Y_DIV(ICB_CLKDIVDELAY)     CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.MIPI_TRAINING_LITE_C0_0.MIPI_TRAINING_LITE_C0_0.lp_shift_reg_0[0].C     -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLKINT_0.I(BUFG)               
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     1200      CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT3(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_3_PCLK                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_12.I(BUFG)                                      
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      907       CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT2(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_2_ACLK                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_8.I(BUFG)                                       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          9         CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLK_0.Y(INBUF_DIFF)                              CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0.I_LANECTRL.HS_IO_CLK[1]            -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_CASCADED.A(HS_IO_CLK)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+MPFS_DISCOVERY_KIT|REF_CLK_50MHz                                                     2         REF_CLK_50MHz(port)                                                                                                    CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.REF_CLK_0                                                     -                 CLOCKS_AND_RESETS_0.CLKINT_REF_CLK_50MHz.I(BUFG)                                                     
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                      1         CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT1(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_1_ACLK                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_4.I(BUFG)                                       
+====================================================================================================================================================================================================================================================================================================================================================================================================================================================================
+
+
+
+Clock Relationships
+*******************
+
+Starting                                                                             Ending                                                                               |     rise to rise     |     fall to fall     |     rise to fall     |     fall to rise                     
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+System                                                                               PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     |     10.000           |     No paths         |     No paths         |     No paths                         
+System                                                                               PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      |     10.000           |     No paths         |     No paths         |     No paths                         
+System                                                                               PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      |     10.000           |     No paths         |     No paths         |     No paths                         
+System                                                                               PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     |     10.000           |     No paths         |     No paths         |     No paths                         
+System                                                                               PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          |     10.000           |     No paths         |     No paths         |     No paths                         
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     |     10.000           |     No paths         |     No paths         |     No paths                         
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      |     10.000           |     No paths         |     No paths         |     No paths                         
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     |     Diff grp         |     No paths         |     Diff grp         |     No paths                         
+PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      |     10.000           |     No paths         |     No paths         |     No paths                         
+PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     |     10.000           |     No paths         |     5.000            |     No paths                         
+=====================================================================================================================================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+Unconstrained Start/End Points
+******************************
+
+p:ACT_N
+p:A[0]
+p:A[1]
+p:A[2]
+p:A[3]
+p:A[4]
+p:A[5]
+p:A[6]
+p:A[7]
+p:A[8]
+p:A[9]
+p:A[10]
+p:A[11]
+p:A[12]
+p:A[13]
+p:BA[0]
+p:BA[1]
+p:BG0
+p:CAM1_RXD[0]
+p:CAM1_RXD[1]
+p:CAM1_RX_CLK_N
+p:CAM1_RX_CLK_P
+p:CAM_EN (bidir end point)
+p:CAM_EN (bidir start point)
+p:CAM_GPIO (bidir end point)
+p:CAM_GPIO (bidir start point)
+p:CAM_I2C_SCL (bidir end point)
+p:CAM_I2C_SCL (bidir start point)
+p:CAM_I2C_SDA (bidir end point)
+p:CAM_I2C_SDA (bidir start point)
+p:CAS_N
+p:CK0
+p:CK0_N
+p:CKE0
+p:CS0_N
+p:DIP1
+p:DIP2
+p:DIP3
+p:DIP4
+p:DIP5
+p:DIP6
+p:DIP7
+p:DIP8
+p:DM[0]
+p:DM[1]
+p:DQS[0] (bidir end point)
+p:DQS[0] (bidir start point)
+p:DQS[1] (bidir end point)
+p:DQS[1] (bidir start point)
+p:DQS_N[0] (bidir end point)
+p:DQS_N[0] (bidir start point)
+p:DQS_N[1] (bidir end point)
+p:DQS_N[1] (bidir start point)
+p:DQ[0] (bidir end point)
+p:DQ[0] (bidir start point)
+p:DQ[1] (bidir end point)
+p:DQ[1] (bidir start point)
+p:DQ[2] (bidir end point)
+p:DQ[2] (bidir start point)
+p:DQ[3] (bidir end point)
+p:DQ[3] (bidir start point)
+p:DQ[4] (bidir end point)
+p:DQ[4] (bidir start point)
+p:DQ[5] (bidir end point)
+p:DQ[5] (bidir start point)
+p:DQ[6] (bidir end point)
+p:DQ[6] (bidir start point)
+p:DQ[7] (bidir end point)
+p:DQ[7] (bidir start point)
+p:DQ[8] (bidir end point)
+p:DQ[8] (bidir start point)
+p:DQ[9] (bidir end point)
+p:DQ[9] (bidir start point)
+p:DQ[10] (bidir end point)
+p:DQ[10] (bidir start point)
+p:DQ[11] (bidir end point)
+p:DQ[11] (bidir start point)
+p:DQ[12] (bidir end point)
+p:DQ[12] (bidir start point)
+p:DQ[13] (bidir end point)
+p:DQ[13] (bidir start point)
+p:DQ[14] (bidir end point)
+p:DQ[14] (bidir start point)
+p:DQ[15] (bidir end point)
+p:DQ[15] (bidir start point)
+p:FTDI_UART_D_RXD
+p:FTDI_UART_D_TXD
+p:GPIO_1_9_OUT
+p:GPIO_1_20_OUT
+p:LED1
+p:LED2
+p:LED3
+p:LED4
+p:LED5
+p:LED6
+p:LED7
+p:MAC_0_MDC
+p:MBUS_AN
+p:MBUS_I2C_SCL (bidir end point)
+p:MBUS_I2C_SCL (bidir start point)
+p:MBUS_I2C_SDA (bidir end point)
+p:MBUS_I2C_SDA (bidir start point)
+p:MBUS_PWM
+p:MBUS_RST
+p:MBUS_SPI_CLK (bidir end point)
+p:MBUS_SPI_CLK (bidir start point)
+p:MBUS_SPI_CS (bidir end point)
+p:MBUS_SPI_CS (bidir start point)
+p:MBUS_SPI_MISO
+p:MBUS_SPI_MOSI
+p:MBUS_UART_RXD
+p:MBUS_UART_TXD
+p:MDIO_PAD (bidir end point)
+p:MDIO_PAD (bidir start point)
+p:MMUART_1_RXD
+p:MMUART_1_TXD
+p:MMUART_4_RXD
+p:MMUART_4_TXD
+p:ODT0
+p:RAS_N
+p:REFCLK
+p:REFCLK_N
+p:RESET_N
+p:RPI_I2C_SCL (bidir end point)
+p:RPI_I2C_SCL (bidir start point)
+p:RPI_I2C_SDA (bidir end point)
+p:RPI_I2C_SDA (bidir start point)
+p:RXD_N[0]
+p:RXD_N[1]
+p:SD_CD
+p:SD_CLK
+p:SD_CMD (bidir end point)
+p:SD_CMD (bidir start point)
+p:SD_DATA0 (bidir end point)
+p:SD_DATA0 (bidir start point)
+p:SD_DATA1 (bidir end point)
+p:SD_DATA1 (bidir start point)
+p:SD_DATA2 (bidir end point)
+p:SD_DATA2 (bidir start point)
+p:SD_DATA3 (bidir end point)
+p:SD_DATA3 (bidir start point)
+p:SD_VOLT_CMD_DIR
+p:SD_VOLT_DIR_0
+p:SD_VOLT_DIR_1_3
+p:SD_VOLT_EN
+p:SD_VOLT_SEL
+p:SGMII_RX0_N
+p:SGMII_RX0_P
+p:SGMII_TX0_N
+p:SGMII_TX0_P
+p:SPISCLKO
+p:SPISDO
+p:SPISS
+p:SPI_1_CLK (bidir end point)
+p:SPI_1_CLK (bidir start point)
+p:SPI_1_DI
+p:SPI_1_DO
+p:SPI_1_SS0 (bidir end point)
+p:SPI_1_SS0 (bidir start point)
+p:SWITCH1
+p:SWITCH2
+p:VSC_RESETN
+p:VSC_TXDIS_SRESETN
+p:WE_N
+p:lcd_cs
+p:lcd_d[0]
+p:lcd_d[1]
+p:lcd_d[2]
+p:lcd_d[3]
+p:lcd_d[4]
+p:lcd_d[5]
+p:lcd_d[6]
+p:lcd_d[7]
+p:lcd_rd
+p:lcd_rs
+p:lcd_rst
+p:lcd_wr
+p:mBUS_INT
+
+
+Inapplicable constraints
+************************
+
+(none)
+
+
+Applicable constraints with issues
+**********************************
+
+(none)
+
+
+Constraints with matching wildcard expressions
+**********************************************
+
+(none)
+
+
+Library Report
+**************
+
+
+# End of Constraint Checker Report

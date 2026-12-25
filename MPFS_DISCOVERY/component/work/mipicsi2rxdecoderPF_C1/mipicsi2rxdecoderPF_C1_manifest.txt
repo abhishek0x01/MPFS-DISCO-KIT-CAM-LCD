@@ -1,0 +1,12 @@
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+
+Date      :  Thu Dec 24 16:14:22 2026
+Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Component :  mipicsi2rxdecoderPF_C1
+Family    :  PolarFireSoC
+
+
+HDL source files for all Synthesis and Simulation tools:
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/Microchip/SolutionCore/mipicsi2rxdecoderPF/4.7.0/RTL_Combined/mipicsi2rxdecoderPF.v
+    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/mipicsi2rxdecoderPF_C1/mipicsi2rxdecoderPF_C1.v
+
