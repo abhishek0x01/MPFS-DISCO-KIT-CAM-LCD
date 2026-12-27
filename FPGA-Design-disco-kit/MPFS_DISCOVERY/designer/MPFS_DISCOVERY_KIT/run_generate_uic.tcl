@@ -3,9 +3,9 @@ set_device \
     -die PA5SOC095T \
     -pkg fcsg325
 set_proj_dir \
-    -path {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY}
+    -path {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY}
 set_impl_dir \
-    -path {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT}
+    -path {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT}
 set_is_relative_path \
     -value {FALSE}
 set_root_path_dir \

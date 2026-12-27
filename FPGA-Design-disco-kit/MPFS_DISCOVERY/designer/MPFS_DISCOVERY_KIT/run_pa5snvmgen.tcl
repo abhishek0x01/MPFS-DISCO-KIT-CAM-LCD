@@ -3,9 +3,9 @@ set_device \
     -die PA5SOC095T \
     -pkg fcsg325
 set_input_cfg \
-    -path {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\SNVM.cfg}
+    -path {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\SNVM.cfg}
 set_output_efc \
-    -path {C:\Microchip\FPGAs\DISCO_KIT\polarfire-soc-discovery-kit-reference-design-main\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT_snvm.efc}
+    -path {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT_snvm.efc}
 set_is_relative_path \
     -value {FALSE}
 set_root_path_dir \

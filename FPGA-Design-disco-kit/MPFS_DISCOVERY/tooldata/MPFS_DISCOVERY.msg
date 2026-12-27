@@ -2831,3 +2831,5 @@ Implementation;Synthesis||MT420||@W:Found inferred clock PF_IOD_GENERIC_RX_C0_PF
 Implementation;Synthesis||MT420||@W:Found inferred clock PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock with period 10.00ns. Please declare a user-defined clock on net CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLK_0_Y.||MPFS_DISCOVERY_KIT.srr(18257);liberoaction://cross_probe/hdl/file/'<project>\synthesis\MPFS_DISCOVERY_KIT.srr'/linenumber/18257||null;null
 Implementation;Place and Route;RootName:MPFS_DISCOVERY_KIT
 Implementation;Place and Route||(null)||Please refer to the log file for details about 75 Info(s)||MPFS_DISCOVERY_KIT_layout_log.log;liberoaction://open_report/file/MPFS_DISCOVERY_KIT_layout_log.log||(null);(null)
+Implementation;Generate Bitstream||(null)||Please refer to the log file for details about 2 Info(s)||MPFS_DISCOVERY_KIT_generateBitstream.log;liberoaction://open_report/file/MPFS_DISCOVERY_KIT_generateBitstream.log||(null);(null)
+Implementation;Generate Bitstream;RootName:MPFS_DISCOVERY_KIT

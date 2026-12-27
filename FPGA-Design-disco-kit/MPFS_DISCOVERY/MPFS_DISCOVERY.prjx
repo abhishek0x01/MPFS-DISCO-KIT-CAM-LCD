@@ -32,7 +32,7 @@ KEY VendorTechnology_VCCI_1.8_VOLTR "EXT"
 KEY VendorTechnology_VCCI_2.5_VOLTR "EXT"
 KEY VendorTechnology_VCCI_3.3_VOLTR "EXT"
 KEY VendorTechnology_VOLTR "EXT"
-KEY ProjectLocation "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY"
+KEY ProjectLocation "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY"
 KEY ProjectDescription ""
 KEY UseRootLocationForLinkedFiles "FALSE"
 KEY RootLocationENVForLinkedFiles ""
@@ -3130,6 +3130,12 @@ STATE="utd"
 TIME="1791180189"
 SIZE="102"
 ENDFILE
+VALUE "<project>\constraint\io\MPFS_CAMERA.pdc,io_pdc"
+STATE="utd"
+TIME="1798373536"
+SIZE="2353"
+IS_TARGET="TRUE"
+ENDFILE
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_7_SEG.pdc,io_pdc"
 STATE="utd"
 TIME="1791180190"
@@ -3174,12 +3180,6 @@ VALUE "<project>\constraint\io\MPFS_LCD.pdc,io_pdc"
 STATE="utd"
 TIME="1791194625"
 SIZE="2714"
-ENDFILE
-VALUE "<project>\constraint\io\user.pdc,io_pdc"
-STATE="utd"
-TIME="1798186353"
-SIZE="2353"
-IS_TARGET="TRUE"
 ENDFILE
 VALUE "<project>\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc,sdc"
 STATE="utd"
@@ -3352,8 +3352,8 @@ PARENT="<project>\component\Actel\DirectCore\CORESPI\5.2.104\CORESPI.cxf"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT.so,so"
 STATE="utd"
-TIME="1791278636"
-SIZE="304"
+TIME="1798186623"
+SIZE="268"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT.vm,syn_vm"
 STATE="utd"
@@ -3362,13 +3362,13 @@ SIZE="10273558"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT_syn.prj,prj"
 STATE="utd"
-TIME="1798108700"
-SIZE="35854"
+TIME="1798186624"
+SIZE="44983"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT_vm.sdc,syn_sdc"
 STATE="utd"
-TIME="1791278633"
-SIZE="2258"
+TIME="1798186621"
+SIZE="4041"
 ENDFILE
 ENDLIST
 LIST UsedFile
@@ -3536,7 +3536,7 @@ VALUE "<project>\constraint\io\MPFS_DISCOVERY_UARTS.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_7_SEG.pdc,io_pdc"
 VALUE "<project>\constraint\fp\SW_PLL.pdc,fp_pdc"
 VALUE "<project>\constraint\io\MPFS_LCD.pdc,io_pdc"
-VALUE "<project>\constraint\io\user.pdc,io_pdc"
+VALUE "<project>\constraint\io\MPFS_CAMERA.pdc,io_pdc"
 ENDLIST
 LIST ProjectState5.1
 LIST Impl1
@@ -3928,8 +3928,8 @@ NAME="Synplify Pro ME"
 FUNCTION="Synthesis"
 TOOL="Synplify Pro ME"
 LOCATION="C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Synplify_Pro\bin\synplify_pro.exe"
-PARAM="-licensetype synplifypro_actel -batch -log synplify.log"
-BATCH=1
+PARAM=""
+BATCH=0
 LICENSE=""
 IS32BIT="1"
 EndProfile
@@ -4014,18 +4014,19 @@ LIST UserCustomizedFileList
 ENDLIST
 LIST OpenedFileList
 ORIENTATION;HORIZONTAL
-Reports;Reports;0
-ReportsCurrentItem;Place and Route:MPFS_DISCOVERY_KIT_glb_net_report.xml
-SmartDesign;MPFS_DISCOVERY_KIT;0
 Constraint Manager;Constraint Manager;0
-SmartDesign;CAMERA_DDR;0
 SmartDesign;MSS_WRAPPER;0
-SmartDesign;FIC_3_ADDRESS_GENERATION;0
-SmartDesign;CORE_I2C_C0_0_WRAPPER;0
-SmartDesign;FIC_3_PERIPHERALS;0
-SmartDesign;CLOCKS_AND_RESETS;0
+SmartDesign;CAMERA_DDR;0
+SmartDesign;MPFS_DISCOVERY_KIT;0
+Reports;Reports;0
+ReportsCurrentItem;Run Programming Action:MPFS_DISCOVERY_KIT_PROGRAM.log
+StartPage;StartPage;0
 SmartDesign;IMX219_IF_TOP;0
-ACTIVEVIEW;Reports
+SmartDesign;CLOCKS_AND_RESETS;0
+SmartDesign;FIC_3_PERIPHERALS;0
+SmartDesign;CORE_I2C_C0_0_WRAPPER;0
+SmartDesign;FIC_3_ADDRESS_GENERATION;0
+ACTIVEVIEW;Constraint Manager
 ENDLIST
 LIST ModuleSubBlockList
 LIST "APB_ARBITER::work","hdl\apb_arbiter.v","FALSE","FALSE"
@@ -6465,7 +6466,7 @@ VALUE "constraint\io\MPFS_DISCOVERY_UARTS.pdc"
 VALUE "constraint\io\MPFS_DISCOVERY_7_SEG.pdc"
 VALUE "constraint\io\MPFS_DISCOVERY_I2C_LOOPBACK.pdc"
 VALUE "constraint\io\MPFS_LCD.pdc"
-VALUE "constraint\io\user.pdc"
+VALUE "constraint\io\MPFS_CAMERA.pdc"
 ENDLIST
 LIST FPTabList
 VALUE "constraint\fp\SW_PLL.pdc"
