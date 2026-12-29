@@ -35,11 +35,11 @@ extern  "C" {
 #if !defined (LIBERO_SETTING_IOMUX0_CR)
 /*Selects whether the peripheral is connected to the Fabric or IOMUX structure.
 */
-#define LIBERO_SETTING_IOMUX0_CR    0x00001085UL
+#define LIBERO_SETTING_IOMUX0_CR    0x0000108DUL
     /* SPI0_FABRIC                       [0:1]   RW value= 0x1 */
     /* SPI1_FABRIC                       [1:1]   RW value= 0x0 */
     /* I2C0_FABRIC                       [2:1]   RW value= 0x1 */
-    /* I2C1_FABRIC                       [3:1]   RW value= 0x0 */
+    /* I2C1_FABRIC                       [3:1]   RW value= 0x1 */
     /* CAN0_FABRIC                       [4:1]   RW value= 0x0 */
     /* CAN1_FABRIC                       [5:1]   RW value= 0x0 */
     /* QSPI_FABRIC                       [6:1]   RW value= 0x0 */
@@ -57,7 +57,7 @@ EMMC, 2 implies QSPI, 3 implies SPI,4 implies USB,5 implies MMUART,6 implies
 I2C,7 implies CAN,8 implies MDIO,9 implies Miscellaneous,0xA implies Reserved
 (Equivalent to Tristate),0xB implies GPIO ,0xC implies Fabric-test,0xD implies
 Logic 0,0xE implies Logic 1, 0xF implies Tristate */
-#define LIBERO_SETTING_IOMUX1_CR    0x00000000UL
+#define LIBERO_SETTING_IOMUX1_CR    0xF0000000UL
     /* PAD0                              [0:4]   RW value= 0x0 */
     /* PAD1                              [4:4]   RW value= 0x0 */
     /* PAD2                              [8:4]   RW value= 0x0 */
@@ -65,7 +65,7 @@ Logic 0,0xE implies Logic 1, 0xF implies Tristate */
     /* PAD4                              [16:4]  RW value= 0x0 */
     /* PAD5                              [20:4]  RW value= 0x0 */
     /* PAD6                              [24:4]  RW value= 0x0 */
-    /* PAD7                              [28:4]  RW value= 0x0 */
+    /* PAD7                              [28:4]  RW value= 0xF */
 #endif
 #if !defined (LIBERO_SETTING_IOMUX2_CR)
 /*Configures the IO Mux structure for each IO pad. 0 implies SD/SDIO, 1 implies
@@ -73,8 +73,8 @@ EMMC, 2 implies QSPI, 3 implies SPI,4 implies USB,5 implies MMUART,6 implies
 I2C,7 implies CAN,8 implies MDIO,9 implies Miscellaneous,0xA implies Reserved
 (Equivalent to Tristate),0xB implies GPIO ,0xC implies Fabric-test,0xD implies
 Logic 0,0xE implies Logic 1, 0xF implies Tristate */
-#define LIBERO_SETTING_IOMUX2_CR    0x00000000UL
-    /* PAD8                              [0:4]   RW value= 0x0 */
+#define LIBERO_SETTING_IOMUX2_CR    0x0000000FUL
+    /* PAD8                              [0:4]   RW value= 0xF */
     /* PAD9                              [4:4]   RW value= 0x0 */
     /* PAD10                             [8:4]   RW value= 0x0 */
     /* PAD11                             [12:4]  RW value= 0x0 */
@@ -132,8 +132,8 @@ Logic 0,0xE implies Logic 1, 0xF implies Tristate */
 #if !defined (LIBERO_SETTING_IOMUX6_CR)
 /*Sets whether the MMC/SD Voltage select lines are inverted on entry to the
 IOMUX structure */
-#define LIBERO_SETTING_IOMUX6_CR    0x00000000UL
-    /* VLT_SEL                           [0:1]   RW value= 0x0 */
+#define LIBERO_SETTING_IOMUX6_CR    0x00000001UL
+    /* VLT_SEL                           [0:1]   RW value= 0x1 */
     /* VLT_EN                            [1:1]   RW value= 0x0 */
     /* VLT_CMD_DIR                       [2:1]   RW value= 0x0 */
     /* VLT_DIR_0                         [3:1]   RW value= 0x0 */
@@ -155,8 +155,8 @@ IOMUX structure */
 #endif
 #if !defined (LIBERO_SETTING_MSSIO_BANK4_IO_CFG_0_1_CR)
 /*IO electrical configuration for MSSIO pad */
-#define LIBERO_SETTING_MSSIO_BANK4_IO_CFG_0_1_CR    0x09300928UL
-    /* IO_CFG_0                          [0:16]  RW value= 0x0928 */
+#define LIBERO_SETTING_MSSIO_BANK4_IO_CFG_0_1_CR    0x09300930UL
+    /* IO_CFG_0                          [0:16]  RW value= 0x0930 */
     /* IO_CFG_1                          [16:16] RW value= 0x0930 */
 #endif
 #if !defined (LIBERO_SETTING_MSSIO_BANK4_IO_CFG_2_3_CR)
@@ -332,11 +332,13 @@ differences should be the same values. */
 #endif
 #if !defined (LIBERO_SETTING_GPIO_INTERRUPT_FAB_CR)
 /*To limit the number of interrupts fed to the PLINT, the seventy GPIO
-interrupts (GPIO0=14, GPIO1=24, GPIO2=32) are multiplexed down to 41
-interrupts. The muxing is controlled by a 32-bit system register
-(GPIO_INTERRUPT_FAB_CR). For example, if bit 0 of thei register is set to 1,
-gpio2_0 is chosen as a direct interrupt and gpio0_0 will be added to the muxed
-interrupt for gpio0. Please see the GPIO driver for more detail. */
+interrupts (GPIO0=14, GPIO1=24, GPIO2=32) are reduced down to 41 interrupts by
+OR'ing some together. There is some flexibility regarding which interrupts are
+OR'd or are direct. This selection is controlled by a 32-bit system
+register(GPIO_INTERRUPT_FAB_CR). For example, if bit 0 of the register is set
+to 1, gpio2_0 is chosen as a direct interrupt on the PLIC and gpio0_0 will be
+OR'd with any other non-direct gpio0 interrupts. Please see the GPIO driver for
+more details on using GPIO interrupts. */
 #define LIBERO_SETTING_GPIO_INTERRUPT_FAB_CR    0x00000000UL
     /* GPIO0_0_OR_GPIO2_0                [0:1]   RW value= 0x0 */
     /* GPIO0_1_OR_GPIO2_1                [1:1]   RW value= 0x0 */

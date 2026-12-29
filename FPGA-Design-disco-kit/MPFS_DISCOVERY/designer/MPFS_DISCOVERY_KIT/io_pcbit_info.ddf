@@ -1,5 +1,5 @@
 ;--------------------------------------------------------------------------------
-; Date:    Fri Dec 25 14:20:26 2026
+; Date:    Tue Dec 29 16:56:16 2026
 ; version: 2025.2 2025.2.0.14
 ; Design:  MPFS_DISCOVERY_KIT
 ; Family:  PolarFireSoC
@@ -26,18 +26,33 @@ Section PA5GENMASK_OVERRIDE.
 ; -------------------------------------
 
 Module  ICBMUXINGPC_SW_0                      728  1        858  1    ICBMUXING       .
-        BANKCLK_BRIDGING                      "10'h101"                U. 
+        BANKCLK_BRIDGING                      "10'h0"                  U. 
         BANKCLK_CCW_SOURCE_SEL                "30'h18C6318C"           D. 
-        BANKCLK_CW_SOURCE_SEL                 "30'h18C4B020"           U. 
+        BANKCLK_CW_SOURCE_SEL                 "30'h18C63003"           U. 
         BANK_OUT_CCW_SEL                      "6'h3F"                  D. 
-        BANK_OUT_CW_SEL                       "6'h1B"                  U. 
-        CLKSTOP_SOURCE_SEL                    "60'h8800000000C202A"    U. 
+        BANK_OUT_CW_SEL                       "6'h3F"                  D. 
+        CLKSTOP_SOURCE_SEL                    "60'h8C0280"             U. 
         DYNEN                                 "1'h1"                   D. 
         DYNEN_SOFT_RESET                      "1'h1"                   D. 
-        NMUX_SEL                              "72'hFC0FFFFC13CEFC7FC6" U. 
+        NMUX_SEL                              "72'hFC114BFFFFFFFFFFC7" U. 
         SOFT_RESET                            "1'h0"                   D. 
         SOFT_RESET_PERIPH                     "1'h0"                   D. 
-        STOP_SEL                              "24'h3FFF00"             U. 
+        STOP_SEL                              "24'hFFFC33"             U. 
+End_Module.
+
+Module  ICBMUXINGPC_SE_0                      1604 1        1665 2    ICBMUXING       .
+        BANKCLK_BRIDGING                      "10'h0"                  N. 
+        BANKCLK_CCW_SOURCE_SEL                "30'h18C0318C"           U. 
+        BANKCLK_CW_SOURCE_SEL                 "30'h18C6318C"           D. 
+        BANK_OUT_CCW_SEL                      "6'h1F"                  U. 
+        BANK_OUT_CW_SEL                       "6'h3F"                  D. 
+        CLKSTOP_SOURCE_SEL                    "60'h1000"               U. 
+        DYNEN                                 "1'h1"                   D. 
+        DYNEN_SOFT_RESET                      "1'h1"                   D. 
+        NMUX_SEL                              "72'hFFFFFF7FFFDFFFFFFF" U. 
+        SOFT_RESET                            "1'h0"                   D. 
+        SOFT_RESET_PERIPH                     "1'h0"                   D. 
+        STOP_SEL                              "24'hFFFFCF"             U. 
 End_Module.
 
 Module  LANECTRL_S_0                          71   3        58   6    LANECTRL        .
@@ -157,11 +172,11 @@ Module  CRNCOMMON_SW                          6    8        17   18   CRNCOMMON 
         PC_COMUX2_SEL                         "4'h0"                   D. 
         PC_COMUX3_SEL                         "4'h0"                   D. 
         PC_COMUX4_SEL                         "4'h4"                   U. 
-        PC_COMUX5_SEL                         "4'h3"                   U. 
-        PC_COMUX6_SEL                         "4'h0"                   D. 
+        PC_COMUX5_SEL                         "4'h0"                   D. 
+        PC_COMUX6_SEL                         "4'h3"                   U. 
         PC_COMUX7_SEL                         "4'h0"                   D. 
-        PC_CRNFDR_HORZ_EN                     "8'hC3"                  U. 
-        PC_CRNFR_VERT_EN                      "8'h0"                   D. 
+        PC_CRNFDR_HORZ_EN                     "8'hA2"                  U. 
+        PC_CRNFR_VERT_EN                      "8'h1"                   U. 
         PC_DYN_EN                             "1'h1"                   D. 
         PC_SOFTRESET                          "1'h0"                   D. 
         PC_SRMUX0_SEL                         "3'h0"                   D. 
@@ -385,12 +400,27 @@ Module  CRNCOMMON_NE                          2034 215      1986 847  CRNCOMMON 
         PC_COMUX5_SEL                         "4'h0"                   D. 
         PC_COMUX6_SEL                         "4'h0"                   D. 
         PC_COMUX7_SEL                         "4'h0"                   D. 
-        PC_CRNFDR_HORZ_EN                     "8'h0"                   D. 
+        PC_CRNFDR_HORZ_EN                     "8'h1"                   U. 
         PC_CRNFR_VERT_EN                      "8'h0"                   D. 
         PC_DYN_EN                             "1'h1"                   D. 
         PC_SOFTRESET                          "1'h0"                   D. 
         PC_SRMUX0_SEL                         "3'h0"                   D. 
         PC_SRMUX1_SEL                         "3'h0"                   D. 
+End_Module.
+
+Module  ICBMUXINGPC_NE_0                      1604 217      1665 854  ICBMUXING       .
+        BANKCLK_BRIDGING                      "10'h0"                  N. 
+        BANKCLK_CCW_SOURCE_SEL                "30'h18C6318C"           D. 
+        BANKCLK_CW_SOURCE_SEL                 "30'h18C6318C"           D. 
+        BANK_OUT_CCW_SEL                      "6'h3F"                  D. 
+        BANK_OUT_CW_SEL                       "6'h3F"                  D. 
+        CLKSTOP_SOURCE_SEL                    "60'h14000000"           U. 
+        DYNEN                                 "1'h1"                   D. 
+        DYNEN_SOFT_RESET                      "1'h1"                   D. 
+        NMUX_SEL                              "72'hFFFFFFFFFFFFFD0FFF" U. 
+        SOFT_RESET                            "1'h0"                   D. 
+        SOFT_RESET_PERIPH                     "1'h0"                   D. 
+        STOP_SEL                              "24'hFFF3FF"             U. 
 End_Module.
 
 ; -------------------------------------
@@ -408,21 +438,6 @@ End_Module.
 ; -------------------------------------
 ; Unused modules. Default from DDF     
 ; -------------------------------------
-
-Module  ICBMUXINGPC_SE_0                      1604 1        1665 2    ICBMUXING       .
-        BANKCLK_BRIDGING                      "10'h0"                  N. 
-        BANKCLK_CCW_SOURCE_SEL                "30'h18C6318C"           D. 
-        BANKCLK_CW_SOURCE_SEL                 "30'h18C6318C"           D. 
-        BANK_OUT_CCW_SEL                      "6'h3F"                  D. 
-        BANK_OUT_CW_SEL                       "6'h3F"                  D. 
-        CLKSTOP_SOURCE_SEL                    "60'h0"                  D. 
-        DYNEN                                 "1'h1"                   D. 
-        DYNEN_SOFT_RESET                      "1'h1"                   D. 
-        NMUX_SEL                              "72'hffffffffffffffffff" D. 
-        SOFT_RESET                            "1'h0"                   D. 
-        SOFT_RESET_PERIPH                     "1'h0"                   D. 
-        STOP_SEL                              "24'hffffff"             D. 
-End_Module.
 
 Module  ICBMUXINGPC_E_0                       2036 1        2004 25   ICBMUXING       .
         BANKCLK_BRIDGING                      "10'h0"                  N. 
@@ -2614,21 +2629,6 @@ Module  LANECTRL_N_8                          1967 216      1930 858  LANECTRL  
 End_Module.
 
 Module  ICBMUXINGPC_NW_0                      728  217      801  854  ICBMUXING       .
-        BANKCLK_BRIDGING                      "10'h0"                  N. 
-        BANKCLK_CCW_SOURCE_SEL                "30'h18C6318C"           D. 
-        BANKCLK_CW_SOURCE_SEL                 "30'h18C6318C"           D. 
-        BANK_OUT_CCW_SEL                      "6'h3F"                  D. 
-        BANK_OUT_CW_SEL                       "6'h3F"                  D. 
-        CLKSTOP_SOURCE_SEL                    "60'h0"                  D. 
-        DYNEN                                 "1'h1"                   D. 
-        DYNEN_SOFT_RESET                      "1'h1"                   D. 
-        NMUX_SEL                              "72'hffffffffffffffffff" D. 
-        SOFT_RESET                            "1'h0"                   D. 
-        SOFT_RESET_PERIPH                     "1'h0"                   D. 
-        STOP_SEL                              "24'hffffff"             D. 
-End_Module.
-
-Module  ICBMUXINGPC_NE_0                      1604 217      1665 854  ICBMUXING       .
         BANKCLK_BRIDGING                      "10'h0"                  N. 
         BANKCLK_CCW_SOURCE_SEL                "30'h18C6318C"           D. 
         BANKCLK_CW_SOURCE_SEL                 "30'h18C6318C"           D. 

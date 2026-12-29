@@ -2,6 +2,7 @@ define_compile_point  -comment {Automatically Inserted}  {v:work.write_top_32s_5
 define_compile_point  -comment {Automatically Inserted}  {v:work.caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s} -type {hard}
 define_compile_point  -comment {Automatically Inserted}  {v:work.caxi4interconnect_MasterConvertor_Z13_layer0} -type {hard}
 define_compile_point  -comment {Automatically Inserted}  {v:work.mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s} -type {hard}
+define_compile_point  -comment {Automatically Inserted}  {v:work.CAMERA_DDR} -type {hard}
 define_compile_point  -comment {Automatically Inserted}  {v:work.DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAController_Z31_layer0} -type {hard}
 define_compile_point  -comment {Automatically Inserted}  {v:work.DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0} -type {hard}
 define_compile_point  -comment {Automatically Inserted}  {v:work.COREAXI4INTERCONNECT_Z36_layer0} -type {hard}

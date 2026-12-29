@@ -1,6 +1,6 @@
 Device Selection
 Report Version,Date,Product,Release,Version,Design Name,Family,Die,Package
-0.1,Fri Dec 25 14:07:10 2026,Designer,2025.2,2025.2.0.14,MPFS_DISCOVERY_KIT,PolarFireSoC,MPFS095T,FCSG325
+0.1,Tue Dec 29 16:52:07 2026,Designer,2025.2,2025.2.0.14,MPFS_DISCOVERY_KIT,PolarFireSoC,MPFS095T,FCSG325
 Pin Report
 Pin,Port,Function,Bank,State,I/O Std,Direction,Used I/O Reg,User I/O Lock Down,Clamp Diode,Resistor Pull,Use I/O Calibration from the lane,Schmitt Trigger,Vcm Input Range,On Die Termination,Odt Value (Ohm),Input Delay,Slew,Output Drive (mA),Impedance (ohm),Output Load (pF),Source Termination (Ohm),Output Delay,MSS Resistor Pull,MSS Clamp Diode,MSS Persist,MSS User I/O Lock Down,MSS Odt (Ohm),MSS Thevenin (Ohm),MSS Schmitt Trigger,MSS Vcm Input Range,MSS Low Power Mode Input Receiver,MSS Low Power Mode Output Buffer,MSS Output Drive (mA),MSS Source Termination (Ohm),Board Layout
 A1,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
@@ -22,7 +22,7 @@ A16,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---
 A17,---,GPIO1PB1/CLKIN_S_5,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
 A18,MBUS_SPI_MISO,GPIO3NB1,Bank1,Fixed,LVCMOS33,Input,None,No,ON,Up,No,OFF,---,---,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,MBUS_SPI_MISO
 A19,lcd_rd,GPIO3PB1/CLKIN_S_6,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,lcd_rd
-A20,---,GPIO5PB1/CLKIN_S_7,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
+A20,FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY,GPIO5PB1/CLKIN_S_7,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY
 A21,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
 AA1,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
 AA2,A[11],MSS_DDR_A11,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,34,---,A[11]
@@ -40,7 +40,7 @@ AA13,DQ[12],MSS_DDR_DQ12,Bank6,Special,POD12I,Inout,---,---,---,---,---,---,---,
 AA14,DQ[13],MSS_DDR_DQ13,Bank6,Special,POD12I,Inout,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,120,---,---,---,---,---,48,---,DQ[13]
 AA15,DIP4,HSIO76NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,DIP4
 AA16,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
-AA17,---,HSIO69PB0/DQS/CCC_NW_PLL0_OUT0,Bank0,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON"
+AA17,SPISDO,HSIO69PB0/DQS/CCC_NW_PLL0_OUT0,Bank0,Assigned,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,SPISDO
 AA18,LED5,HSIO69NB0/DQS,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,LED5
 AA19,DIP8,HSIO67NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,DIP8
 AA20,DIP5,HSIO66NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,DIP5
@@ -65,7 +65,7 @@ B17,lcd_d[2],GPIO1NB1,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---
 B18,---,VDDI1,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,3.3v
 B19,lcd_d[3],GPIO0PB1/CLKIN_S_4,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,lcd_d[3]
 B20,lcd_d[7],GPIO0NB1,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,lcd_d[7]
-B21,---,GPIO5NB1,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
+B21,AXI4mslave0_SLAVE0_AWVALID,GPIO5NB1,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,AXI4mslave0_SLAVE0_AWVALID
 C1,---,MSSIO37B2,Bank2,Special,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI2 through resistor (10K ohm) is allowed. CLAMP=OFF"
 C2,---,MSSIO35B2,Bank2,Special,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI2 through resistor (10K ohm) is allowed. CLAMP=OFF"
 C6,---,SCK,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"Must connect to VSS through resistor (10K ohm), CLAMP=OFF"
@@ -119,8 +119,8 @@ F5,---,VDDAUX2,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,
 F17,---,VDDAUX1,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,3.3v
 F18,---,GPIO16PB1/CCC_SE_PLL1_OUT1,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
 F19,lcd_rs,GPIO15PB1/CCC_SE_CLKIN_S_10/CCC_SE_PLL1_OUT0,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,lcd_rs
-F20,---,GPIO17PB1/CCC_SE_CLKIN_S_11,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
-F21,---,GPIO17NB1,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
+F20,frame_valid_o,GPIO17PB1/CCC_SE_CLKIN_S_11,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,frame_valid_o
+F21,w0_ack_o,GPIO17NB1,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,w0_ack_o
 G1,---,MSSIO18B2,Bank2,Special,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI2 through resistor (10K ohm) is allowed. CLAMP=OFF"
 G2,MMUART_4_RXD,MSSIO15B2,Bank2,Special,LVCMOS33,Input,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,Up,OFF,OFF,OFF,---,---,OFF,---,OFF,---,---,---,MMUART_4_RXD
 G4,---,VDDAUX2,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,3.3v
@@ -135,7 +135,7 @@ G13,---,VDDAUX1,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---
 G14,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
 G15,---,VDDI1,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,3.3v
 G17,mBUS_INT,GPIO14PB1/DQS/CCC_SE_PLL1_OUT0,Bank1,Fixed,LVCMOS33,Input,None,No,ON,Up,No,OFF,---,---,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,mBUS_INT
-G18,---,GPIO14NB1/DQS,Bank1,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF"
+G18,write_req_o,GPIO14NB1/DQS,Bank1,Fixed,LVCMOS33,Output,None,No,ON,None,No,---,---,---,---,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,write_req_o
 G20,---,XCVR_VREF,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,Must connect to VSS through resistor (10K ohm)
 G21,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
 H1,SD_VOLT_EN,MSSIO10B4,Bank4,Special,LVCMOS18,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,Up,OFF,OFF,OFF,---,---,---,---,---,OFF,10,---,SD_VOLT_EN
@@ -257,7 +257,7 @@ T2,ODT0,MSS_DDR_ODT0,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,--
 T3,RESET_N,MSS_DDR_RAM_RST_N/DDR_PLL0_OUT1,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,34,---,RESET_N
 T4,---,MSS_DDR_PARITY,Bank6,Special,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON"
 T5,ACT_N,MSS_DDR_ACT_N,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,34,---,ACT_N
-T17,RPI_I2C_SDA,HSIO55PB0/CCC_NE_PLL1_OUT1,Bank0,Assigned,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,RPI_I2C_SDA
+T17,FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID,HSIO55PB0/CCC_NE_PLL1_OUT1,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID
 T18,LED1,HSIO54PB0/CLKIN_N_9/CCC_NE_CLKIN_N_9,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,LED1
 T19,SWITCH1,HSIO54NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,SWITCH1
 T20,CAM_I2C_SDA,HSIO50NB0,Bank0,Fixed,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,CAM_I2C_SDA
@@ -294,17 +294,17 @@ V11,DM[0],MSS_DDR_DM0,Bank6,Special,POD12I,Output,---,---,---,---,---,---,---,--
 V12,DQS[1],MSS_DDR_DQS_P1,Bank6,Special,POD12I,Inout,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,120,---,---,---,---,---,48,---,DQS[1]
 V13,DM[1],MSS_DDR_DM1,Bank6,Special,POD12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,48,---,DM[1]
 V14,---,VSS,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,VSS
-V15,RPI_I2C_SCL,HSIO75PB0/DQS/CCC_NW_PLL1_OUT0,Bank0,Assigned,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,RPI_I2C_SCL
+V15,RPI_I2C_SDA,HSIO75PB0/DQS/CCC_NW_PLL1_OUT0,Bank0,Assigned,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,RPI_I2C_SDA
 V16,LED6,HSIO77PB0/CCC_NW_CLKIN_N_0,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,LED6
 V17,LED2,HSIO77NB0,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,LED2
-V18,---,HSIO57PB0/DQS/CCC_NE_PLL1_OUT0,Bank0,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON"
+V18,RPI_I2C_SCL,HSIO57PB0/DQS/CCC_NE_PLL1_OUT0,Bank0,Assigned,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,RPI_I2C_SCL
 V20,---,VDDI0,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,1.8v
 V21,DIP7,HSIO68NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,DIP7
 W1,A[13],MSS_DDR_A13,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,34,---,A[13]
 W2,CAS_N,MSS_DDR_A15,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,34,---,CAS_N
 W6,A[0],MSS_DDR_A0,Bank6,Special,HSTL12I,Output,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,---,---,---,---,---,---,34,---,A[0]
 W11,DQ[7],MSS_DDR_DQ7,Bank6,Special,POD12I,Inout,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,120,---,---,---,---,---,48,---,DQ[7]
-W16,SPISCLKO,HSIO73PB0/CCC_NW_PLL1_OUT1,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,SPISCLKO
+W16,SPISCLKO,HSIO73PB0/CCC_NW_PLL1_OUT1,Bank0,Assigned,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,SPISCLKO
 W20,---,HSIO68PB0/CLKIN_N_4/CCC_NW_PLL0_OUT0,Bank0,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON"
 W21,FTDI_UART_D_TXD,HSIO71NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,FTDI_UART_D_TXD
 Y1,---,VDDI6,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,1.2v
@@ -321,11 +321,11 @@ Y11,DQ[6],MSS_DDR_DQ6,Bank6,Special,POD12I,Inout,---,---,---,---,---,---,---,---
 Y12,DQ[11],MSS_DDR_DQ11,Bank6,Special,POD12I,Inout,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,OFF,120,---,---,---,---,---,48,---,DQ[11]
 Y13,---,VDDI0,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,1.8v
 Y14,CAM_EN,HSIO76PB0/CCC_NW_CLKIN_N_1,Bank0,Fixed,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,CAM_EN
-Y15,SPISS,HSIO74PB0/CLKIN_N_2/CCC_NW_CLKIN_N_2/CCC_NW_PLL1_OUT0,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,SPISS
+Y15,SPISS,HSIO74PB0/CLKIN_N_2/CCC_NW_CLKIN_N_2/CCC_NW_PLL1_OUT0,Bank0,Assigned,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,SPISS
 Y16,DIP2,HSIO74NB0,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,DIP2
 Y17,CAM_GPIO,HSIO73NB0,Bank0,Fixed,LVCMOS18,Inout,None,No,ON,Up,No,OFF,---,OFF,120,OFF,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,CAM_GPIO
 Y18,---,VDDI0,---,Reserved,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,1.8v
-Y19,SPISDO,HSIO67PB0/CCC_NW_PLL0_OUT1,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,SPISDO
+Y19,---,HSIO67PB0/CCC_NW_PLL0_OUT1,Bank0,Unassigned,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,"DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON"
 Y20,DIP6,HSIO66PB0/CLKIN_N_5,Bank0,Fixed,LVCMOS18,Input,None,No,ON,Up,No,OFF,---,OFF,120,OFF,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,---,DIP6
 Y21,FTDI_UART_D_RXD,HSIO71PB0,Bank0,Fixed,LVCMOS18,Output,None,No,ON,None,No,---,---,---,120,---,OFF,8,---,5,---,OFF,---,---,---,---,---,---,---,---,---,---,---,---,FTDI_UART_D_RXD
 

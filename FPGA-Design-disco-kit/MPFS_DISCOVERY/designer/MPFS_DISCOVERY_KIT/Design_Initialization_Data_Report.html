@@ -34,7 +34,7 @@
         <p>Family: PolarFireSoC</p>
         <p>Die: MPFS095T</p>
         <p>Package: FCSG325</p>
-        <p>Date: Sun Dec 27 17:33:03 2026
+        <p>Date: Tue Dec 29 16:57:20 2026
 </p>
         <p>Report path: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\Design_Initialization_Data_Report.xml</p>
         <h2>
@@ -9057,36 +9057,40 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/HS_IO_CLK_RX</td>
             </tr>
             <tr>
-                <td>HS_IO_CLK_SW_3</td>
+                <td>HS_IO_CLK_SE_9</td>
                 <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/HS_IO_CLK_CASCADED</td>
             </tr>
             <tr>
-                <td>CLKDIVDEL_SW_1</td>
-                <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_RXCLK/I_CDD</td>
-            </tr>
-            <tr>
-                <td>CLKDIVDEL_SW_0</td>
+                <td>CLKDIVDEL_SE_3</td>
                 <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD</td>
             </tr>
             <tr>
-                <td>ICB_CLKINT_SW_0</td>
-                <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1</td>
+                <td>CLKDIVDEL_SE_0</td>
+                <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_RXCLK/I_CDD</td>
+            </tr>
+            <tr>
+                <td>ICB_CLKINT_NE_5</td>
+                <td>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1</td>
             </tr>
             <tr>
                 <td>ICB_CLKINT_SW_1</td>
-                <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1</td>
-            </tr>
-            <tr>
-                <td>ICB_CLKINT_SW_2</td>
                 <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1</td>
             </tr>
             <tr>
                 <td>ICB_CLKINT_SW_3</td>
-                <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1</td>
+                <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4_1</td>
             </tr>
             <tr>
-                <td>ICB_CLKINT_SW_11</td>
-                <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4_1</td>
+                <td>ICB_CLKINT_SW_4</td>
+                <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1</td>
+            </tr>
+            <tr>
+                <td>ICB_CLKINT_SE_2</td>
+                <td>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1</td>
+            </tr>
+            <tr>
+                <td>ICB_CLKINT_W_0</td>
+                <td>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1</td>
             </tr>
             <tr>
                 <td>CRNINT_SW_5</td>
@@ -31260,17 +31264,6 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>1</td>
             </tr>
         </table>
-        <h2>HS_IO_CLK_SE_9 (Unused pin tie-off)</h2>
-        <table cellpadding="4">
-            <tr>
-                <th>Input Pin</th>
-                <th>Tie-Off</th>
-            </tr>
-            <tr>
-                <td>A</td>
-                <td>1</td>
-            </tr>
-        </table>
         <h2>HS_IO_CLK_SW_10 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
@@ -31294,6 +31287,17 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
             </tr>
         </table>
         <h2>HS_IO_CLK_SW_2 (Unused pin tie-off)</h2>
+        <table cellpadding="4">
+            <tr>
+                <th>Input Pin</th>
+                <th>Tie-Off</th>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>1</td>
+            </tr>
+        </table>
+        <h2>HS_IO_CLK_SW_3 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
                 <th>Input Pin</th>
@@ -31742,37 +31746,6 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>0</td>
             </tr>
         </table>
-        <h2>CLKDIVDEL_SE_0 (Unused pin tie-off)</h2>
-        <table cellpadding="4">
-            <tr>
-                <th>Input Pin</th>
-                <th>Tie-Off</th>
-            </tr>
-            <tr>
-                <td>A</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>BIT_SLIP</td>
-                <td>0</td>
-            </tr>
-            <tr>
-                <td>DELAY_LINE_DIR</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>DELAY_LINE_LOAD</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>DELAY_LINE_MOVE</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>RST_N</td>
-                <td>0</td>
-            </tr>
-        </table>
         <h2>CLKDIVDEL_SE_1 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
@@ -31835,7 +31808,38 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>0</td>
             </tr>
         </table>
-        <h2>CLKDIVDEL_SE_3 (Unused pin tie-off)</h2>
+        <h2>CLKDIVDEL_SW_0 (Unused pin tie-off)</h2>
+        <table cellpadding="4">
+            <tr>
+                <th>Input Pin</th>
+                <th>Tie-Off</th>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>BIT_SLIP</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>DELAY_LINE_DIR</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>DELAY_LINE_LOAD</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>DELAY_LINE_MOVE</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>RST_N</td>
+                <td>0</td>
+            </tr>
+        </table>
+        <h2>CLKDIVDEL_SW_1 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
                 <th>Input Pin</th>
@@ -32213,21 +32217,6 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>1</td>
             </tr>
         </table>
-        <h2>ICB_CLKINT_NE_5 (Unused pin tie-off)</h2>
-        <table cellpadding="4">
-            <tr>
-                <th>Input Pin</th>
-                <th>Tie-Off</th>
-            </tr>
-            <tr>
-                <td>A</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>EN</td>
-                <td>1</td>
-            </tr>
-        </table>
         <h2>ICB_CLKINT_NE_6 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
@@ -32528,21 +32517,6 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>1</td>
             </tr>
         </table>
-        <h2>ICB_CLKINT_SE_2 (Unused pin tie-off)</h2>
-        <table cellpadding="4">
-            <tr>
-                <th>Input Pin</th>
-                <th>Tie-Off</th>
-            </tr>
-            <tr>
-                <td>A</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>EN</td>
-                <td>1</td>
-            </tr>
-        </table>
         <h2>ICB_CLKINT_SE_3 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
@@ -32648,6 +32622,21 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>1</td>
             </tr>
         </table>
+        <h2>ICB_CLKINT_SW_0 (Unused pin tie-off)</h2>
+        <table cellpadding="4">
+            <tr>
+                <th>Input Pin</th>
+                <th>Tie-Off</th>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>EN</td>
+                <td>1</td>
+            </tr>
+        </table>
         <h2>ICB_CLKINT_SW_10 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
@@ -32663,7 +32652,22 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
                 <td>1</td>
             </tr>
         </table>
-        <h2>ICB_CLKINT_SW_4 (Unused pin tie-off)</h2>
+        <h2>ICB_CLKINT_SW_11 (Unused pin tie-off)</h2>
+        <table cellpadding="4">
+            <tr>
+                <th>Input Pin</th>
+                <th>Tie-Off</th>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>EN</td>
+                <td>1</td>
+            </tr>
+        </table>
+        <h2>ICB_CLKINT_SW_2 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
                 <th>Input Pin</th>
@@ -32739,21 +32743,6 @@ INFO: The PUFT timing numbers reflect the typical elapsed time between the de-as
             </tr>
         </table>
         <h2>ICB_CLKINT_SW_9 (Unused pin tie-off)</h2>
-        <table cellpadding="4">
-            <tr>
-                <th>Input Pin</th>
-                <th>Tie-Off</th>
-            </tr>
-            <tr>
-                <td>A</td>
-                <td>1</td>
-            </tr>
-            <tr>
-                <td>EN</td>
-                <td>1</td>
-            </tr>
-        </table>
-        <h2>ICB_CLKINT_W_0 (Unused pin tie-off)</h2>
         <table cellpadding="4">
             <tr>
                 <th>Input Pin</th>

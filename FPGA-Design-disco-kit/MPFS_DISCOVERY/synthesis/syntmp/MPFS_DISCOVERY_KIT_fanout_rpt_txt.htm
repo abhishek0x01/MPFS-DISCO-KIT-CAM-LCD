@@ -1,5 +1,5 @@
 <html><body><samp><pre>
-<!@TC:1798186402>
+<!@TC:1798541616>
 
 ########			REPORT FOR HIGH FANOUT NETS			########
 
@@ -10,14 +10,18 @@ GLOBAL THRESHOLD - 5000
 NET NAME                                                                                             CLOCK LOADS     ASYNC RST LOADS     SYNC RST LOADS     ENABLE LOADS     DATA LOADS     TOTAL FANOUT     GLOBAL BUFFER PRESENT
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 CLOCKS_AND_RESETS_0_FIC_0_CLK                                                                        8949            0                   0                  0                0              8949             YES                  
-CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.RX_CLK_G                                              1212            0                   0                  0                0              1212             YES                  
+CLOCKS_AND_RESETS_0_FIC_2_CLK                                                                        4606            0                   0                  0                0              4606             YES                  
+CAMERA_DDR_1.IMX219_IF_TOP_0.CAMERA_CLK                                                              1895            0                   0                  0                0              1895             YES                  
+CAMERA_DDR_1.IMX219_IF_TOP_0_PARALLEL_CLOCK                                                          1557            0                   0                  0                0              1557             YES                  
 CLOCKS_AND_RESETS_0_FIC_3_CLK                                                                        1136            0                   0                  0                0              1136             YES                  
-CLOCKS_AND_RESETS_0_FIC_2_CLK                                                                        358             0                   0                  0                0              358              YES                  
 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_FIFO_Y               4               0                   0                  0                0              4                YES                  
 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_CASCADED_Y           2               0                   0                  0                0              2                YES                  
 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0_RX_DQS_90[0]     2               0                   0                  0                0              2                YES                  
 FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.sysReset_arst                             0               4377                0                  0                0              4377             YES                  
+dff_arst_1                                                                                           0               2872                0                  0                0              2872             YES                  
 dff_arst_0                                                                                           0               2778                0                  0                0              2778             YES                  
+CAMERA_DDR_1.dff_arst                                                                                0               1976                0                  0                0              1976             YES                  
+CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.sysReset_arst                         0               1676                0                  0                0              1676             YES                  
 FIC_0_PERIPHERALS_0.DMA_INITIATOR_inst_0.DMA_INITIATOR_0.sysReset_arst                               0               1488                0                  0                0              1488             YES                  
 dff_arst                                                                                             0               1055                0                  0                0              1055             YES                  
 ==================================================================================================================================================================================================================================

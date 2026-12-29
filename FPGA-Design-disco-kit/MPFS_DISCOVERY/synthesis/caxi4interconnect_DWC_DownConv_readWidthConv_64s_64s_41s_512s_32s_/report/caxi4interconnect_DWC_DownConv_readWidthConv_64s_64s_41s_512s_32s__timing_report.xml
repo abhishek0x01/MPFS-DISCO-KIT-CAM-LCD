@@ -5,7 +5,7 @@ Max Top 5 critical clocks will be reported. For rest user needs to refer to Deta
 *******************************************************************************************-->
 <report_table display_priority="2" name="Timing Summary">
 <report_link name="Detailed report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_.srr</data>
 <title>START OF TIMING REPORT</title>
 </report_link>
 <row>
@@ -35,11 +35,17 @@ Max Top 5 critical clocks will be reported. For rest user needs to refer to Deta
 <row>
 <data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock</data>
 <data>100.0 MHz</data>
+<data>243.7 MHz</data>
+<data>5.897</data>
+</row>
+<row>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock</data>
+<data>100.0 MHz</data>
 <data>NA</data>
 <data>NA</data>
 </row>
 <row>
-<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock</data>
+<data>PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock</data>
 <data>100.0 MHz</data>
 <data>NA</data>
 <data>NA</data>

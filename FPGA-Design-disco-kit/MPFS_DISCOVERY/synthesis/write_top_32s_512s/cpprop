@@ -1,9 +1,9 @@
 n work write_top_32s_512s verilog;
-av .compile_point_summary_status "Mapped";
-av .compile_point_summary_reason "No database";
-av .compile_point_update_model 0;
+av .compile_point_summary_status "Remapped";
+av .compile_point_summary_reason "Interface of Compile Point changed";
+av .compile_point_update_model 1;
 av .compile_point_fast_synthesis "No";
-av .compile_point_cputime_used 3.09375;
-av .compile_point_starttime_stamp "Fri Dec 25 12:35:20 2026";
-av .compile_point_endtime_stamp "Fri Dec 25 12:35:22 2026";
-av .compile_point_realtime_used 2.848;
+av .compile_point_cputime_used 3.90625;
+av .compile_point_starttime_stamp "Mon Dec 28 13:14:48 2026";
+av .compile_point_endtime_stamp "Mon Dec 28 13:14:52 2026";
+av .compile_point_realtime_used 3.588;

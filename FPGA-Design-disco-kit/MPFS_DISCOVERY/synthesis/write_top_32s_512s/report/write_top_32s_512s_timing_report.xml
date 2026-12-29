@@ -5,7 +5,7 @@ Max Top 5 critical clocks will be reported. For rest user needs to refer to Deta
 *******************************************************************************************-->
 <report_table display_priority="2" name="Timing Summary">
 <report_link name="Detailed report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\write_top_32s_512s\write_top_32s_512s.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\write_top_32s_512s\write_top_32s_512s.srr</data>
 <title>START OF TIMING REPORT</title>
 </report_link>
 <row>
@@ -15,26 +15,32 @@ Max Top 5 critical clocks will be reported. For rest user needs to refer to Deta
 <data tcl_name="slack">Slack</data>
 </row>
 <row>
-<data>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0</data>
-<data>125.0 MHz</data>
+<data>MPFS_DISCOVERY_KIT|REF_CLK_50MHz</data>
+<data>100.0 MHz</data>
 <data>NA</data>
 <data>NA</data>
 </row>
 <row>
-<data>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1</data>
-<data>125.0 MHz</data>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock</data>
+<data>100.0 MHz</data>
 <data>NA</data>
 <data>NA</data>
 </row>
 <row>
-<data>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2</data>
-<data>125.0 MHz</data>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock</data>
+<data>100.0 MHz</data>
+<data>NA</data>
+<data>NA</data>
+</row>
+<row>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock</data>
+<data>100.0 MHz</data>
 <data>342.5 MHz</data>
-<data>5.080</data>
+<data>7.080</data>
 </row>
 <row>
-<data>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3</data>
-<data>50.0 MHz</data>
+<data>PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock</data>
+<data>100.0 MHz</data>
 <data>NA</data>
 <data>NA</data>
 </row>
@@ -53,12 +59,6 @@ Max Top 5 critical clocks will be reported. For rest user needs to refer to Deta
 <row>
 <data>PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock</data>
 <data>100.0 MHz</data>
-<data>NA</data>
-<data>NA</data>
-</row>
-<row>
-<data>REF_CLK_50MHz</data>
-<data>50.0 MHz</data>
 <data>NA</data>
 <data>NA</data>
 </row>

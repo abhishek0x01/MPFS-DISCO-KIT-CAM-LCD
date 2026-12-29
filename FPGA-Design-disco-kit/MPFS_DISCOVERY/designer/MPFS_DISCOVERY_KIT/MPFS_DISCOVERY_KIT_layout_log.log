@@ -11,70 +11,75 @@ High-effort              : OFF
 Repair min-delay         : OFF
 Incremental              : OFF
 
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_7_SEG.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\user.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 65 fixed I/O macros, 2 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
 
 I/O Bank and Globals Assigner completed successfully.
-Total time spent in I/O Bank and Globals Assigner: 2 seconds
+Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Fri Dec 25 13:53:37 2026
+Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:30:12 2026
 
 Initializing Normal-Effort Standard Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
+
+CDC Report:
+    Total number of CDC synchronizer driver/sink pairs     :  50
+    Maximum distance between CDC synchronizer driver & sink:   0 cluster(s)
+    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
+
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 5 seconds
-Placement                : 7 seconds
-Improvement              : 14 seconds
+Clustering (1 pass)      : 8 seconds
+Placement                : 13 seconds
+Improvement              : 33 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Fri Dec 25 13:54:19 2026
-Total CPU Time:     00:00:54            Total Elapsed Time: 00:00:42
-Total Memory Usage: 1148.7 Mbytes
+Finished: Tue Dec 29 16:31:30 2026
+Total CPU Time:     00:01:37            Total Elapsed Time: 00:01:18
+Total Memory Usage: 1247.7 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Fri Dec 25 13:54:35 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:31:53 2026
 
 
 Router completed successfully.
 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Fri Dec 25 13:54:51 2026
-Total CPU Time:     00:00:17            Total Elapsed Time: 00:00:16
-Total Memory Usage: 1823.1 Mbytes
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
+Finished: Tue Dec 29 16:32:18 2026
+Total CPU Time:     00:00:27            Total Elapsed Time: 00:00:25
+Total Memory Usage: 1853.1 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 24676 | 93516 | 26.39      |
-| DFF                       | 18050 | 93516 | 19.30      |
-| Logic Element             | 27330 | 93516 | 29.22      |
+| 4LUT                      | 33976 | 93516 | 36.33      |
+| DFF                       | 27464 | 93516 | 29.37      |
+| Logic Element             | 38410 | 93516 | 41.07      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -86,8 +91,8 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  62   | 96.88%     |
-| Placed |  2    | 3.12%      |
+| Locked |  65   | 92.86%     |
+| Placed |  5    | 7.14%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
@@ -105,70 +110,75 @@ High-effort              : OFF
 Repair min-delay         : OFF
 Incremental              : OFF
 
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_7_SEG.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\user.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 65 fixed I/O macros, 2 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
 
 I/O Bank and Globals Assigner completed successfully.
-Total time spent in I/O Bank and Globals Assigner: 2 seconds
+Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Fri Dec 25 13:56:49 2026
+Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:35:18 2026
 
 Initializing Normal-Effort Standard Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
+
+CDC Report:
+    Total number of CDC synchronizer driver/sink pairs     :  50
+    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
+    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
+
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 5 seconds
-Placement                : 7 seconds
-Improvement              : 15 seconds
+Clustering (1 pass)      : 8 seconds
+Placement                : 13 seconds
+Improvement              : 32 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Fri Dec 25 13:57:32 2026
-Total CPU Time:     00:00:55            Total Elapsed Time: 00:00:43
-Total Memory Usage: 1148.4 Mbytes
+Finished: Tue Dec 29 16:36:33 2026
+Total CPU Time:     00:01:34            Total Elapsed Time: 00:01:15
+Total Memory Usage: 1247.4 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Fri Dec 25 13:57:48 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:36:57 2026
 
 
 Router completed successfully.
 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Fri Dec 25 13:58:03 2026
-Total CPU Time:     00:00:17            Total Elapsed Time: 00:00:15
-Total Memory Usage: 1821.9 Mbytes
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
+Finished: Tue Dec 29 16:37:20 2026
+Total CPU Time:     00:00:25            Total Elapsed Time: 00:00:23
+Total Memory Usage: 1852.2 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 24676 | 93516 | 26.39      |
-| DFF                       | 18050 | 93516 | 19.30      |
-| Logic Element             | 27327 | 93516 | 29.22      |
+| 4LUT                      | 33976 | 93516 | 36.33      |
+| DFF                       | 27464 | 93516 | 29.37      |
+| Logic Element             | 38367 | 93516 | 41.03      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -180,8 +190,8 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  62   | 96.88%     |
-| Placed |  2    | 3.12%      |
+| Locked |  65   | 92.86%     |
+| Placed |  5    | 7.14%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
@@ -199,70 +209,75 @@ High-effort              : OFF
 Repair min-delay         : OFF
 Incremental              : OFF
 
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_7_SEG.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\user.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 65 fixed I/O macros, 2 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
 
 I/O Bank and Globals Assigner completed successfully.
-Total time spent in I/O Bank and Globals Assigner: 2 seconds
+Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Fri Dec 25 13:59:47 2026
+Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:39:57 2026
 
 Initializing Normal-Effort Standard Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
+
+CDC Report:
+    Total number of CDC synchronizer driver/sink pairs     :  50
+    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
+    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
+
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 5 seconds
-Placement                : 7 seconds
-Improvement              : 17 seconds
+Clustering (1 pass)      : 8 seconds
+Placement                : 13 seconds
+Improvement              : 33 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Fri Dec 25 14:00:31 2026
-Total CPU Time:     00:00:57            Total Elapsed Time: 00:00:44
-Total Memory Usage: 1148.6 Mbytes
+Finished: Tue Dec 29 16:41:13 2026
+Total CPU Time:     00:01:37            Total Elapsed Time: 00:01:16
+Total Memory Usage: 1247.8 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Fri Dec 25 14:00:48 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:41:37 2026
 
 
 Router completed successfully.
 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Fri Dec 25 14:01:05 2026
-Total CPU Time:     00:00:17            Total Elapsed Time: 00:00:17
-Total Memory Usage: 1822.7 Mbytes
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
+Finished: Tue Dec 29 16:42:00 2026
+Total CPU Time:     00:00:25            Total Elapsed Time: 00:00:23
+Total Memory Usage: 1853.1 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 24676 | 93516 | 26.39      |
-| DFF                       | 18050 | 93516 | 19.30      |
-| Logic Element             | 27318 | 93516 | 29.21      |
+| 4LUT                      | 33976 | 93516 | 36.33      |
+| DFF                       | 27464 | 93516 | 29.37      |
+| Logic Element             | 38364 | 93516 | 41.02      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -274,8 +289,8 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  62   | 96.88%     |
-| Placed |  2    | 3.12%      |
+| Locked |  65   | 92.86%     |
+| Placed |  5    | 7.14%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
@@ -293,70 +308,75 @@ High-effort              : OFF
 Repair min-delay         : OFF
 Incremental              : OFF
 
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_7_SEG.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\user.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 65 fixed I/O macros, 2 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
 
 I/O Bank and Globals Assigner completed successfully.
-Total time spent in I/O Bank and Globals Assigner: 2 seconds
+Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Fri Dec 25 14:02:50 2026
+Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:44:38 2026
 
 Initializing Normal-Effort Standard Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
+
+CDC Report:
+    Total number of CDC synchronizer driver/sink pairs     :  50
+    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
+    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
+
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 5 seconds
-Placement                : 7 seconds
-Improvement              : 15 seconds
+Clustering (1 pass)      : 8 seconds
+Placement                : 13 seconds
+Improvement              : 37 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Fri Dec 25 14:03:33 2026
-Total CPU Time:     00:00:56            Total Elapsed Time: 00:00:43
-Total Memory Usage: 1148.1 Mbytes
+Finished: Tue Dec 29 16:45:57 2026
+Total CPU Time:     00:01:39            Total Elapsed Time: 00:01:19
+Total Memory Usage: 1244.1 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Fri Dec 25 14:03:48 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:46:21 2026
 
 
 Router completed successfully.
 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Fri Dec 25 14:04:04 2026
-Total CPU Time:     00:00:16            Total Elapsed Time: 00:00:16
-Total Memory Usage: 1822.6 Mbytes
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
+Finished: Tue Dec 29 16:46:43 2026
+Total CPU Time:     00:00:24            Total Elapsed Time: 00:00:22
+Total Memory Usage: 1853.6 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 24676 | 93516 | 26.39      |
-| DFF                       | 18050 | 93516 | 19.30      |
-| Logic Element             | 27298 | 93516 | 29.19      |
+| 4LUT                      | 33976 | 93516 | 36.33      |
+| DFF                       | 27464 | 93516 | 29.37      |
+| Logic Element             | 38388 | 93516 | 41.05      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -368,8 +388,8 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  62   | 96.88%     |
-| Placed |  2    | 3.12%      |
+| Locked |  65   | 92.86%     |
+| Placed |  5    | 7.14%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
@@ -387,70 +407,75 @@ High-effort              : OFF
 Repair min-delay         : OFF
 Incremental              : OFF
 
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_7_SEG.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\io\user.pdc. 0 error(s) and 0 warning(s)
-INFO: Reading User PDC file C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_MAC.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_UARTS.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_LCD.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
+INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 65 fixed I/O macros, 2 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
 
 I/O Bank and Globals Assigner completed successfully.
-Total time spent in I/O Bank and Globals Assigner: 2 seconds
+Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Fri Dec 25 14:05:47 2026
+Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:49:29 2026
 
 Initializing Normal-Effort Standard Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
+
+CDC Report:
+    Total number of CDC synchronizer driver/sink pairs     :  50
+    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
+    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
+
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 5 seconds
-Placement                : 7 seconds
-Improvement              : 14 seconds
+Clustering (1 pass)      : 10 seconds
+Placement                : 15 seconds
+Improvement              : 39 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Fri Dec 25 14:06:29 2026
-Total CPU Time:     00:00:56            Total Elapsed Time: 00:00:42
-Total Memory Usage: 1149.3 Mbytes
+Finished: Tue Dec 29 16:50:58 2026
+Total CPU Time:     00:01:53            Total Elapsed Time: 00:01:29
+Total Memory Usage: 1248.3 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Fri Dec 25 14:06:45 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:51:24 2026
 
 
 Router completed successfully.
 
-Design: C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Fri Dec 25 14:07:01 2026
-Total CPU Time:     00:00:17            Total Elapsed Time: 00:00:16
-Total Memory Usage: 1822.7 Mbytes
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
+Finished: Tue Dec 29 16:51:51 2026
+Total CPU Time:     00:00:30            Total Elapsed Time: 00:00:27
+Total Memory Usage: 1853.3 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 24676 | 93516 | 26.39      |
-| DFF                       | 18050 | 93516 | 19.30      |
-| Logic Element             | 27388 | 93516 | 29.29      |
+| 4LUT                      | 33976 | 93516 | 36.33      |
+| DFF                       | 27464 | 93516 | 29.37      |
+| Logic Element             | 38484 | 93516 | 41.15      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -462,8 +487,8 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  62   | 96.88%     |
-| Placed |  2    | 3.12%      |
+| Locked |  65   | 92.86%     |
+| Placed |  5    | 7.14%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize

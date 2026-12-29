@@ -1,14 +1,2 @@
-**** Begin Compile Point : DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle ****
-**** End Compile Point : DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle ****
-**** Begin Compile Point : DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 ****
-**** End Compile Point : DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 ****
-**** Begin Compile Point : caxi4interconnect_MasterConvertor_Z13_layer0 ****
-**** End Compile Point : caxi4interconnect_MasterConvertor_Z13_layer0 ****
-**** Begin Compile Point : caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_ ****
-**** End Compile Point : caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_ ****
-**** Begin Compile Point : COREAXI4INTERCONNECT_Z36_layer0 ****
-**** End Compile Point : COREAXI4INTERCONNECT_Z36_layer0 ****
-**** Begin Compile Point : COREAXI4INTERCONNECT_Z63_layer0 ****
-**** End Compile Point : COREAXI4INTERCONNECT_Z63_layer0 ****
 **** Begin Compile Point : MPFS_DISCOVERY_KIT ****
 **** End Compile Point : MPFS_DISCOVERY_KIT ****

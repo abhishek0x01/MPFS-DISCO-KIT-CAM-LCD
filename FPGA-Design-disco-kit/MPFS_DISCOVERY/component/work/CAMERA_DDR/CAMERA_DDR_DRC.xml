@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<?xml-stylesheet type="text/xsl" href="drcss.xsl"?>
+<drcreport>
+  <header>CAMERA_DDR</header>
+  <drc>
+    <status>C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Designer/data/drcreport\warn.png</status>
+    <StatusMessage>Warning</StatusMessage>
+    <message>Unconnected Bus Interface</message>
+    <detail>Unconnected bus interface pin FIC2_CAM_INTERCONNECT_0:AXI4mmaster0</detail>
+    <crossprobe>liberoaction://cross_probe/smartdesign/CAMERA_DDR/pins/FIC2_CAM_INTERCONNECT_0:AXI4mmaster0</crossprobe>
+  </drc>
+</drcreport>

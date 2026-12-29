@@ -2,5 +2,5 @@
 <SynplifyOutput>
 	<result>Success</result>
 	<design>MPFS_DISCOVERY_KIT</design>
-	<target_verilog>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.vm</target_verilog>
+	<target_verilog>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.vm</target_verilog>
 </SynplifyOutput>

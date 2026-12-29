@@ -13,7 +13,7 @@ The file contains the information about all compile points from mapper to be dis
 <data>
 <value>caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_</value>
 <report_link name="Report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_\caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_.srr</data>
 </report_link>
 </data>
 <data>Remapped</data>

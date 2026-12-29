@@ -2,7 +2,7 @@ Runtime Summary:
 ================
 
 	* Library: work, DesignUnit: miv_ihc_core_Z93_layer0
-		Hardware Generation Phase   : 0h:00m:01s
+		Hardware Generation Phase   : 0h:00m:02s
 
 	* Library: work, DesignUnit: miv_ihc_address_controller_Z91_layer0
 		Optimization Phase          : 0h:00m:01s
@@ -10,35 +10,62 @@ Runtime Summary:
 	* Library: work, DesignUnit: caxi4interconnect_SlvProtocolConverter_Z69_layer0
 		Hardware Generation Phase   : 0h:00m:01s
 
+	* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s
+		Optimization Phase          : 0h:00m:01s
+
 	* Library: work, DesignUnit: caxi4interconnect_SlvDataWidthConverter_Z67_layer0
-		Hardware Generation Phase   : 0h:00m:02s
+		Hardware Generation Phase   : 0h:00m:03s
 
 	* Library: work, DesignUnit: COREAXI4INTERCONNECT_Z63_layer0
-		Hardware Generation Phase   : 0h:00m:05s
+		Hardware Generation Phase   : 0h:00m:07s
+
+	* Library: work, DesignUnit: caxi4interconnect_AddressController_Z48_layer0
+		Hardware Generation Phase   : 0h:00m:01s
 
 	* Library: work, DesignUnit: caxi4interconnect_Axi4CrossBar_Z46_layer0
-		Hardware Generation Phase   : 0h:00m:03s
+		Hardware Generation Phase   : 0h:00m:04s
+
+	* Library: work, DesignUnit: caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s
+		Hardware Generation Phase   : 0h:00m:01s
 
 	* Library: work, DesignUnit: caxi4interconnect_MstrDataWidthConv_Z37_layer0
-		Hardware Generation Phase   : 0h:00m:03s
+		Hardware Generation Phase   : 0h:00m:07s
+
+	* Library: work, DesignUnit: caxi4interconnect_RegisterSlice_1_1_1_1_1_8s_32s_64s_0s_1s
+		Hardware Generation Phase   : 0h:00m:01s
 
 	* Library: work, DesignUnit: COREAXI4INTERCONNECT_Z36_layer0
-		Hardware Generation Phase   : 0h:00m:06s
+		Hardware Generation Phase   : 0h:00m:12s
+
+	* Library: work, DesignUnit: DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intExtDscrptrCache_4s_2s_24s_134s_167s_27s_0s
+		Hardware Generation Phase   : 0h:00m:01s
 
 	* Library: work, DesignUnit: mipicsi2rxdecoderPF_10s_2s_4s_0s_12s_1s_0s
 		Hardware Generation Phase   : 0h:00m:01s
 
+	* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s
+		Hardware Generation Phase   : 0h:00m:01s
+
 	* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_widthConvwr_512s_64s_1s_41s_64s_8s_4s
-		Optimization Phase          : 0h:00m:02s
+		Optimization Phase          : 0h:00m:03s
 
 	* Library: work, DesignUnit: caxi4interconnect_MstrDataWidthConv_Z10_layer0
-		Hardware Generation Phase   : 0h:00m:02s
-
-	* Library: work, DesignUnit: COREAXI4INTERCONNECT_Z9_layer0
 		Hardware Generation Phase   : 0h:00m:05s
 
+	* Library: work, DesignUnit: caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s
+		Hardware Generation Phase   : 0h:00m:01s
+
+	* Library: work, DesignUnit: COREAXI4INTERCONNECT_Z9_layer0
+		Hardware Generation Phase   : 0h:00m:09s
+
+	* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0
+		Hardware Generation Phase   : 0h:00m:01s
+
+	* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0
+		Hardware Generation Phase   : 0h:00m:01s
+
 	* Library: work, DesignUnit: DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s
-		Hardware Generation Phase   : 0h:00m:02s
+		Hardware Generation Phase   : 0h:00m:03s
 
 	The following design units have negligible CPU times:
 	=====================================================
@@ -255,7 +282,7 @@ Runtime Summary:
 		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s
-			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+			Hardware Generation Phase, Initial Cleanup Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_Hold_Reg_Wr_46s_9s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_RAM_BLOCK_16s_4s_46s_0s
@@ -322,8 +349,6 @@ Runtime Summary:
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DependenceChecker_Z49_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: caxi4interconnect_AddressController_Z48_layer0
-			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_TargetMuxController_Z47_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: DMA_INITIATOR
@@ -371,8 +396,6 @@ Runtime Summary:
 		* Library: work, DesignUnit: caxi4interconnect_RAM_BLOCK_4s_2s_33s_0s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_FIFO_4s_33s_33s_3s_1s_4s_2s_1s_3s
-			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DWC_brespCtrl_1s_8s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
@@ -422,8 +445,6 @@ Runtime Summary:
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_RegSliceFull_71s_0_1_3_2
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: caxi4interconnect_RegisterSlice_1_1_1_1_1_8s_32s_64s_0s_1s
-			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_Axi4CrossBar_Z35_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: DMA_CONTROLLER
@@ -484,8 +505,6 @@ Runtime Summary:
 			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_dscConCacheNM
 			Hardware Generation Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intExtDscrptrCache_4s_2s_24s_134s_167s_27s_0s
-			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_fixedPriorityArbiter_4s_2s_1s_0s_1s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_extDscrptrFetchFSM_Z25_layer0
@@ -526,6 +545,8 @@ Runtime Summary:
 			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: CAMERA_DDR
 			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: line_smoother
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: IMX219_IF_TOP
 			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: PF_CCC_C2
@@ -630,8 +651,6 @@ Runtime Summary:
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_Hold_Reg_Rd_41s_4s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s
-			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_64s_512s_32s_1s_4s_0_6s_63s_7s
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_4s_1s_512s_64s_41s_0_1s_0_1
@@ -668,8 +687,6 @@ Runtime Summary:
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_RegSliceFull_67s_0_1_3_2
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s
-			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_Axi4CrossBar_Z8_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_ResetSycnc
@@ -694,8 +711,6 @@ Runtime Summary:
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z5_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0
-			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_512s_512s_9_9_1s_1s_2s
 			Hardware Generation Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_512s_512s_9_9_512s
@@ -703,8 +718,6 @@ Runtime Summary:
 		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z3_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z2_layer0
-			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
-		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0
 			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: OR2
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
@@ -736,7 +749,13 @@ Runtime Summary:
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: OR4
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: caxi4interconnect_AddressController_Z48_layer0
+			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s
+			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: RAM64x12
+			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intExtDscrptrCache_4s_2s_24s_134s_167s_27s_0s
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: RAM1K20
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
@@ -772,6 +791,10 @@ Runtime Summary:
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: AND3
 			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0
+			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0
+			Initial Cleanup Phase, Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_SlvProtocolConverter_Z69_layer0
 			Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_SlvDataWidthConverter_Z67_layer0
@@ -782,11 +805,17 @@ Runtime Summary:
 			Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_MstrDataWidthConv_Z37_layer0
 			Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: caxi4interconnect_RegisterSlice_1_1_1_1_1_8s_32s_64s_0s_1s
+			Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: COREAXI4INTERCONNECT_Z36_layer0
 			Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: mipicsi2rxdecoderPF_10s_2s_4s_0s_12s_1s_0s
 			Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s
+			Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: caxi4interconnect_MstrDataWidthConv_Z10_layer0
+			Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s
 			Optimization Phase: Negligible CPU time
 		* Library: work, DesignUnit: COREAXI4INTERCONNECT_Z9_layer0
 			Optimization Phase: Negligible CPU time

@@ -3,7 +3,7 @@
 <doc>
 <title>Global Net Report</title>
 <text>Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)</text>
-<text>Date: Fri Dec 25 14:06:33 2026
+<text>Date: Tue Dec 29 16:51:04 2026
 </text>
 <section>
 <name>Global Nets Information</name>
@@ -18,91 +18,154 @@
 <row>
  <cell>1</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0</cell>
- <cell>(1155, 0)</cell>
+ <cell>(1152, 0)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_Y</cell>
- <cell>5969</cell>
+ <cell>7125</cell>
 </row>
 <row>
  <cell>2</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0</cell>
- <cell>(1167, 1)</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_gbs_1</cell>
- <cell>3140</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0</cell>
+ <cell>(1153, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y</cell>
+ <cell>3516</cell>
 </row>
 <row>
  <cell>3</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_GB0</cell>
- <cell>(1166, 1)</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_gbs_1</cell>
- <cell>2457</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
+ <cell>(1163, 1)</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
+ <cell>3160</cell>
 </row>
 <row>
  <cell>4</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0</cell>
- <cell>(1163, 1)</cell>
+ <cell>(1154, 1)</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_Y</cell>
- <cell>2384</cell>
+ <cell>2211</cell>
 </row>
 <row>
  <cell>5</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
- <cell>(1154, 1)</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
- <cell>1894</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0</cell>
+ <cell>(1163, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_Y</cell>
+ <cell>2182</cell>
 </row>
 <row>
  <cell>6</cell>
- <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
- <cell>(1157, 0)</cell>
- <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
- <cell>1488</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0</cell>
+ <cell>(1164, 1)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_gbs_1</cell>
+ <cell>1984</cell>
 </row>
 <row>
  <cell>7</cell>
  <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0</cell>
- <cell>(1153, 0)</cell>
+ <cell>(1154, 0)</cell>
  <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y</cell>
- <cell>1212</cell>
+ <cell>1895</cell>
 </row>
 <row>
  <cell>8</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0</cell>
+ <cell>(1155, 1)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_Y</cell>
+ <cell>1726</cell>
+</row>
+<row>
+ <cell>9</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0</cell>
+ <cell>(1156, 1)</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_Y</cell>
+ <cell>1523</cell>
+</row>
+<row>
+ <cell>10</cell>
+ <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
+ <cell>(1157, 1)</cell>
+ <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
+ <cell>1488</cell>
+</row>
+<row>
+ <cell>11</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0</cell>
+ <cell>(1157, 0)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y</cell>
+ <cell>1250</cell>
+</row>
+<row>
+ <cell>12</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_GB0</cell>
+ <cell>(1175, 1)</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_gbs_1</cell>
+ <cell>1191</cell>
+</row>
+<row>
+ <cell>13</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0</cell>
- <cell>(1152, 0)</cell>
+ <cell>(1156, 0)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y</cell>
  <cell>1136</cell>
 </row>
 <row>
- <cell>9</cell>
+ <cell>14</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0</cell>
+ <cell>(1165, 1)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_gbs_1</cell>
+ <cell>1089</cell>
+</row>
+<row>
+ <cell>15</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0</cell>
- <cell>(1156, 0)</cell>
+ <cell>(1153, 1)</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0_Y</cell>
  <cell>1055</cell>
 </row>
 <row>
- <cell>10</cell>
+ <cell>16</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_GB0</cell>
+ <cell>(1175, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_gbs_1</cell>
+ <cell>690</cell>
+</row>
+<row>
+ <cell>17</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_GB0</cell>
- <cell>(1175, 1)</cell>
+ <cell>(1166, 1)</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_gbs_1</cell>
- <cell>378</cell>
+ <cell>551</cell>
 </row>
 <row>
- <cell>11</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0</cell>
- <cell>(1154, 0)</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y</cell>
- <cell>354</cell>
+ <cell>18</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_GB0</cell>
+ <cell>(1169, 1)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_gbs_1</cell>
+ <cell>307</cell>
 </row>
 <row>
- <cell>12</cell>
+ <cell>19</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_GB0</cell>
+ <cell>(1167, 1)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_gbs_1</cell>
+ <cell>250</cell>
+</row>
+<row>
+ <cell>20</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_GB0</cell>
+ <cell>(1168, 1)</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_gbs_1</cell>
+ <cell>152</cell>
+</row>
+<row>
+ <cell>21</cell>
  <cell>CLOCKS_AND_RESETS_0/CLKINT_REF_CLK_50MHz/U0</cell>
- <cell>(1155, 1)</cell>
+ <cell>(1152, 1)</cell>
  <cell>CLOCKS_AND_RESETS_0/CLKINT_REF_CLK_50MHz/U0_Y</cell>
  <cell>1</cell>
 </row>
 <row>
- <cell>13</cell>
+ <cell>22</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4/U0</cell>
- <cell>(1163, 0)</cell>
+ <cell>(1155, 0)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4/U0_Y</cell>
  <cell>1</cell>
 </row>
@@ -166,8 +229,8 @@
 <row>
  <cell>1</cell>
  <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset:Q</cell>
- <cell>(1144, 7)</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_GB0</cell>
+ <cell>(1164, 7)</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
  <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync_sysReset</cell>
  <cell>ROUTED</cell>
  <cell>2</cell>
@@ -175,7 +238,7 @@
 <row>
  <cell>2</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:Q</cell>
- <cell>(945, 106)</cell>
+ <cell>(822, 130)</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_Z[0]</cell>
  <cell>ROUTED</cell>
@@ -183,37 +246,91 @@
 </row>
 <row>
  <cell>3</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset:Q</cell>
- <cell>(1144, 7)</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync_sysReset</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:Q</cell>
+ <cell>(891, 10)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_Z[0]</cell>
  <cell>ROUTED</cell>
  <cell>2</cell>
 </row>
 <row>
  <cell>4</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:Q</cell>
+ <cell>(790, 13)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_Z[0]</cell>
+ <cell>ROUTED</cell>
+ <cell>2</cell>
+</row>
+<row>
+ <cell>5</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset:Q</cell>
+ <cell>(1153, 7)</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/sysReset</cell>
+ <cell>ROUTED</cell>
+ <cell>2</cell>
+</row>
+<row>
+ <cell>6</cell>
  <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset:Q</cell>
- <cell>(1159, 7)</cell>
+ <cell>(1182, 7)</cell>
  <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
  <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_Z</cell>
  <cell>ROUTED</cell>
  <cell>1</cell>
 </row>
 <row>
- <cell>5</cell>
+ <cell>7</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset:Q</cell>
+ <cell>(1164, 7)</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_GB0</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync_sysReset</cell>
+ <cell>ROUTED</cell>
+ <cell>2</cell>
+</row>
+<row>
+ <cell>8</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep[0]:Q</cell>
- <cell>(940, 106)</cell>
+ <cell>(900, 10)</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_Z[0]</cell>
  <cell>ROUTED</cell>
  <cell>1</cell>
 </row>
 <row>
- <cell>6</cell>
+ <cell>9</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:Q</cell>
+ <cell>(891, 10)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_GB0</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_Z[0]</cell>
+ <cell>ROUTED</cell>
+ <cell>2</cell>
+</row>
+<row>
+ <cell>10</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:Q</cell>
- <cell>(945, 106)</cell>
+ <cell>(822, 130)</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_GB0</cell>
  <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_Z[0]</cell>
+ <cell>ROUTED</cell>
+ <cell>2</cell>
+</row>
+<row>
+ <cell>11</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:Q</cell>
+ <cell>(790, 13)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_GB0</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_Z[0]</cell>
+ <cell>ROUTED</cell>
+ <cell>2</cell>
+</row>
+<row>
+ <cell>12</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset:Q</cell>
+ <cell>(1153, 7)</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_GB0</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/sysReset</cell>
  <cell>ROUTED</cell>
  <cell>2</cell>
 </row>
@@ -243,24 +360,6 @@
 </row>
 <row>
  <cell>2</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
- <cell>(0, 8)</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
- <cell>HARDWIRED</cell>
- <cell>1</cell>
-</row>
-<row>
- <cell>3</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3</cell>
- <cell>(0, 8)</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12</cell>
- <cell>HARDWIRED</cell>
- <cell>1</cell>
-</row>
-<row>
- <cell>4</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2</cell>
  <cell>(0, 8)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0</cell>
@@ -269,7 +368,52 @@
  <cell>1</cell>
 </row>
 <row>
+ <cell>3</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0</cell>
+ <cell>(0, 8)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0</cell>
+ <cell>HARDWIRED</cell>
+ <cell>1</cell>
+</row>
+<row>
+ <cell>4</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0</cell>
+ <cell>(2028, 215)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0</cell>
+ <cell>HARDWIRED</cell>
+ <cell>1</cell>
+</row>
+<row>
  <cell>5</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3</cell>
+ <cell>(0, 8)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12</cell>
+ <cell>HARDWIRED</cell>
+ <cell>1</cell>
+</row>
+<row>
+ <cell>6</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2</cell>
+ <cell>(0, 8)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_8</cell>
+ <cell>HARDWIRED</cell>
+ <cell>1</cell>
+</row>
+<row>
+ <cell>7</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0</cell>
+ <cell>(2028, 215)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_GB0</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0</cell>
+ <cell>HARDWIRED</cell>
+ <cell>1</cell>
+</row>
+<row>
+ <cell>8</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT1</cell>
  <cell>(0, 8)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4/U0</cell>
@@ -309,6 +453,19 @@
  <cell>ROUTED</cell>
  <cell>1</cell>
 </row>
+<row>
+ <cell>2</cell>
+ <cell>REF_CLK_50MHz</cell>
+ <cell>R18</cell>
+ <cell>HSIO56PB0/CLKIN_N_8/CCC_NE_CLKIN_N_8/CCC_NE_PLL1_OUT0</cell>
+ <cell>REF_CLK_50MHz_ibuf/U_IOPAD:Y</cell>
+ <cell>(2028, 169)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:REF_CLK_0</cell>
+ <cell>(2028, 215)</cell>
+ <cell>REF_CLK_50MHz_c</cell>
+ <cell>HARDWIRED</cell>
+ <cell>2</cell>
+</row>
 </table>
 <text></text>
 </section>
@@ -332,12 +489,12 @@
 <row>
  <cell>1</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0</cell>
- <cell>(1155, 0)</cell>
+ <cell>(1152, 0)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_Y</cell>
- <cell>5969</cell>
+ <cell>7125</cell>
  <cell>1</cell>
- <cell>(730, 17)</cell>
- <cell>4</cell>
+ <cell>(726, 69)</cell>
+ <cell>10</cell>
 </row>
 <row>
  <cell> </cell>
@@ -346,8 +503,8 @@
  <cell></cell>
  <cell></cell>
  <cell>2</cell>
- <cell>(730, 71)</cell>
- <cell>14</cell>
+ <cell>(726, 96)</cell>
+ <cell>185</cell>
 </row>
 <row>
  <cell> </cell>
@@ -356,8 +513,8 @@
  <cell></cell>
  <cell></cell>
  <cell>3</cell>
- <cell>(730, 98)</cell>
- <cell>116</cell>
+ <cell>(726, 123)</cell>
+ <cell>926</cell>
 </row>
 <row>
  <cell> </cell>
@@ -366,8 +523,8 @@
  <cell></cell>
  <cell></cell>
  <cell>4</cell>
- <cell>(730, 125)</cell>
- <cell>374</cell>
+ <cell>(726, 150)</cell>
+ <cell>2246</cell>
 </row>
 <row>
  <cell> </cell>
@@ -376,8 +533,8 @@
  <cell></cell>
  <cell></cell>
  <cell>5</cell>
- <cell>(730, 152)</cell>
- <cell>1583</cell>
+ <cell>(726, 177)</cell>
+ <cell>1875</cell>
 </row>
 <row>
  <cell> </cell>
@@ -386,8 +543,18 @@
  <cell></cell>
  <cell></cell>
  <cell>6</cell>
- <cell>(730, 179)</cell>
- <cell>2090</cell>
+ <cell>(726, 204)</cell>
+ <cell>1883</cell>
+</row>
+<row>
+ <cell>2</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0</cell>
+ <cell>(1153, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y</cell>
+ <cell>3516</cell>
+ <cell>1</cell>
+ <cell>(729, 15)</cell>
+ <cell>57</cell>
 </row>
 <row>
  <cell> </cell>
@@ -395,19 +562,209 @@
  <cell></cell>
  <cell></cell>
  <cell></cell>
- <cell>7</cell>
- <cell>(730, 206)</cell>
- <cell>1788</cell>
+ <cell>2</cell>
+ <cell>(729, 42)</cell>
+ <cell>615</cell>
 </row>
 <row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(729, 69)</cell>
+ <cell>1679</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(729, 96)</cell>
+ <cell>960</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(729, 123)</cell>
+ <cell>205</cell>
+</row>
+<row>
+ <cell>3</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
+ <cell>(1163, 1)</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
+ <cell>3160</cell>
+ <cell>1</cell>
+ <cell>(730, 70)</cell>
+ <cell>8</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
  <cell>2</cell>
+ <cell>(730, 97)</cell>
+ <cell>114</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(730, 124)</cell>
+ <cell>823</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(730, 151)</cell>
+ <cell>1750</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(730, 178)</cell>
+ <cell>447</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>6</cell>
+ <cell>(730, 205)</cell>
+ <cell>18</cell>
+</row>
+<row>
+ <cell>4</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0</cell>
+ <cell>(1154, 1)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_Y</cell>
+ <cell>2211</cell>
+ <cell>1</cell>
+ <cell>(728, 98)</cell>
+ <cell>7</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(728, 125)</cell>
+ <cell>26</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(728, 152)</cell>
+ <cell>241</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(728, 179)</cell>
+ <cell>599</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(728, 206)</cell>
+ <cell>1338</cell>
+</row>
+<row>
+ <cell>5</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0</cell>
+ <cell>(1163, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_Y</cell>
+ <cell>2182</cell>
+ <cell>1</cell>
+ <cell>(725, 16)</cell>
+ <cell>657</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(731, 16)</cell>
+ <cell>37</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(731, 43)</cell>
+ <cell>433</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(731, 70)</cell>
+ <cell>881</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(731, 97)</cell>
+ <cell>174</cell>
+</row>
+<row>
+ <cell>6</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0</cell>
- <cell>(1167, 1)</cell>
+ <cell>(1164, 1)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_gbs_1</cell>
- <cell>3140</cell>
+ <cell>1984</cell>
  <cell>1</cell>
- <cell>(1601, 44)</cell>
- <cell>16</cell>
+ <cell>(1597, 15)</cell>
+ <cell>4</cell>
 </row>
 <row>
  <cell> </cell>
@@ -416,8 +773,8 @@
  <cell></cell>
  <cell></cell>
  <cell>2</cell>
- <cell>(1601, 71)</cell>
- <cell>22</cell>
+ <cell>(1597, 69)</cell>
+ <cell>4</cell>
 </row>
 <row>
  <cell> </cell>
@@ -426,8 +783,8 @@
  <cell></cell>
  <cell></cell>
  <cell>3</cell>
- <cell>(1601, 98)</cell>
- <cell>24</cell>
+ <cell>(1597, 96)</cell>
+ <cell>28</cell>
 </row>
 <row>
  <cell> </cell>
@@ -436,8 +793,8 @@
  <cell></cell>
  <cell></cell>
  <cell>4</cell>
- <cell>(1601, 125)</cell>
- <cell>278</cell>
+ <cell>(1597, 123)</cell>
+ <cell>178</cell>
 </row>
 <row>
  <cell> </cell>
@@ -446,8 +803,8 @@
  <cell></cell>
  <cell></cell>
  <cell>5</cell>
- <cell>(1601, 152)</cell>
- <cell>810</cell>
+ <cell>(1597, 150)</cell>
+ <cell>605</cell>
 </row>
 <row>
  <cell> </cell>
@@ -456,8 +813,8 @@
  <cell></cell>
  <cell></cell>
  <cell>6</cell>
- <cell>(1601, 179)</cell>
- <cell>1311</cell>
+ <cell>(1597, 177)</cell>
+ <cell>585</cell>
 </row>
 <row>
  <cell> </cell>
@@ -466,8 +823,8 @@
  <cell></cell>
  <cell></cell>
  <cell>7</cell>
- <cell>(1601, 206)</cell>
- <cell>597</cell>
+ <cell>(1597, 204)</cell>
+ <cell>478</cell>
 </row>
 <row>
  <cell> </cell>
@@ -476,8 +833,8 @@
  <cell></cell>
  <cell></cell>
  <cell>8</cell>
- <cell>(1607, 98)</cell>
- <cell>12</cell>
+ <cell>(1603, 69)</cell>
+ <cell>4</cell>
 </row>
 <row>
  <cell> </cell>
@@ -486,8 +843,8 @@
  <cell></cell>
  <cell></cell>
  <cell>9</cell>
- <cell>(1607, 125)</cell>
- <cell>24</cell>
+ <cell>(1603, 96)</cell>
+ <cell>20</cell>
 </row>
 <row>
  <cell> </cell>
@@ -496,7 +853,7 @@
  <cell></cell>
  <cell></cell>
  <cell>10</cell>
- <cell>(1607, 152)</cell>
+ <cell>(1603, 123)</cell>
  <cell>24</cell>
 </row>
 <row>
@@ -506,18 +863,8 @@
  <cell></cell>
  <cell></cell>
  <cell>11</cell>
- <cell>(1607, 179)</cell>
- <cell>22</cell>
-</row>
-<row>
- <cell>3</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_GB0</cell>
- <cell>(1166, 1)</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_gbs_1</cell>
- <cell>2457</cell>
- <cell>1</cell>
- <cell>(1598, 125)</cell>
- <cell>210</cell>
+ <cell>(1603, 150)</cell>
+ <cell>24</cell>
 </row>
 <row>
  <cell> </cell>
@@ -525,9 +872,9 @@
  <cell></cell>
  <cell></cell>
  <cell></cell>
- <cell>2</cell>
- <cell>(1598, 152)</cell>
- <cell>563</cell>
+ <cell>12</cell>
+ <cell>(1603, 177)</cell>
+ <cell>24</cell>
 </row>
 <row>
  <cell> </cell>
@@ -535,179 +882,29 @@
  <cell></cell>
  <cell></cell>
  <cell></cell>
- <cell>3</cell>
- <cell>(1598, 179)</cell>
- <cell>1111</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>4</cell>
- <cell>(1598, 206)</cell>
- <cell>573</cell>
-</row>
-<row>
- <cell>4</cell>
- <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0</cell>
- <cell>(1163, 1)</cell>
- <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_Y</cell>
- <cell>2384</cell>
- <cell>1</cell>
- <cell>(730, 16)</cell>
- <cell>4</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>2</cell>
- <cell>(730, 70)</cell>
+ <cell>13</cell>
+ <cell>(1603, 204)</cell>
  <cell>6</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>3</cell>
- <cell>(730, 97)</cell>
- <cell>62</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>4</cell>
- <cell>(730, 124)</cell>
- <cell>9</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>5</cell>
- <cell>(730, 151)</cell>
- <cell>143</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>6</cell>
- <cell>(730, 178)</cell>
- <cell>973</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>7</cell>
- <cell>(730, 205)</cell>
- <cell>1187</cell>
-</row>
-<row>
- <cell>5</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
- <cell>(1154, 1)</cell>
- <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
- <cell>1894</cell>
- <cell>1</cell>
- <cell>(728, 125)</cell>
- <cell>341</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>2</cell>
- <cell>(728, 152)</cell>
- <cell>1082</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>3</cell>
- <cell>(728, 179)</cell>
- <cell>431</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>4</cell>
- <cell>(728, 206)</cell>
- <cell>40</cell>
-</row>
-<row>
- <cell>6</cell>
- <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
- <cell>(1157, 0)</cell>
- <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
- <cell>1488</cell>
- <cell>1</cell>
- <cell>(729, 151)</cell>
- <cell>323</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>2</cell>
- <cell>(729, 178)</cell>
- <cell>623</cell>
-</row>
-<row>
- <cell> </cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell></cell>
- <cell>3</cell>
- <cell>(729, 205)</cell>
- <cell>542</cell>
 </row>
 <row>
  <cell>7</cell>
  <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0</cell>
- <cell>(1153, 0)</cell>
+ <cell>(1154, 0)</cell>
  <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y</cell>
- <cell>1212</cell>
+ <cell>1895</cell>
  <cell> </cell>
- <cell>(723, 15)</cell>
- <cell>1212</cell>
+ <cell>(721, 17)</cell>
+ <cell>1895</cell>
 </row>
 <row>
  <cell>8</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0</cell>
- <cell>(1152, 0)</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y</cell>
- <cell>1136</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0</cell>
+ <cell>(1155, 1)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_Y</cell>
+ <cell>1726</cell>
  <cell>1</cell>
- <cell>(720, 15)</cell>
- <cell>1</cell>
+ <cell>(725, 17)</cell>
+ <cell>679</cell>
 </row>
 <row>
  <cell> </cell>
@@ -716,8 +913,8 @@
  <cell></cell>
  <cell></cell>
  <cell>2</cell>
- <cell>(726, 42)</cell>
- <cell>437</cell>
+ <cell>(731, 17)</cell>
+ <cell>388</cell>
 </row>
 <row>
  <cell> </cell>
@@ -726,8 +923,8 @@
  <cell></cell>
  <cell></cell>
  <cell>3</cell>
- <cell>(726, 69)</cell>
- <cell>598</cell>
+ <cell>(731, 44)</cell>
+ <cell>497</cell>
 </row>
 <row>
  <cell> </cell>
@@ -736,18 +933,28 @@
  <cell></cell>
  <cell></cell>
  <cell>4</cell>
- <cell>(726, 96)</cell>
- <cell>100</cell>
+ <cell>(731, 71)</cell>
+ <cell>138</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(731, 98)</cell>
+ <cell>24</cell>
 </row>
 <row>
  <cell>9</cell>
- <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0</cell>
- <cell>(1156, 0)</cell>
- <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0_Y</cell>
- <cell>1055</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0</cell>
+ <cell>(1156, 1)</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_Y</cell>
+ <cell>1523</cell>
  <cell>1</cell>
- <cell>(726, 43)</cell>
- <cell>431</cell>
+ <cell>(727, 43)</cell>
+ <cell>54</cell>
 </row>
 <row>
  <cell> </cell>
@@ -756,8 +963,8 @@
  <cell></cell>
  <cell></cell>
  <cell>2</cell>
- <cell>(726, 70)</cell>
- <cell>540</cell>
+ <cell>(727, 70)</cell>
+ <cell>535</cell>
 </row>
 <row>
  <cell> </cell>
@@ -766,18 +973,98 @@
  <cell></cell>
  <cell></cell>
  <cell>3</cell>
- <cell>(726, 97)</cell>
- <cell>84</cell>
+ <cell>(727, 97)</cell>
+ <cell>732</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(727, 124)</cell>
+ <cell>202</cell>
 </row>
 <row>
  <cell>10</cell>
- <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_GB0</cell>
+ <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0</cell>
+ <cell>(1157, 1)</cell>
+ <cell>FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_Y</cell>
+ <cell>1488</cell>
+ <cell>1</cell>
+ <cell>(727, 151)</cell>
+ <cell>225</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(727, 178)</cell>
+ <cell>789</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(727, 205)</cell>
+ <cell>474</cell>
+</row>
+<row>
+ <cell>11</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0</cell>
+ <cell>(1157, 0)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y</cell>
+ <cell>1250</cell>
+ <cell>1</cell>
+ <cell>(723, 16)</cell>
+ <cell>215</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(729, 16)</cell>
+ <cell>417</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(729, 43)</cell>
+ <cell>505</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(729, 70)</cell>
+ <cell>113</cell>
+</row>
+<row>
+ <cell>12</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_GB0</cell>
  <cell>(1175, 1)</cell>
- <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_gbs_1</cell>
- <cell>378</cell>
+ <cell>FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_gbs_1</cell>
+ <cell>1191</cell>
  <cell>1</cell>
  <cell>(1600, 124)</cell>
- <cell>44</cell>
+ <cell>83</cell>
 </row>
 <row>
  <cell> </cell>
@@ -787,7 +1074,7 @@
  <cell></cell>
  <cell>2</cell>
  <cell>(1600, 151)</cell>
- <cell>158</cell>
+ <cell>421</cell>
 </row>
 <row>
  <cell> </cell>
@@ -797,7 +1084,7 @@
  <cell></cell>
  <cell>3</cell>
  <cell>(1600, 178)</cell>
- <cell>172</cell>
+ <cell>432</cell>
 </row>
 <row>
  <cell> </cell>
@@ -807,17 +1094,17 @@
  <cell></cell>
  <cell>4</cell>
  <cell>(1600, 205)</cell>
- <cell>4</cell>
+ <cell>255</cell>
 </row>
 <row>
- <cell>11</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0</cell>
- <cell>(1154, 0)</cell>
- <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y</cell>
- <cell>354</cell>
+ <cell>13</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0</cell>
+ <cell>(1156, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y</cell>
+ <cell>1136</cell>
  <cell>1</cell>
- <cell>(721, 17)</cell>
- <cell>7</cell>
+ <cell>(720, 16)</cell>
+ <cell>136</cell>
 </row>
 <row>
  <cell> </cell>
@@ -826,8 +1113,8 @@
  <cell></cell>
  <cell></cell>
  <cell>2</cell>
- <cell>(727, 98)</cell>
- <cell>248</cell>
+ <cell>(726, 16)</cell>
+ <cell>239</cell>
 </row>
 <row>
  <cell> </cell>
@@ -836,27 +1123,317 @@
  <cell></cell>
  <cell></cell>
  <cell>3</cell>
- <cell>(727, 125)</cell>
- <cell>99</cell>
+ <cell>(726, 43)</cell>
+ <cell>363</cell>
 </row>
 <row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(726, 70)</cell>
+ <cell>394</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(726, 97)</cell>
+ <cell>4</cell>
+</row>
+<row>
+ <cell>14</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0</cell>
+ <cell>(1165, 1)</cell>
+ <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_gbs_1</cell>
+ <cell>1089</cell>
+ <cell>1</cell>
+ <cell>(1600, 15)</cell>
+ <cell>31</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(1600, 42)</cell>
+ <cell>348</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(1600, 69)</cell>
+ <cell>698</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(1600, 96)</cell>
  <cell>12</cell>
+</row>
+<row>
+ <cell>15</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0</cell>
+ <cell>(1153, 1)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0_Y</cell>
+ <cell>1055</cell>
+ <cell>1</cell>
+ <cell>(724, 15)</cell>
+ <cell>133</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(730, 15)</cell>
+ <cell>222</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(730, 42)</cell>
+ <cell>311</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(730, 69)</cell>
+ <cell>385</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(730, 96)</cell>
+ <cell>4</cell>
+</row>
+<row>
+ <cell>16</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_GB0</cell>
+ <cell>(1175, 0)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_gbs_1</cell>
+ <cell>690</cell>
+ <cell>1</cell>
+ <cell>(1601, 16)</cell>
+ <cell>28</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(1601, 43)</cell>
+ <cell>222</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(1601, 70)</cell>
+ <cell>428</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(1601, 97)</cell>
+ <cell>12</cell>
+</row>
+<row>
+ <cell>17</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_GB0</cell>
+ <cell>(1166, 1)</cell>
+ <cell>CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_gbs_1</cell>
+ <cell>551</cell>
+ <cell>1</cell>
+ <cell>(1598, 17)</cell>
+ <cell>4</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(1598, 98)</cell>
+ <cell>6</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(1598, 125)</cell>
+ <cell>67</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>4</cell>
+ <cell>(1598, 152)</cell>
+ <cell>159</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>5</cell>
+ <cell>(1598, 179)</cell>
+ <cell>123</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>6</cell>
+ <cell>(1598, 206)</cell>
+ <cell>192</cell>
+</row>
+<row>
+ <cell>18</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_GB0</cell>
+ <cell>(1169, 1)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_gbs_1</cell>
+ <cell>307</cell>
+ <cell>1</cell>
+ <cell>(1600, 16)</cell>
+ <cell>29</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(1600, 43)</cell>
+ <cell>199</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(1600, 70)</cell>
+ <cell>79</cell>
+</row>
+<row>
+ <cell>19</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_GB0</cell>
+ <cell>(1167, 1)</cell>
+ <cell>CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_gbs_1</cell>
+ <cell>250</cell>
+ <cell>1</cell>
+ <cell>(1601, 17)</cell>
+ <cell>26</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(1601, 44)</cell>
+ <cell>181</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>3</cell>
+ <cell>(1601, 71)</cell>
+ <cell>43</cell>
+</row>
+<row>
+ <cell>20</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_GB0</cell>
+ <cell>(1168, 1)</cell>
+ <cell>CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_gbs_1</cell>
+ <cell>152</cell>
+ <cell>1</cell>
+ <cell>(1597, 43)</cell>
+ <cell>44</cell>
+</row>
+<row>
+ <cell> </cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell></cell>
+ <cell>2</cell>
+ <cell>(1597, 70)</cell>
+ <cell>108</cell>
+</row>
+<row>
+ <cell>21</cell>
  <cell>CLOCKS_AND_RESETS_0/CLKINT_REF_CLK_50MHz/U0</cell>
- <cell>(1155, 1)</cell>
+ <cell>(1152, 1)</cell>
  <cell>CLOCKS_AND_RESETS_0/CLKINT_REF_CLK_50MHz/U0_Y</cell>
  <cell>1</cell>
  <cell> </cell>
- <cell>(725, 17)</cell>
+ <cell>(721, 15)</cell>
  <cell>1</cell>
 </row>
 <row>
- <cell>13</cell>
+ <cell>22</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4/U0</cell>
- <cell>(1163, 0)</cell>
+ <cell>(1155, 0)</cell>
  <cell>CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4/U0_Y</cell>
  <cell>1</cell>
  <cell> </cell>
- <cell>(731, 151)</cell>
+ <cell>(730, 152)</cell>
  <cell>1</cell>
 </row>
 </table>
@@ -869,19 +1446,19 @@
 </header>
 <row>
  <cell>The number of clock signals through  H-Chip Global resources</cell>
- <cell>5</cell>
+ <cell>8</cell>
 </row>
 <row>
  <cell>The number of clock signals through     Row Global resources</cell>
- <cell>25</cell>
+ <cell>41</cell>
 </row>
 <row>
  <cell>The number of clock signals through  Sector Global resources</cell>
- <cell>127</cell>
+ <cell>185</cell>
 </row>
 <row>
  <cell>The number of clock signals through Cluster Global resources</cell>
- <cell>1611</cell>
+ <cell>2481</cell>
 </row>
 </table>
 <text></text>

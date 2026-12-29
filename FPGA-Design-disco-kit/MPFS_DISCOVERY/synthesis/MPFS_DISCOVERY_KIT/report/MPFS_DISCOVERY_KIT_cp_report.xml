@@ -13,10 +13,10 @@ The file contains the information about all compile points from mapper to be dis
 <data>
 <value>MPFS_DISCOVERY_KIT</value>
 <report_link name="Report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.srr</data>
 </report_link>
 </data>
 <data>Remapped</data>
-<data>Interface of a contained Compile Point changed</data>
+<data>Design changed</data>
 </row>
 </report_table>

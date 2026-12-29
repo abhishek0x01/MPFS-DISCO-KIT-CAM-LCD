@@ -1,11 +1,11 @@
 Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
 
-Date      :  Thu Dec 24 17:15:44 2026
-Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Date      :  Mon Dec 28 13:04:38 2026
+Project   :  C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY
 Component :  DDR_Write
 Family    :  PolarFireSoC
 
 
 HDL source files for all Synthesis and Simulation tools:
-    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/DDR_Write/DDR_Write.v
+    C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/DDR_Write/DDR_Write.v
 

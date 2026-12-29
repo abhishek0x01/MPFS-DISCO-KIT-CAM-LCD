@@ -1,7 +1,7 @@
 set_device -family {PolarFireSoC} -die {MPFS095T} -speed {-1}
-read_adl {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.adl}
-read_afl {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.afl}
+read_adl {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.adl}
+read_afl {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.afl}
 map_netlist
-check_constraints {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\constraint\timing_sdc_errors.log}
-estimate_jitter -report {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\timing_analysis_jitter_report.txt}
-write_sdc -mode smarttime {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\timing_analysis.sdc}
+check_constraints {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\timing_sdc_errors.log}
+estimate_jitter -report {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\timing_analysis_jitter_report.txt}
+write_sdc -mode smarttime {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\timing_analysis.sdc}

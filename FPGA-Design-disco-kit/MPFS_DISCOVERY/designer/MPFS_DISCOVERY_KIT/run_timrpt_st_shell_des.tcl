@@ -13,7 +13,7 @@ set_def {VCCI_2.5_VOLTR} {EXT}
 set_def {VCCI_3.3_VOLTR} {EXT}
 set_def USE_CONSTRAINTS_FLOW 1
 set_name MPFS_DISCOVERY_KIT
-set_workdir {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT}
+set_workdir {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT}
 set_design_state post_layout
 set_operating_conditions -name slow_lv_lt
 set_operating_conditions -name fast_hv_lt

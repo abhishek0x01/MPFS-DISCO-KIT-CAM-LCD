@@ -1,0 +1,160 @@
+# Microchip I/O Physical Design Constraints file
+
+# User I/O Constraints file 
+
+# Version: 2025.2 2025.2.0.14
+
+# Family: PolarFireSoC , Die: MPFS095T , Package: FCSG325
+
+# Date generated: Tue Dec 29 09:44:41 2026 
+
+
+# 
+# User Locked I/O Bank Settings
+# 
+
+
+# 
+# Unlocked I/O Bank Settings
+# The I/O Bank Settings can be locked by directly editing this file
+# or by making changes in the I/O Attribute Editor
+# 
+
+
+# 
+# User Locked I/O settings
+# 
+
+set_io -port_name AXI4mslave0_SLAVE0_AWVALID  \
+    -pin_name B21                             \
+    -fixed true                               \
+    -io_std LVCMOS33                          \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {CAM1_RXD[0]}  \
+    -pin_name C11                \
+    -fixed true                  \
+    -io_std MIPI25               \
+    -DIRECTION INPUT
+
+
+set_io -port_name {CAM1_RXD[1]}  \
+    -pin_name B10                \
+    -fixed true                  \
+    -io_std MIPI25               \
+    -DIRECTION INPUT
+
+
+set_io -port_name CAM1_RX_CLK_N  \
+    -pin_name B12                \
+    -fixed true                  \
+    -io_std MIPI25               \
+    -DIRECTION INPUT
+
+
+set_io -port_name CAM1_RX_CLK_P  \
+    -pin_name A12                \
+    -fixed true                  \
+    -io_std MIPI25               \
+    -DIRECTION INPUT
+
+
+set_io -port_name CAM_EN  \
+    -pin_name Y14         \
+    -fixed true           \
+    -DIRECTION INOUT
+
+
+set_io -port_name CAM_GPIO  \
+    -pin_name Y17           \
+    -fixed true             \
+    -DIRECTION INOUT
+
+
+set_io -port_name CAM_I2C_SCL  \
+    -pin_name T21              \
+    -fixed true                \
+    -DIRECTION INOUT
+
+
+set_io -port_name CAM_I2C_SDA  \
+    -pin_name T20              \
+    -fixed true                \
+    -DIRECTION INOUT
+
+
+set_io -port_name FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY  \
+    -pin_name A20                                         \
+    -fixed true                                           \
+    -io_std LVCMOS33                                      \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID  \
+    -pin_name T17                                        \
+    -fixed true                                          \
+    -io_std LVCMOS18                                     \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name {RXD_N[0]}  \
+    -pin_name B11             \
+    -fixed true               \
+    -io_std MIPI25            \
+    -DIRECTION INPUT
+
+
+set_io -port_name {RXD_N[1]}  \
+    -pin_name A10             \
+    -fixed true               \
+    -io_std MIPI25            \
+    -DIRECTION INPUT
+
+
+set_io -port_name frame_valid_o  \
+    -pin_name F20                \
+    -fixed true                  \
+    -io_std LVCMOS33             \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name mBUS_INT  \
+    -pin_name G17           \
+    -fixed true             \
+    -io_std LVCMOS33        \
+    -DIRECTION INPUT
+
+
+set_io -port_name w0_ack_o  \
+    -pin_name F21           \
+    -fixed true             \
+    -io_std LVCMOS33        \
+    -DIRECTION OUTPUT
+
+
+set_io -port_name write_req_o  \
+    -pin_name G18              \
+    -fixed true                \
+    -io_std LVCMOS33           \
+    -DIRECTION OUTPUT
+
+
+
+# 
+# Dedicated Peripheral I/O Settings
+# 
+
+
+# 
+# Unlocked I/O settings
+# The I/Os in this section are unplaced or placed but are not locked
+# the other listed attributes have been applied
+# 
+
+
+#
+#Ports using Dedicated Pins
+
+#
+

@@ -1,4 +1,16 @@
 
+fsm_encoding {93356135651} sequential
+
+fsm_state_encoding {93356135651} 00 {00}
+
+fsm_state_encoding {93356135651} 01 {01}
+
+fsm_state_encoding {93356135651} 10 {10}
+
+fsm_state_encoding {93356135651} 11 {11}
+
+fsm_registers {93356135651} {local_wbus_state[1]}  {local_wbus_state[0]} 
+
 fsm_encoding {68183118346} sequential
 
 fsm_state_encoding {68183118346} IDLE {00}

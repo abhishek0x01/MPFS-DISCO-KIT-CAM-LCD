@@ -6,7 +6,7 @@ The 'open_project' command succeeded.
 Info: Programming is already enabled for device 'MPFS095T'.
 The 'enable_device' command succeeded.
 PPD file 'C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/designer/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.ppd' has been loaded successfully.
-DESIGN : MPFS_DISCOVERY_KIT;  CHECKSUM : 77CB;  PDB_VERSION : 1.0
+DESIGN : MPFS_DISCOVERY_KIT;  CHECKSUM : 60A5;  PDB_VERSION : 1.0
 The 'set_programming_file' command succeeded.
 The 'set_programming_action' command succeeded.
 programmer 'E203ASNR3N' : Scan Chain...
@@ -22,13 +22,13 @@ programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT CRCERR[1] = 0
 programmer 'E203ASNR3N' : device 'MPFS095T' : Programming Mode: JTAG
 programmer 'E203ASNR3N' : device 'MPFS095T' : Programming FPGA Array and sNVM...
 programmer 'E203ASNR3N' : device 'MPFS095T' : Calculating component bitstream digests using programming file...
-programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT Fabric component bitstream digest[256] = f499646dd7da717e1895157a89f5b97692b919180ed159dfb41bec7c186554a6
+programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT Fabric component bitstream digest[256] = 986a5fd83de3ced730a61c909cc42700944bd64dc59e22957bab83e43117a168
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT sNVM component bitstream digest[256] = b0a9e2be29f47fa951a6a131a8dd9a9016e5ba87de5833c742b7f654428ea6e7
-programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT Entire bitstream digest[256] = 9760f57588489e6464ba5a2f4ba1f23b7848701e88e12c47c70476f3877c9b7e
+programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT Entire bitstream digest[256] = 7624512a871cebbfad611b10061a7133d606d49b42a56761b779ba0e0b659a66
 programmer 'E203ASNR3N' : device 'MPFS095T' : Reading digests for all the segments from the device...
-programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT CHECK FABRIC digest[256] = 608faf22f8db6d4d54d7aa6fa7349f826bc883e719e089de98f43292ebd05d1a
-programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT CC digest[256] = bbd054d2f5c97fb7a3e89ac394d66992bc11eba65249cefb46912110218e15c4
-programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT SNVM digest[256] = 8a473067455dbd7ca969106cec3804f27ded9b78ccd3fcf1a431b547e4fe2f43
+programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT CHECK FABRIC digest[256] = db56bbce3796a67610143c8d47c543e792d910fcaff348c0386fb52640b81ff7
+programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT CC digest[256] = e1bc394ef48286a8ced707a6841f3d25f6b160dc4e2f25a4e3d0101e9ace7b61
+programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT SNVM digest[256] = 581a36a569aeddbfdbf815960c38173b7dca732a2648890172c69ea9cfc2a5ed
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UL digest[256] = cda0565eb6ac34d4410fcc8e69b568d1c4f7f809a16e106266163b28241892ba
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST0 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST1 digest[256] = 0000000000000000000000000000000000000000000000000000000000000000
@@ -41,17 +41,17 @@ programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UPERM digest[256] = 49a5818
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT SYS digest[256] = 6b986603aa15bb5098f3fb5342c01afebb7382874765a148fd0b9ceabda901d0
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST7 digest[256] = 4bfb5927a93198eae8f0d920233d00439b9709d36eef982730206ad142fda5f5
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT ENVM digest[256] = 55b852781b9995a44c939b64e441ae2724b96f99c8f4fb9a141cfc9842c4b0e3
-programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST8 digest[256] = d90a681e2ca211fefcbe4ca64847cfa03a89ec4c7df78aa4ed262ade269eb66e
+programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST8 digest[256] = 87eb736677196efe6270b2d09e04009e441ca3aed1077578afc813caa5ffc787
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST9 digest[256] = 24e58e26abd4a4ca46516d4614f6f4dddb7e9a4fed9e8439e1d7e5b0b56caa17
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT UKDIGEST10 digest[256] = 4bfb5927a93198eae8f0d920233d00439b9709d36eef982730206ad142fda5f5
 programmer 'E203ASNR3N' : device 'MPFS095T' : Please refer to System Services User Guide for more details about different digests.
 programmer 'E203ASNR3N' : device 'MPFS095T' : ===================================================================================
 programmer 'E203ASNR3N' : device 'MPFS095T' : EXPORT DSN[128] = 5c79858915cd73f57cea0f55b6016cb4
 programmer 'E203ASNR3N' : device 'MPFS095T' : ===================================================================================
-programmer 'E203ASNR3N' : Finished: Sun Dec 27 17:34:38 2026 (Elapsed time 00:00:42)
+programmer 'E203ASNR3N' : Finished: Tue Dec 29 16:59:44 2026 (Elapsed time 00:00:44)
 programmer 'E203ASNR3N' : device 'MPFS095T' : Executing action PROGRAM PASSED.
 programmer 'E203ASNR3N' : Chain programming PASSED.
-Chain Programming Finished: Sun Dec 27 17:34:38 2026 (Elapsed time 00:00:42)
+Chain Programming Finished: Tue Dec 29 16:59:44 2026 (Elapsed time 00:00:44)
 
                         o - o - o - o - o - o
 

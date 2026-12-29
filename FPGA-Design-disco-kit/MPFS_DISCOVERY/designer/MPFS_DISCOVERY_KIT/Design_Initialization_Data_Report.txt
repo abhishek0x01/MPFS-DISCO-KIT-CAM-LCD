@@ -3,7 +3,7 @@ Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 20
 Family: PolarFireSoC
 Die: MPFS095T
 Package: FCSG325
-Date: Sun Dec 27 17:33:03 2026
+Date: Tue Dec 29 16:57:20 2026
 
 Report path: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\Design_Initialization_Data_Report.txt
 
@@ -1324,14 +1324,15 @@ Used Modules
 +-----------------------+----------------------------------------------------------------------------------------------+
 | HS_IO_CLK_SW_0        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/HS_IO_CLK_FIFO         |
 | HS_IO_CLK_SW_1        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/HS_IO_CLK_RX           |
-| HS_IO_CLK_SW_3        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/HS_IO_CLK_CASCADED     |
-| CLKDIVDEL_SW_1        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_RXCLK/I_CDD |
-| CLKDIVDEL_SW_0        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD  |
-| ICB_CLKINT_SW_0       | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1                                    |
-| ICB_CLKINT_SW_1       | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1             |
-| ICB_CLKINT_SW_2       | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1                                     |
-| ICB_CLKINT_SW_3       | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1                                     |
-| ICB_CLKINT_SW_11      | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4_1                                     |
+| HS_IO_CLK_SE_9        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/HS_IO_CLK_CASCADED     |
+| CLKDIVDEL_SE_3        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD  |
+| CLKDIVDEL_SE_0        | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_RXCLK/I_CDD |
+| ICB_CLKINT_NE_5       | CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1                              |
+| ICB_CLKINT_SW_1       | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1                                     |
+| ICB_CLKINT_SW_3       | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4_1                                     |
+| ICB_CLKINT_SW_4       | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1                                    |
+| ICB_CLKINT_SE_2       | CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1             |
+| ICB_CLKINT_W_0        | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1                                     |
 | CRNINT_SW_5           | CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_1                                   |
 | INIT_G5C              | CLOCKS_AND_RESETS_0/INIT_MONITOR_0/INIT_MONITOR_0/I_INIT                                     |
 | APBS_G5C              | FIC_3_PERIPHERALS_0/RECONFIGURATION_INTERFACE_0/RECONFIGURATION_INTERFACE_0/I_DRI            |
@@ -7450,14 +7451,6 @@ HS_IO_CLK_SE_8 (Unused pin tie-off)
 +-----------+---------+
 
 
-HS_IO_CLK_SE_9 (Unused pin tie-off)
-+-----------+---------+
-| Input Pin | Tie-Off |
-+-----------+---------+
-| A         | 1       |
-+-----------+---------+
-
-
 HS_IO_CLK_SW_10 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
@@ -7475,6 +7468,14 @@ HS_IO_CLK_SW_11 (Unused pin tie-off)
 
 
 HS_IO_CLK_SW_2 (Unused pin tie-off)
++-----------+---------+
+| Input Pin | Tie-Off |
++-----------+---------+
+| A         | 1       |
++-----------+---------+
+
+
+HS_IO_CLK_SW_3 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
 +-----------+---------+
@@ -7686,19 +7687,6 @@ CLKDIVDEL_NW_3 (Unused pin tie-off)
 +-----------------+---------+
 
 
-CLKDIVDEL_SE_0 (Unused pin tie-off)
-+-----------------+---------+
-| Input Pin       | Tie-Off |
-+-----------------+---------+
-| A               | 1       |
-| BIT_SLIP        | 0       |
-| DELAY_LINE_DIR  | 1       |
-| DELAY_LINE_LOAD | 1       |
-| DELAY_LINE_MOVE | 1       |
-| RST_N           | 0       |
-+-----------------+---------+
-
-
 CLKDIVDEL_SE_1 (Unused pin tie-off)
 +-----------------+---------+
 | Input Pin       | Tie-Off |
@@ -7725,7 +7713,20 @@ CLKDIVDEL_SE_2 (Unused pin tie-off)
 +-----------------+---------+
 
 
-CLKDIVDEL_SE_3 (Unused pin tie-off)
+CLKDIVDEL_SW_0 (Unused pin tie-off)
++-----------------+---------+
+| Input Pin       | Tie-Off |
++-----------------+---------+
+| A               | 1       |
+| BIT_SLIP        | 0       |
+| DELAY_LINE_DIR  | 1       |
+| DELAY_LINE_LOAD | 1       |
+| DELAY_LINE_MOVE | 1       |
+| RST_N           | 0       |
++-----------------+---------+
+
+
+CLKDIVDEL_SW_1 (Unused pin tie-off)
 +-----------------+---------+
 | Input Pin       | Tie-Off |
 +-----------------+---------+
@@ -7935,15 +7936,6 @@ ICB_CLKINT_NE_4 (Unused pin tie-off)
 +-----------+---------+
 
 
-ICB_CLKINT_NE_5 (Unused pin tie-off)
-+-----------+---------+
-| Input Pin | Tie-Off |
-+-----------+---------+
-| A         | 1       |
-| EN        | 1       |
-+-----------+---------+
-
-
 ICB_CLKINT_NE_6 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
@@ -8124,15 +8116,6 @@ ICB_CLKINT_SE_11 (Unused pin tie-off)
 +-----------+---------+
 
 
-ICB_CLKINT_SE_2 (Unused pin tie-off)
-+-----------+---------+
-| Input Pin | Tie-Off |
-+-----------+---------+
-| A         | 1       |
-| EN        | 1       |
-+-----------+---------+
-
-
 ICB_CLKINT_SE_3 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
@@ -8196,6 +8179,15 @@ ICB_CLKINT_SE_9 (Unused pin tie-off)
 +-----------+---------+
 
 
+ICB_CLKINT_SW_0 (Unused pin tie-off)
++-----------+---------+
+| Input Pin | Tie-Off |
++-----------+---------+
+| A         | 1       |
+| EN        | 1       |
++-----------+---------+
+
+
 ICB_CLKINT_SW_10 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
@@ -8205,7 +8197,16 @@ ICB_CLKINT_SW_10 (Unused pin tie-off)
 +-----------+---------+
 
 
-ICB_CLKINT_SW_4 (Unused pin tie-off)
+ICB_CLKINT_SW_11 (Unused pin tie-off)
++-----------+---------+
+| Input Pin | Tie-Off |
++-----------+---------+
+| A         | 1       |
+| EN        | 1       |
++-----------+---------+
+
+
+ICB_CLKINT_SW_2 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
 +-----------+---------+
@@ -8251,15 +8252,6 @@ ICB_CLKINT_SW_8 (Unused pin tie-off)
 
 
 ICB_CLKINT_SW_9 (Unused pin tie-off)
-+-----------+---------+
-| Input Pin | Tie-Off |
-+-----------+---------+
-| A         | 1       |
-| EN        | 1       |
-+-----------+---------+
-
-
-ICB_CLKINT_W_0 (Unused pin tie-off)
 +-----------+---------+
 | Input Pin | Tie-Off |
 +-----------+---------+

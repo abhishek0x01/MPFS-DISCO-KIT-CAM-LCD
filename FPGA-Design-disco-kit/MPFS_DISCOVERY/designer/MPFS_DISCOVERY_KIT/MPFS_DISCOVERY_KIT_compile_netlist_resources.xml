@@ -3,7 +3,7 @@
 <doc>
 <title>Compile Report</title>
 <text>Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)</text>
-<text>Date: Fri Dec 25 13:47:33 2026
+<text>Date: Tue Dec 29 16:29:36 2026
 </text>
 <section><name>Device Selection</name></section>
 <table>
@@ -52,7 +52,7 @@
 </row>
 <row>
  <cell>Source</cell>
- <cell>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.vm</cell>
+ <cell>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.vm</cell>
 </row>
 </table>
 <section><name>Options</name></section>
@@ -74,27 +74,27 @@
 </header>
 <row>
  <cell>4LUT</cell>
- <cell>24676</cell>
+ <cell>33976</cell>
  <cell>93516</cell>
- <cell>26.39</cell>
+ <cell>36.33</cell>
 </row>
 <row>
  <cell>DFF</cell>
- <cell>18050</cell>
+ <cell>27464</cell>
  <cell>93516</cell>
- <cell>19.30</cell>
+ <cell>29.37</cell>
 </row>
 <row>
  <cell>User I/O</cell>
- <cell>64</cell>
+ <cell>70</cell>
  <cell>80</cell>
- <cell>80.00</cell>
+ <cell>87.50</cell>
 </row>
 <row>
  <cell>-- Single-ended I/O</cell>
- <cell>58</cell>
+ <cell>64</cell>
  <cell>80</cell>
- <cell>72.50</cell>
+ <cell>80.00</cell>
 </row>
 <row>
  <cell>-- Differential I/O Pairs</cell>
@@ -134,27 +134,27 @@
 </row>
 <row>
  <cell>uSRAM</cell>
- <cell>60</cell>
+ <cell>67</cell>
  <cell>876</cell>
- <cell>6.85</cell>
+ <cell>7.65</cell>
 </row>
 <row>
  <cell>LSRAM</cell>
- <cell>173</cell>
+ <cell>232</cell>
  <cell>308</cell>
- <cell>56.17</cell>
+ <cell>75.32</cell>
 </row>
 <row>
  <cell>Math</cell>
- <cell>0</cell>
+ <cell>24</cell>
  <cell>292</cell>
- <cell>0.00</cell>
+ <cell>8.22</cell>
 </row>
 <row>
  <cell>H-Chip Global</cell>
- <cell>10</cell>
+ <cell>14</cell>
  <cell>48</cell>
- <cell>20.83</cell>
+ <cell>29.17</cell>
 </row>
 <row>
  <cell>PLL</cell>
@@ -206,9 +206,9 @@
 </row>
 <row>
  <cell>ICB_CLKINT</cell>
- <cell>5</cell>
+ <cell>6</cell>
  <cell>68</cell>
- <cell>7.35</cell>
+ <cell>8.82</cell>
 </row>
 <row>
  <cell>MSS</cell>
@@ -232,28 +232,28 @@
 </header>
 <row>
  <cell>Fabric Logic</cell>
- <cell>17728</cell>
- <cell>11102</cell>
+ <cell>23956</cell>
+ <cell>17444</cell>
 </row>
 <row>
  <cell>uSRAM Interface Logic</cell>
- <cell>720</cell>
- <cell>720</cell>
+ <cell>804</cell>
+ <cell>804</cell>
 </row>
 <row>
  <cell>LSRAM Interface Logic</cell>
- <cell>6228</cell>
- <cell>6228</cell>
+ <cell>8352</cell>
+ <cell>8352</cell>
 </row>
 <row>
  <cell>Math Interface Logic</cell>
- <cell>0</cell>
- <cell>0</cell>
+ <cell>864</cell>
+ <cell>864</cell>
 </row>
 <row>
  <cell>Total Used</cell>
- <cell>24676</cell>
- <cell>18050</cell>
+ <cell>33976</cell>
+ <cell>27464</cell>
 </row>
 </table>
 <section><name>Detailed Carry Chains Resource Usage</name></section>
@@ -270,51 +270,55 @@
 </row>
 <row>
  <cell>3</cell>
- <cell>3</cell>
+ <cell>4</cell>
 </row>
 <row>
  <cell>5</cell>
- <cell>1</cell>
+ <cell>2</cell>
 </row>
 <row>
  <cell>6</cell>
- <cell>11</cell>
+ <cell>20</cell>
 </row>
 <row>
  <cell>7</cell>
- <cell>13</cell>
+ <cell>23</cell>
 </row>
 <row>
  <cell>8</cell>
- <cell>48</cell>
+ <cell>55</cell>
 </row>
 <row>
  <cell>9</cell>
- <cell>59</cell>
+ <cell>87</cell>
 </row>
 <row>
  <cell>10</cell>
- <cell>16</cell>
+ <cell>20</cell>
 </row>
 <row>
  <cell>11</cell>
- <cell>16</cell>
+ <cell>20</cell>
 </row>
 <row>
  <cell>12</cell>
- <cell>4</cell>
+ <cell>6</cell>
 </row>
 <row>
  <cell>13</cell>
- <cell>11</cell>
-</row>
-<row>
- <cell>14</cell>
  <cell>15</cell>
 </row>
 <row>
+ <cell>14</cell>
+ <cell>18</cell>
+</row>
+<row>
+ <cell>16</cell>
+ <cell>7</cell>
+</row>
+<row>
  <cell>17</cell>
- <cell>4</cell>
+ <cell>17</cell>
 </row>
 <row>
  <cell>18</cell>
@@ -322,7 +326,7 @@
 </row>
 <row>
  <cell>19</cell>
- <cell>4</cell>
+ <cell>12</cell>
 </row>
 <row>
  <cell>23</cell>
@@ -330,11 +334,15 @@
 </row>
 <row>
  <cell>24</cell>
- <cell>1</cell>
+ <cell>9</cell>
 </row>
 <row>
  <cell>25</cell>
  <cell>6</cell>
+</row>
+<row>
+ <cell>29</cell>
+ <cell>2</cell>
 </row>
 <row>
  <cell>32</cell>
@@ -346,7 +354,7 @@
 </row>
 <row>
  <cell>Total</cell>
- <cell>227</cell>
+ <cell>338</cell>
 </row>
 </table>
 <section><name>Detailed 4LUT Groups Resource Usage</name></section>
@@ -363,7 +371,11 @@
 </row>
 <row>
  <cell>5</cell>
- <cell>2</cell>
+ <cell>3</cell>
+</row>
+<row>
+ <cell>10</cell>
+ <cell>64</cell>
 </row>
 <row>
  <cell>22</cell>
@@ -375,7 +387,28 @@
 </row>
 <row>
  <cell>Total</cell>
- <cell>208</cell>
+ <cell>273</cell>
+</row>
+</table>
+<section><name>Detailed Math Chains Resource Usage</name></section>
+<table>
+<header>
+</header>
+<row>
+ <cell>Length</cell>
+ <cell>Used</cell>
+</row>
+<row>
+ <cell>1</cell>
+ <cell>8</cell>
+</row>
+<row>
+ <cell>2</cell>
+ <cell>8</cell>
+</row>
+<row>
+ <cell>Total</cell>
+ <cell>16</cell>
 </row>
 </table>
 <section><name>I/O Function</name></section>
@@ -394,7 +427,7 @@
 </row>
 <row>
  <cell>Output I/O</cell>
- <cell>32</cell>
+ <cell>38</cell>
  <cell>0</cell>
  <cell>0</cell>
 </row>
@@ -440,6 +473,21 @@
  <cell>Source: NETLIST</cell>
 </row>
 <row>
+ <cell>4605</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CLOCKS_AND_RESETS_0_FIC_2_CLK</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Source: NETLIST</cell>
+</row>
+<row>
  <cell>4351</cell>
  <cell>INT_NET</cell>
  <cell>Net   : FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/sysReset_arst</cell>
@@ -448,6 +496,21 @@
  <cell></cell>
  <cell></cell>
  <cell>Driver: FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_RGB1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Source: NETLIST</cell>
+</row>
+<row>
+ <cell>2872</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : dff_arst_1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_RGB1</cell>
 </row>
 <row>
  <cell></cell>
@@ -470,6 +533,66 @@
  <cell>Source: NETLIST</cell>
 </row>
 <row>
+ <cell>1976</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/dff_arst</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_RGB1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Source: NETLIST</cell>
+</row>
+<row>
+ <cell>1895</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Source: NETLIST</cell>
+</row>
+<row>
+ <cell>1675</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/sysReset_arst</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65/U0_RGB1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Source: NETLIST</cell>
+</row>
+<row>
+ <cell>1557</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0_PARALLEL_CLOCK</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Source: NETLIST</cell>
+</row>
+<row>
  <cell>1488</cell>
  <cell>INT_NET</cell>
  <cell>Net   : FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/sysReset_arst</cell>
@@ -478,21 +601,6 @@
  <cell></cell>
  <cell></cell>
  <cell>Driver: FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_RGB1</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Source: NETLIST</cell>
-</row>
-<row>
- <cell>1212</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/RX_CLK_G</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1</cell>
 </row>
 <row>
  <cell></cell>
@@ -523,21 +631,6 @@
  <cell></cell>
  <cell></cell>
  <cell>Driver: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]/U0_RGB1</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Source: NETLIST</cell>
-</row>
-<row>
- <cell>354</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CLOCKS_AND_RESETS_0_FIC_2_CLK</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1</cell>
 </row>
 <row>
  <cell></cell>
@@ -591,16 +684,6 @@
  <cell>Name</cell>
 </header>
 <row>
- <cell>667</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CLOCKS_AND_RESETS_0_RESET_FIC_2_CLK_CORERESET_0_dff</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15[0]</cell>
-</row>
-<row>
  <cell>535</cell>
  <cell>INT_NET</cell>
  <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/dff</cell>
@@ -611,6 +694,86 @@
  <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]</cell>
 </row>
 <row>
+ <cell>521</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/middle_valid</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/middle_valid</cell>
+</row>
+<row>
+ <cell>517</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0_MASTER0_WREADY</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/wrCmdFifore_RNI19QJ81</cell>
+</row>
+<row>
+ <cell>513</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/N_7180_i</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/fifo_valid_RNIMLCRN</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/un9_dataLoc_i[1]</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/un11_maskAddr[4]</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/RE_d1_Z</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/RE_d1</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/re_set_Z</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/re_set</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/N_7179_i</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/REN_d1_RNIBEDGH</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout_0_a2</cell>
+</row>
+<row>
  <cell>512</cell>
  <cell>INT_NET</cell>
  <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/N_506_i</cell>
@@ -619,76 +782,6 @@
  <cell></cell>
  <cell></cell>
  <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/clkalign_curr_state_s5_0_a3</cell>
-</row>
-<row>
- <cell>335</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/sysReset</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset</cell>
-</row>
-<row>
- <cell>266</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CLOCKS_AND_RESETS_0_RESET_FIC_0_CLK_CORERESET_0_dff</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15[0]</cell>
-</row>
-<row>
- <cell>262</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/emflag_cnt_Z[5]</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/emflag_cnt[5]</cell>
-</row>
-<row>
- <cell>256</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/un1_early_flags_lsb14_1_i</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/tap_cnt_RNIG403B_0[7]</cell>
-</row>
-<row>
- <cell>256</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/un1_early_flags_lsb14_i</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/tap_cnt_RNIG403B[7]</cell>
-</row>
-<row>
- <cell>196</cell>
- <cell>INT_NET</cell>
- <cell>Net   : FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMAArbiter_inst/DSCRPTR_CACHE/un1_wrEn_Z</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMAArbiter_inst/DSCRPTR_CACHE/un1_wrEn</cell>
-</row>
-<row>
- <cell>193</cell>
- <cell>INT_NET</cell>
- <cell>Net   : FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMATranCtrl/rdCache1Sel</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMATranCtrl/intErrorCtrl_inst/rdCache1Sel</cell>
 </row>
 </table>
 <section><name>High fanout nets (through buffer trees)</name></section>
@@ -699,16 +792,6 @@
  <cell>Name</cell>
 </header>
 <row>
- <cell>667</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CLOCKS_AND_RESETS_0_RESET_FIC_2_CLK_CORERESET_0_dff</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15[0]</cell>
-</row>
-<row>
  <cell>535</cell>
  <cell>INT_NET</cell>
  <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/dff</cell>
@@ -719,6 +802,86 @@
  <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]</cell>
 </row>
 <row>
+ <cell>521</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/middle_valid</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/middle_valid</cell>
+</row>
+<row>
+ <cell>517</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0_MASTER0_WREADY</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/wrCmdFifore_RNI19QJ81</cell>
+</row>
+<row>
+ <cell>513</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/N_7180_i</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/fifo_valid_RNIMLCRN</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/un9_dataLoc_i[1]</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/un11_maskAddr[4]</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/RE_d1_Z</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/RE_d1</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/re_set_Z</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/re_set</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/N_7179_i</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/REN_d1_RNIBEDGH</cell>
+</row>
+<row>
+ <cell>512</cell>
+ <cell>INT_NET</cell>
+ <cell>Net   : CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout</cell>
+</row>
+<row>
+ <cell></cell>
+ <cell></cell>
+ <cell>Driver: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout_0_a2</cell>
+</row>
+<row>
  <cell>512</cell>
  <cell>INT_NET</cell>
  <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/N_506_i</cell>
@@ -727,76 +890,6 @@
  <cell></cell>
  <cell></cell>
  <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/clkalign_curr_state_s5_0_a3</cell>
-</row>
-<row>
- <cell>335</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/sysReset</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset</cell>
-</row>
-<row>
- <cell>266</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CLOCKS_AND_RESETS_0_RESET_FIC_0_CLK_CORERESET_0_dff</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15[0]</cell>
-</row>
-<row>
- <cell>262</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/emflag_cnt_Z[5]</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/emflag_cnt[5]</cell>
-</row>
-<row>
- <cell>256</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/un1_early_flags_lsb14_1_i</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/tap_cnt_RNIG403B_0[7]</cell>
-</row>
-<row>
- <cell>256</cell>
- <cell>INT_NET</cell>
- <cell>Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/un1_early_flags_lsb14_i</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/tap_cnt_RNIG403B[7]</cell>
-</row>
-<row>
- <cell>196</cell>
- <cell>INT_NET</cell>
- <cell>Net   : FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMAArbiter_inst/DSCRPTR_CACHE/un1_wrEn_Z</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMAArbiter_inst/DSCRPTR_CACHE/un1_wrEn</cell>
-</row>
-<row>
- <cell>193</cell>
- <cell>INT_NET</cell>
- <cell>Net   : FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMATranCtrl/rdCache1Sel</cell>
-</row>
-<row>
- <cell></cell>
- <cell></cell>
- <cell>Driver: FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_DMAController/DMATranCtrl/intErrorCtrl_inst/rdCache1Sel</cell>
 </row>
 </table>
 </doc>

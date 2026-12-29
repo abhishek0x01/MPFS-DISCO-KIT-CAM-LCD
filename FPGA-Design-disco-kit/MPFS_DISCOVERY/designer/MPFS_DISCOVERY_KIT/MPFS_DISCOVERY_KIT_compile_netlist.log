@@ -1,32 +1,37 @@
+Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A'.
+Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:A'.
 Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:A'.
 Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4:A'.
 Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:A'.
 Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A'.
 Info: [127205813]:  CMPPF_149: Added 'ADLIB:CRN_INT' instance type before pin 'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:REF_CLK_0'.
-Info: [127205813]:  CMPPF_149: Added 'ADLIB:ICB_CLKINT' instance type before pin 'CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A'.
 
 ===============================================================================.
 
 Info: Global design data: 
-      Total globals:                       10 
-      Globals that cannot be demoted:      5 
-      Globals considered for demotion:     5 
+      Total globals:                       14 
+      Globals that cannot be demoted:      6 
+      Globals considered for demotion:     8 
 
 
 Info: List of globals that cannot be demoted: 
     CLK    ASYN   DATA   Instance Name 
     ---    ----   ----   ------------- 
     9109   0      0      'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0' 
-    1212   0      0      'CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0' 
+    4605   0      0      'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8' 
+    1895   0      0      'CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0' 
+    1557   0      0      'CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0' 
     1136   0      0      'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12' 
-    354    0      0      'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8' 
     1      0      0      'CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_4' 
 
 Info: List of globals considered for demotion: 
     CLK    ASYN   DATA   Instance Name 
     ---    ----   ----   ------------- 
     0      4351   0      'FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR' 
+    0      2872   0      'CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]' 
     0      2762   0      'CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]' 
+    0      1976   0      'CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]' 
+    0      1675   0      'CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/arst_aclk_sync/sysReset_RNIMCI65' 
     0      1488   0      'FIC_0_PERIPHERALS_0/DMA_INITIATOR_inst_0/DMA_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR' 
     0      1055   0      'CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15_rep_RNIS9V04[0]' 
     0      0      1      'CLOCKS_AND_RESETS_0/CLKINT_REF_CLK_50MHz' 
@@ -37,5 +42,5 @@ Info: [127205382]:  CMPPF_303: Deleted 0 global instances.
 
 ===============================================================================.
 
-Info: read partition file C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/designer/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.nmatinit.pdc.
-INFO: Reading Partition file C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/designer/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.nmatinit.pdc. 0 error(s) and 0 warning(s)
+Info: read partition file C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/designer/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.nmatinit.pdc.
+INFO: Reading Partition file C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/designer/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.nmatinit.pdc. 0 error(s) and 0 warning(s)

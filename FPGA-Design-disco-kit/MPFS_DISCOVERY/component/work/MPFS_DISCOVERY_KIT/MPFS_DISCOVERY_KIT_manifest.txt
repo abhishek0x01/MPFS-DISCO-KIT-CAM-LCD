@@ -1,11 +1,11 @@
 Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
 
-Date      :  Fri Dec 25 13:26:07 2026
-Project   :  C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY
+Date      :  Tue Dec 29 10:57:38 2026
+Project   :  C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY
 Component :  MPFS_DISCOVERY_KIT
 Family    :  PolarFireSoC
 
 
 HDL source files for all Synthesis and Simulation tools:
-    C:/discovery-kit-reference-design-LCD-LVGL/MPFS_DISCOVERY/component/work/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.v
+    C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT.v
 

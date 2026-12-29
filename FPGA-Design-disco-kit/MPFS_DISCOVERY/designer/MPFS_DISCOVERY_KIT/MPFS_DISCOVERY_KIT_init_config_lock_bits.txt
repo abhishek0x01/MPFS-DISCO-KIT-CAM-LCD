@@ -1,6 +1,6 @@
 ;----------------------------------------------------------------------------------
 ; Register Lock Bits Configuration File for peripheral blocks
-; Date:    Fri Dec 25 14:20:26 2026
+; Date:    Tue Dec 29 16:56:16 2026
 ; Version: 2025.2 2025.2.0.14
 ; Design:  MPFS_DISCOVERY_KIT
 ; Family:  PolarFireSoC

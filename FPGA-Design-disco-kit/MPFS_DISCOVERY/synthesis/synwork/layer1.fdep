@@ -1,5 +1,5 @@
 #defaultlanguage:vhdl
-#OPTIONS:"|-mixedhdl|-top|work.video_fifo|-top|work.RGBtoYCbCr_C0|-top|work.Register_Config|-top|work.DDR_write_controller|-top|work.data_packer_SDI_TX|-top|work.data_packer|-top|work.Bayer_Interpolation_C2|-top|work.write_mux|-top|work.write_demux|-top|work.request_scheduler|-top|work.read_mux|-top|work.read_demux|-mpparams|C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\synthesis\\synwork\\_mh_params|-layerid|1|-orig_srs|C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\synthesis\\synwork\\MPFS_DISCOVERY_KIT_comp.srs|-prodtype|synplify_pro|-infer_seqShift|-primux|-dspmac|-pqdpadd|-fixsmult|-sdff_counter|-divnmod|-nram|-actel|-work_is_curlib|1|-encrypt|-pro|-lite|-ui|-fid2|-ram|-sharing|on|-ll|2000|-autosm|-vhdl2008|-work_is_curlib|1|-ignore_undefined_lib|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work"
+#OPTIONS:"|-mixedhdl|-top|work.video_fifo|-top|work.RGBtoYCbCr_C0|-top|work.Register_Config|-top|work.DDR_write_controller|-top|work.data_packer_SDI_TX|-top|work.data_packer|-top|work.Bayer_Interpolation_C2|-top|work.write_mux|-top|work.write_demux|-top|work.request_scheduler|-top|work.read_mux|-top|work.read_demux|-mpparams|C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\synthesis\\synwork\\_mh_params|-layerid|1|-orig_srs|C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\synthesis\\synwork\\MPFS_DISCOVERY_KIT_comp.srs|-prodtype|synplify_pro|-infer_seqShift|-primux|-dspmac|-pqdpadd|-fixsmult|-sdff_counter|-divnmod|-nram|-actel|-work_is_curlib|1|-encrypt|-pro|-lite|-ui|-fid2|-ram|-sharing|on|-ll|2000|-autosm|-vhdl2008|-work_is_curlib|1|-ignore_undefined_lib|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work|-lib|work"
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\bin64\\c_vhdl.exe":1763486032
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\location.map":1763485106
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\std.vhd":1763485108
@@ -11,38 +11,38 @@
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\arith.vhd":1763485106
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\unsigned.vhd":1763485108
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd\\hyperents.vhd":1763485106
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\read_demux.vhd":1798105351
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\read_mux.vhd":1798105351
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\request_scheduler.vhd":1798105351
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\write_demux.vhd":1798105351
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\write_mux.vhd":1798105351
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\Bayer_Interpolation\\4.7.0\\RTL\\Bayer_Interpolation.vhd":1785920236
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\read_demux.vhd":1798105351
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\read_mux.vhd":1798105351
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\request_scheduler.vhd":1798105351
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\write_demux.vhd":1798105351
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\DDR_AXI4_ARBITER_PF\\2.1.0\\RTL\\write_mux.vhd":1798105351
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\Bayer_Interpolation\\4.7.0\\RTL\\Bayer_Interpolation.vhd":1785920236
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\vhd2008\\signed.vhd":1763485108
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\hdl\\DDR_write_controller.vhd":1798111418
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\RGBtoYCbCr\\4.4.0\\Encrypted\\RGBtoYCbCr.vhd":1785920245
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\hdl\\data_packer.vhd":1798111418
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\hdl\\data_packer_SDI_TX.vhd":1798111418
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\hdl\\register_config.vhd":1798111578
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\hdl\\ram2port.vhd":1798111745
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\work\\Bayer_Interpolation_C2\\Bayer_Interpolation_C2.vhd":1798109016
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\hdl\\DDR_write_controller.vhd":1798111418
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\Microsemi\\SolutionCore\\RGBtoYCbCr\\4.4.0\\Encrypted\\RGBtoYCbCr.vhd":1785920245
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\hdl\\data_packer.vhd":1798111418
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\hdl\\data_packer_SDI_TX.vhd":1798111418
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\hdl\\register_config.vhd":1798111578
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\hdl\\ram2port.vhd":1798111745
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\work\\Bayer_Interpolation_C2\\Bayer_Interpolation_C2.vhd":1798109016
 #CUR:"C:\\Microchip\\Libero_SoC_2025.2\\Libero_SoC\\Synplify_Pro\\lib\\generic\\acg5.vhd":1763475222
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\component\\work\\RGBtoYCbCr_C0\\RGBtoYCbCr_C0.vhd":1798111995
-#CUR:"C:\\discovery-kit-reference-design-LCD-LVGL\\MPFS_DISCOVERY\\hdl\\dc_fifo.vhd":1798112712
-0 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_demux.vhd" vhdl
-1 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_mux.vhd" vhdl
-2 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd" vhdl
-3 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_demux.vhd" vhdl
-4 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_mux.vhd" vhdl
-5 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd" vhdl
-6 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd" vhdl
-7 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd" vhdl
-8 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\Microsemi\SolutionCore\RGBtoYCbCr\4.4.0\Encrypted\RGBtoYCbCr.vhd" vhdl
-9 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\component\work\RGBtoYCbCr_C0\RGBtoYCbCr_C0.vhd" vhdl
-10 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer.vhd" vhdl
-11 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\data_packer_SDI_TX.vhd" vhdl
-12 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\register_config.vhd" vhdl
-13 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\ram2port.vhd" vhdl
-14 "C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\hdl\dc_fifo.vhd" vhdl
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\component\\work\\RGBtoYCbCr_C0\\RGBtoYCbCr_C0.vhd":1798111995
+#CUR:"C:\\CAM-LCD-disco-kit\\FPGA-Design-disco-kit\\MPFS_DISCOVERY\\hdl\\dc_fifo.vhd":1798112712
+0 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_demux.vhd" vhdl
+1 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\read_mux.vhd" vhdl
+2 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\request_scheduler.vhd" vhdl
+3 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_demux.vhd" vhdl
+4 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\write_mux.vhd" vhdl
+5 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd" vhdl
+6 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\Bayer_Interpolation_C2\Bayer_Interpolation_C2.vhd" vhdl
+7 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd" vhdl
+8 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\RGBtoYCbCr\4.4.0\Encrypted\RGBtoYCbCr.vhd" vhdl
+9 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\RGBtoYCbCr_C0\RGBtoYCbCr_C0.vhd" vhdl
+10 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\data_packer.vhd" vhdl
+11 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\data_packer_SDI_TX.vhd" vhdl
+12 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\register_config.vhd" vhdl
+13 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\ram2port.vhd" vhdl
+14 "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\dc_fifo.vhd" vhdl
 
 # Dependency Lists (Uses list)
 0 -1

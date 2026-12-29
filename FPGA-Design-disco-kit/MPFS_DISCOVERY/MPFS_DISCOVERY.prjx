@@ -1602,24 +1602,24 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\CAMERA_DDR\CAMERA_DDR.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798184205"
-SIZE="42928"
+TIME="1798541160"
+SIZE="17996"
 ENDFILE
 VALUE "<project>\component\work\CAMERA_DDR\CAMERA_DDR.v,hdl"
 STATE="utd"
-TIME="1798184204"
-SIZE="51784"
+TIME="1798541159"
+SIZE="34086"
 PARENT="<project>\component\work\CAMERA_DDR\CAMERA_DDR.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\CAM_IOD_TIP_TOP\CAM_IOD_TIP_TOP.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798109487"
+TIME="1798435707"
 SIZE="4815"
 ENDFILE
 VALUE "<project>\component\work\CAM_IOD_TIP_TOP\CAM_IOD_TIP_TOP.v,hdl"
 STATE="utd"
-TIME="1798109487"
+TIME="1798435707"
 SIZE="12182"
 PARENT="<project>\component\work\CAM_IOD_TIP_TOP\CAM_IOD_TIP_TOP.cxf"
 IS_READONLY="TRUE"
@@ -1991,12 +1991,12 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\DDR_Write\DDR_Write.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798112744"
+TIME="1798443278"
 SIZE="4872"
 ENDFILE
 VALUE "<project>\component\work\DDR_Write\DDR_Write.v,hdl"
 STATE="utd"
-TIME="1798112744"
+TIME="1798443278"
 SIZE="13769"
 PARENT="<project>\component\work\DDR_Write\DDR_Write.cxf"
 IS_READONLY="TRUE"
@@ -2571,12 +2571,12 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\IMX219_IF_TOP\IMX219_IF_TOP.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798110790"
+TIME="1798443290"
 SIZE="5114"
 ENDFILE
 VALUE "<project>\component\work\IMX219_IF_TOP\IMX219_IF_TOP.v,hdl"
 STATE="utd"
-TIME="1798110790"
+TIME="1798443290"
 SIZE="9071"
 PARENT="<project>\component\work\IMX219_IF_TOP\IMX219_IF_TOP.cxf"
 IS_READONLY="TRUE"
@@ -2683,24 +2683,24 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798185367"
-SIZE="19453"
+TIME="1798522058"
+SIZE="20474"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.v,hdl"
 STATE="utd"
-TIME="1798185366"
-SIZE="97037"
+TIME="1798522057"
+SIZE="92521"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="104205"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.sdc,sdc"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="97"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 BEGIN_USE_CONSTRAINT
@@ -2712,14 +2712,14 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.v,hdl"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="140643"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MSS_NOBYP_NOBYP_NOBYP_BYP_BYP_syn_comps.v,hdl"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="229946"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 IS_READONLY="TRUE"
@@ -2799,13 +2799,13 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\MSS_WRAPPER\MSS_WRAPPER.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798185347"
+TIME="1798435695"
 SIZE="90771"
 ENDFILE
 VALUE "<project>\component\work\MSS_WRAPPER\MSS_WRAPPER.v,hdl"
 STATE="utd"
-TIME="1798185346"
-SIZE="92444"
+TIME="1798435694"
+SIZE="92448"
 PARENT="<project>\component\work\MSS_WRAPPER\MSS_WRAPPER.cxf"
 IS_READONLY="TRUE"
 ENDFILE
@@ -3132,8 +3132,8 @@ SIZE="102"
 ENDFILE
 VALUE "<project>\constraint\io\MPFS_CAMERA.pdc,io_pdc"
 STATE="utd"
-TIME="1798373536"
-SIZE="2353"
+TIME="1798517681"
+SIZE="3599"
 IS_TARGET="TRUE"
 ENDFILE
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_7_SEG.pdc,io_pdc"
@@ -3183,8 +3183,8 @@ SIZE="2714"
 ENDFILE
 VALUE "<project>\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc,sdc"
 STATE="utd"
-TIME="1791180277"
-SIZE="2338"
+TIME="1798436655"
+SIZE="38614"
 ENDFILE
 VALUE "<project>\hdl\apb_arbiter.v,hdl"
 STATE="utd"
@@ -3220,6 +3220,16 @@ VALUE "<project>\hdl\lcd_controller.v,hdl"
 STATE="utd"
 TIME="1791271610"
 SIZE="12847"
+ENDFILE
+VALUE "<project>\hdl\line_smoother.v,hdl"
+STATE="utd"
+TIME="1798541151"
+SIZE="8074"
+ENDFILE
+VALUE "<project>\hdl\line_smoother.vhd,hdl"
+STATE="utd"
+TIME="1798521413"
+SIZE="6463"
 ENDFILE
 VALUE "<project>\hdl\ram2port.vhd,hdl"
 STATE="utd"
@@ -3269,7 +3279,7 @@ PARENT="<project>\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\CoreUARTapb_C0_
 ENDFILE
 VALUE "<project>\simulation\MPFS_DISCOVERY_KIT_MSS_PFSOC_MSS_FIC0_compile_bfm.tcl,sim"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="844"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 ENDFILE
@@ -3281,7 +3291,7 @@ PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.c
 ENDFILE
 VALUE "<project>\simulation\MPFS_DISCOVERY_KIT_MSS_PFSOC_MSS_FIC1_compile_bfm.tcl,sim"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="844"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 ENDFILE
@@ -3293,7 +3303,7 @@ PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.c
 ENDFILE
 VALUE "<project>\simulation\MPFS_DISCOVERY_KIT_MSS_PFSOC_MSS_FIC3_compile_bfm.tcl,sim"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="806"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 ENDFILE
@@ -3305,7 +3315,7 @@ PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.c
 ENDFILE
 VALUE "<project>\simulation\MPFS_DISCOVERY_KIT_MSS_PFSOC_MSS_PROCESSOR_compile_bfm.tcl,sim"
 STATE="utd"
-TIME="1798185041"
+TIME="1798435593"
 SIZE="864"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT_MSS\MPFS_DISCOVERY_KIT_MSS.cxf"
 ENDFILE
@@ -3352,23 +3362,23 @@ PARENT="<project>\component\Actel\DirectCore\CORESPI\5.2.104\CORESPI.cxf"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT.so,so"
 STATE="utd"
-TIME="1798186623"
+TIME="1798443940"
 SIZE="268"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT.vm,syn_vm"
 STATE="utd"
-TIME="1798186620"
-SIZE="10273558"
+TIME="1798541891"
+SIZE="13744815"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT_syn.prj,prj"
 STATE="utd"
-TIME="1798186624"
+TIME="1798443941"
 SIZE="44983"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT_vm.sdc,syn_sdc"
 STATE="utd"
-TIME="1798186621"
-SIZE="4041"
+TIME="1798443936"
+SIZE="4525"
 ENDFILE
 ENDLIST
 LIST UsedFile
@@ -3533,7 +3543,6 @@ VALUE "<project>\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_MAC.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_mikroBUS.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_UARTS.pdc,io_pdc"
-VALUE "<project>\constraint\io\MPFS_DISCOVERY_7_SEG.pdc,io_pdc"
 VALUE "<project>\constraint\fp\SW_PLL.pdc,fp_pdc"
 VALUE "<project>\constraint\io\MPFS_LCD.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_CAMERA.pdc,io_pdc"
@@ -3928,8 +3937,8 @@ NAME="Synplify Pro ME"
 FUNCTION="Synthesis"
 TOOL="Synplify Pro ME"
 LOCATION="C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Synplify_Pro\bin\synplify_pro.exe"
-PARAM=""
-BATCH=0
+PARAM="-licensetype synplifypro_actel -batch -log synplify.log"
+BATCH=1
 LICENSE=""
 IS32BIT="1"
 EndProfile
@@ -4014,19 +4023,22 @@ LIST UserCustomizedFileList
 ENDLIST
 LIST OpenedFileList
 ORIENTATION;HORIZONTAL
-Constraint Manager;Constraint Manager;0
-SmartDesign;MSS_WRAPPER;0
-SmartDesign;CAMERA_DDR;0
-SmartDesign;MPFS_DISCOVERY_KIT;0
 Reports;Reports;0
 ReportsCurrentItem;Run Programming Action:MPFS_DISCOVERY_KIT_PROGRAM.log
-StartPage;StartPage;0
+HDL;hdl\line_smoother.v;0
+SmartDesign;CAM_IOD_TIP_TOP;0
 SmartDesign;IMX219_IF_TOP;0
-SmartDesign;CLOCKS_AND_RESETS;0
+SmartDesign;CAMERA_DDR;0
 SmartDesign;FIC_3_PERIPHERALS;0
-SmartDesign;CORE_I2C_C0_0_WRAPPER;0
-SmartDesign;FIC_3_ADDRESS_GENERATION;0
-ACTIVEVIEW;Constraint Manager
+HDL;constraint\io\MPFS_CAMERA.pdc;0
+SmartDesign;DDR_Write;0
+SmartDesign;MPFS_DISCOVERY_KIT;0
+Constraint Manager;Constraint Manager;0
+StartPage;StartPage;0
+SmartDesign;MSS_WRAPPER;0
+SmartDesign;CLOCKS_AND_RESETS;0
+SmartDesign;FIC_0_PERIPHERALS;0
+ACTIVEVIEW;IMX219_IF_TOP
 ENDLIST
 LIST ModuleSubBlockList
 LIST "APB_ARBITER::work","hdl\apb_arbiter.v","FALSE","FALSE"
@@ -4081,6 +4093,7 @@ SUBBLOCK "COREAXI4INTERCONNECT_C0::work","component\work\COREAXI4INTERCONNECT_C0
 SUBBLOCK "DDR_AXI4_ARBITER_PF_C0::work","component\work\DDR_AXI4_ARBITER_PF_C0\DDR_AXI4_ARBITER_PF_C0.v","TRUE","FALSE"
 SUBBLOCK "DDR_Write::work","component\work\DDR_Write\DDR_Write.v","TRUE","FALSE"
 SUBBLOCK "IMX219_IF_TOP::work","component\work\IMX219_IF_TOP\IMX219_IF_TOP.v","TRUE","FALSE"
+SUBBLOCK "line_smoother::work","hdl\line_smoother.v","FALSE","FALSE"
 ENDLIST
 LIST "caxi4interconnect_AddressController::work","component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\AddressController.v","FALSE","FALSE"
 SUBBLOCK "caxi4interconnect_MasterControl::work","component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\MasterControl.v","FALSE","FALSE"
@@ -5217,6 +5230,8 @@ ENDLIST
 LIST "INIT_MONITOR_INIT_MONITOR_0_PFSOC_INIT_MONITOR::work","component\work\INIT_MONITOR\INIT_MONITOR_0\INIT_MONITOR_INIT_MONITOR_0_PFSOC_INIT_MONITOR.v","FALSE","FALSE"
 ENDLIST
 LIST "lcd_controller_top::work","hdl\lcd_controller.v","FALSE","FALSE"
+ENDLIST
+LIST "line_smoother::work","hdl\line_smoother.v","FALSE","FALSE"
 ENDLIST
 LIST "mipi_csi2_rx_crc_calc::work","component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v","FALSE","FALSE"
 ENDLIST

@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Thu Dec 24 17:15:44 2026
+// Created by SmartDesign Mon Dec 28 13:04:38 2026
 // Version: 2025.2 2025.2.0.14
 //////////////////////////////////////////////////////////////////////
 
@@ -326,19 +326,19 @@ video_fifo_0(
         .wclock_i      ( parallel_clk_i ),
         .wresetn_i     ( AND3_0_Y ),
         .wen_i         ( data_packer_0_data_valid_o ),
-        .wdata_i       ( data_packer_0_data_o ),
         .rclock_i      ( ddr_clock_i ),
         .rresetn_i     ( AND3_0_Y ),
         .ren_i         ( DDR_write_controller_0_read_fifo_o ),
+        .wdata_i       ( data_packer_0_data_o ),
         // Outputs
         .wfull_o       (  ),
         .wafull_o      (  ),
-        .wdata_count_o (  ),
-        .rdata_o       ( rdata_o_net_0 ),
         .rdata_rdy_o   (  ),
         .rempty_o      (  ),
         .raempty_o     (  ),
         .rhempty_o     (  ),
+        .wdata_count_o (  ),
+        .rdata_o       ( rdata_o_net_0 ),
         .rdata_count_o (  ) 
         );
 

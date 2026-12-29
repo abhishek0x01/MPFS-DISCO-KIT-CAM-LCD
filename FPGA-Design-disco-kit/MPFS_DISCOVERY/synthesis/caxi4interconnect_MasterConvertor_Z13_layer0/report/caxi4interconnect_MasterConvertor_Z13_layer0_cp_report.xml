@@ -13,7 +13,7 @@ The file contains the information about all compile points from mapper to be dis
 <data>
 <value>caxi4interconnect_MasterConvertor_Z13_layer0</value>
 <report_link name="Report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\caxi4interconnect_MasterConvertor_Z13_layer0\caxi4interconnect_MasterConvertor_Z13_layer0.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\caxi4interconnect_MasterConvertor_Z13_layer0\caxi4interconnect_MasterConvertor_Z13_layer0.srr</data>
 </report_link>
 </data>
 <data>Remapped</data>

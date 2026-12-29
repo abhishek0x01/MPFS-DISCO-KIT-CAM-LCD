@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Fri Dec 25 13:26:06 2026
+// Created by SmartDesign Tue Dec 29 10:57:37 2026
 // Version: 2025.2 2025.2.0.14
 //////////////////////////////////////////////////////////////////////
 
@@ -38,6 +38,7 @@ module MPFS_DISCOVERY_KIT(
     // Outputs
     A,
     ACT_N,
+    AXI4mslave0_SLAVE0_AWVALID,
     BA,
     BG0,
     CAS_N,
@@ -46,6 +47,8 @@ module MPFS_DISCOVERY_KIT(
     CKE0,
     CS0_N,
     DM,
+    FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY,
+    FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID,
     FTDI_UART_D_RXD,
     GPIO_1_20_OUT,
     GPIO_1_9_OUT,
@@ -82,12 +85,15 @@ module MPFS_DISCOVERY_KIT(
     VSC_RESETN,
     VSC_TXDIS_SRESETN,
     WE_N,
+    frame_valid_o,
     lcd_cs,
     lcd_d,
     lcd_rd,
     lcd_rs,
     lcd_rst,
     lcd_wr,
+    w0_ack_o,
+    write_req_o,
     // Inouts
     CAM_EN,
     CAM_GPIO,
@@ -147,6 +153,7 @@ input         mBUS_INT;
 //--------------------------------------------------------------------
 output [13:0] A;
 output        ACT_N;
+output        AXI4mslave0_SLAVE0_AWVALID;
 output [1:0]  BA;
 output        BG0;
 output        CAS_N;
@@ -155,6 +162,8 @@ output        CK0_N;
 output        CKE0;
 output        CS0_N;
 output [1:0]  DM;
+output        FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY;
+output        FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID;
 output        FTDI_UART_D_RXD;
 output        GPIO_1_20_OUT;
 output        GPIO_1_9_OUT;
@@ -191,12 +200,15 @@ output        SPI_1_DO;
 output        VSC_RESETN;
 output        VSC_TXDIS_SRESETN;
 output        WE_N;
+output        frame_valid_o;
 output        lcd_cs;
 output [7:0]  lcd_d;
 output        lcd_rd;
 output        lcd_rs;
 output        lcd_rst;
 output        lcd_wr;
+output        w0_ack_o;
+output        write_req_o;
 //--------------------------------------------------------------------
 // Inout
 //--------------------------------------------------------------------
@@ -226,6 +238,7 @@ inout         SPI_1_SS0;
 //--------------------------------------------------------------------
 wire   [13:0] A_net_0;
 wire          ACT_N_net_0;
+wire          AXI4mslave0_SLAVE0_AWVALID_net_0;
 wire   [1:0]  BA_net_0;
 wire          BG0_net_0;
 wire          CAM1_RX_CLK_N;
@@ -254,7 +267,6 @@ wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY;
 wire   [3:0]  CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREGION;
 wire   [2:0]  CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWSIZE;
 wire   [0:0]  CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWUSER;
-wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWVALID;
 wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY;
 wire   [1:0]  CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BRESP;
 wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID;
@@ -339,6 +351,7 @@ wire          FIC_3_PERIPHERALS_0_OVERFLOW;
 wire          FIC_3_PERIPHERALS_0_PARITY_ERR;
 wire          FIC_3_PERIPHERALS_0_RXRDY;
 wire          FIC_3_PERIPHERALS_0_TXRDY;
+wire          frame_valid_o_net_0;
 wire          FTDI_UART_D_RXD_net_0;
 wire          FTDI_UART_D_TXD;
 wire          GPIO_1_9_OUT_net_0;
@@ -372,6 +385,7 @@ wire          MMUART_1_RXD;
 wire          MMUART_1_TXD_net_0;
 wire          MMUART_4_RXD;
 wire          MMUART_4_TXD_net_0;
+wire          MSS_DLL_LOCKS;
 wire   [1:0]  MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARBURST;
 wire   [3:0]  MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARCACHE;
 wire   [7:0]  MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARID;
@@ -426,7 +440,6 @@ wire          MSS_WRAPPER_0_GPIO_2_M2F_20;
 wire          MSS_WRAPPER_0_GPIO_2_M2F_21;
 wire          MSS_WRAPPER_0_GPIO_2_M2F_22;
 wire          MSS_WRAPPER_0_GPIO_2_M2F_23;
-wire          MSS_WRAPPER_0_MSS_DLL_LOCKS;
 wire          MSS_WRAPPER_0_MSS_RESET_N_M2F;
 wire          ODT0_net_0;
 wire          RAS_N_net_0;
@@ -461,7 +474,9 @@ wire          SPISCLKO_net_0;
 wire          SPISDO_net_0;
 wire          SPISS_net_0;
 wire          SWITCH2;
+wire          w0_ack_o_net_0;
 wire          WE_N_net_0;
+wire          write_req_o_net_0;
 wire          ACT_N_net_1;
 wire          BG0_net_1;
 wire          CAS_N_net_1;
@@ -510,6 +525,12 @@ wire   [13:0] A_net_1;
 wire   [1:0]  BA_net_1;
 wire   [1:0]  DM_net_1;
 wire   [7:0]  lcd_d_net_1;
+wire          write_req_o_net_1;
+wire          frame_valid_o_net_1;
+wire          w0_ack_o_net_1;
+wire          AXI4mslave0_SLAVE0_AWVALID_net_1;
+wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID_net_0;
+wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY_net_0;
 wire   [6:0]  GPIO_OUT_net_0;
 wire   [63:0] MSS_INT_F2M_net_0;
 //--------------------------------------------------------------------
@@ -518,35 +539,8 @@ wire   [63:0] MSS_INT_F2M_net_0;
 wire          VCC_net;
 wire          GND_net;
 wire   [58:16]MSS_INT_F2M_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_AWID_const_net_0;
-wire   [31:0] AXI4mmaster0_MASTER0_AWADDR_const_net_0;
-wire   [7:0]  AXI4mmaster0_MASTER0_AWLEN_const_net_0;
-wire   [2:0]  AXI4mmaster0_MASTER0_AWSIZE_const_net_0;
-wire   [1:0]  AXI4mmaster0_MASTER0_AWBURST_const_net_0;
-wire   [1:0]  AXI4mmaster0_MASTER0_AWLOCK_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_AWCACHE_const_net_0;
-wire   [2:0]  AXI4mmaster0_MASTER0_AWPROT_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_AWQOS_const_net_0;
 wire   [3:0]  AXI4mmaster0_MASTER0_AWREGION_const_net_0;
-wire   [511:0]AXI4mmaster0_MASTER0_WDATA_const_net_0;
-wire   [63:0] AXI4mmaster0_MASTER0_WSTRB_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_ARID_const_net_0;
-wire   [31:0] AXI4mmaster0_MASTER0_ARADDR_const_net_0;
-wire   [7:0]  AXI4mmaster0_MASTER0_ARLEN_const_net_0;
-wire   [2:0]  AXI4mmaster0_MASTER0_ARSIZE_const_net_0;
-wire   [1:0]  AXI4mmaster0_MASTER0_ARBURST_const_net_0;
-wire   [1:0]  AXI4mmaster0_MASTER0_ARLOCK_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_ARCACHE_const_net_0;
-wire   [2:0]  AXI4mmaster0_MASTER0_ARPROT_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_ARQOS_const_net_0;
 wire   [3:0]  AXI4mmaster0_MASTER0_ARREGION_const_net_0;
-wire   [3:0]  MIRRORED_SLAVE_AXI4_bid_const_net_0;
-wire   [1:0]  MIRRORED_SLAVE_AXI4_bresp_const_net_0;
-wire   [3:0]  MIRRORED_SLAVE_AXI4_rid_const_net_0;
-wire   [511:0]MIRRORED_SLAVE_AXI4_rdata_const_net_0;
-wire   [1:0]  MIRRORED_SLAVE_AXI4_rresp_const_net_0;
-wire   [3:0]  AXI4mmaster0_MASTER0_AWREGION_const_net_1;
-wire   [3:0]  AXI4mmaster0_MASTER0_ARREGION_const_net_1;
 wire   [32:0] PLL0_SW_DRI_RDATA_const_net_0;
 wire   [7:0]  FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BID_const_net_0;
 wire   [1:0]  FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BRESP_const_net_0;
@@ -671,35 +665,8 @@ wire   [1:1]  MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWLOCK_0_1to1;
 assign VCC_net                                             = 1'b1;
 assign GND_net                                             = 1'b0;
 assign MSS_INT_F2M_const_net_0                             = 43'h00000000000;
-assign AXI4mmaster0_MASTER0_AWID_const_net_0               = 4'h0;
-assign AXI4mmaster0_MASTER0_AWADDR_const_net_0             = 32'h00000000;
-assign AXI4mmaster0_MASTER0_AWLEN_const_net_0              = 8'h00;
-assign AXI4mmaster0_MASTER0_AWSIZE_const_net_0             = 3'h0;
-assign AXI4mmaster0_MASTER0_AWBURST_const_net_0            = 2'h3;
-assign AXI4mmaster0_MASTER0_AWLOCK_const_net_0             = 2'h0;
-assign AXI4mmaster0_MASTER0_AWCACHE_const_net_0            = 4'h0;
-assign AXI4mmaster0_MASTER0_AWPROT_const_net_0             = 3'h0;
-assign AXI4mmaster0_MASTER0_AWQOS_const_net_0              = 4'h0;
 assign AXI4mmaster0_MASTER0_AWREGION_const_net_0           = 4'h0;
-assign AXI4mmaster0_MASTER0_WDATA_const_net_0              = 512'h00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;
-assign AXI4mmaster0_MASTER0_WSTRB_const_net_0              = 64'hFFFFFFFFFFFFFFFF;
-assign AXI4mmaster0_MASTER0_ARID_const_net_0               = 4'h0;
-assign AXI4mmaster0_MASTER0_ARADDR_const_net_0             = 32'h00000000;
-assign AXI4mmaster0_MASTER0_ARLEN_const_net_0              = 8'h00;
-assign AXI4mmaster0_MASTER0_ARSIZE_const_net_0             = 3'h0;
-assign AXI4mmaster0_MASTER0_ARBURST_const_net_0            = 2'h3;
-assign AXI4mmaster0_MASTER0_ARLOCK_const_net_0             = 2'h0;
-assign AXI4mmaster0_MASTER0_ARCACHE_const_net_0            = 4'h0;
-assign AXI4mmaster0_MASTER0_ARPROT_const_net_0             = 3'h0;
-assign AXI4mmaster0_MASTER0_ARQOS_const_net_0              = 4'h0;
 assign AXI4mmaster0_MASTER0_ARREGION_const_net_0           = 4'h0;
-assign MIRRORED_SLAVE_AXI4_bid_const_net_0                 = 4'h0;
-assign MIRRORED_SLAVE_AXI4_bresp_const_net_0               = 2'h0;
-assign MIRRORED_SLAVE_AXI4_rid_const_net_0                 = 4'h0;
-assign MIRRORED_SLAVE_AXI4_rdata_const_net_0               = 512'h00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;
-assign MIRRORED_SLAVE_AXI4_rresp_const_net_0               = 2'h0;
-assign AXI4mmaster0_MASTER0_AWREGION_const_net_1           = 4'h0;
-assign AXI4mmaster0_MASTER0_ARREGION_const_net_1           = 4'h0;
 assign PLL0_SW_DRI_RDATA_const_net_0                       = 33'h000000000;
 assign FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BID_const_net_0   = 8'h00;
 assign FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BRESP_const_net_0 = 2'h0;
@@ -739,109 +706,121 @@ assign SWITCH1_IN_POST_INV8_0 = ~ SWITCH1;
 //--------------------------------------------------------------------
 // TieOff assignments
 //--------------------------------------------------------------------
-assign MBUS_AN               = 1'b1;
-assign MBUS_RST              = 1'b1;
-assign VSC_RESETN            = 1'b1;
-assign VSC_TXDIS_SRESETN     = 1'b1;
+assign MBUS_AN                                                            = 1'b1;
+assign MBUS_RST                                                           = 1'b1;
+assign VSC_RESETN                                                         = 1'b1;
+assign VSC_TXDIS_SRESETN                                                  = 1'b1;
 //--------------------------------------------------------------------
 // Top level output port assignments
 //--------------------------------------------------------------------
-assign ACT_N_net_1           = ACT_N_net_0;
-assign ACT_N                 = ACT_N_net_1;
-assign BG0_net_1             = BG0_net_0;
-assign BG0                   = BG0_net_1;
-assign CAS_N_net_1           = CAS_N_net_0;
-assign CAS_N                 = CAS_N_net_1;
-assign CK0_N_net_1           = CK0_N_net_0;
-assign CK0_N                 = CK0_N_net_1;
-assign CK0_net_1             = CK0_net_0;
-assign CK0                   = CK0_net_1;
-assign CKE0_net_1            = CKE0_net_0;
-assign CKE0                  = CKE0_net_1;
-assign CS0_N_net_1           = CS0_N_net_0;
-assign CS0_N                 = CS0_N_net_1;
-assign FTDI_UART_D_RXD_net_1 = FTDI_UART_D_RXD_net_0;
-assign FTDI_UART_D_RXD       = FTDI_UART_D_RXD_net_1;
-assign GPIO_1_20_OUT_net_1   = GPIO_1_20_OUT_net_0;
-assign GPIO_1_20_OUT         = GPIO_1_20_OUT_net_1;
-assign GPIO_1_9_OUT_net_1    = GPIO_1_9_OUT_net_0;
-assign GPIO_1_9_OUT          = GPIO_1_9_OUT_net_1;
-assign LED1_net_1            = LED1_net_0;
-assign LED1                  = LED1_net_1;
-assign LED2_net_1            = LED2_net_0;
-assign LED2                  = LED2_net_1;
-assign LED3_net_1            = LED3_net_0;
-assign LED3                  = LED3_net_1;
-assign LED4_net_1            = LED4_net_0;
-assign LED4                  = LED4_net_1;
-assign LED5_net_1            = LED5_net_0;
-assign LED5                  = LED5_net_1;
-assign LED6_net_1            = LED6_net_0;
-assign LED6                  = LED6_net_1;
-assign LED7_net_1            = LED7_net_0;
-assign LED7                  = LED7_net_1;
-assign MAC_0_MDC_net_1       = MAC_0_MDC_net_0;
-assign MAC_0_MDC             = MAC_0_MDC_net_1;
-assign MBUS_PWM_net_1        = MBUS_PWM_net_0;
-assign MBUS_PWM              = MBUS_PWM_net_1;
-assign MBUS_SPI_MOSI_net_1   = MBUS_SPI_MOSI_net_0;
-assign MBUS_SPI_MOSI         = MBUS_SPI_MOSI_net_1;
-assign MBUS_UART_RXD_net_1   = MBUS_UART_RXD_net_0;
-assign MBUS_UART_RXD         = MBUS_UART_RXD_net_1;
-assign MMUART_1_TXD_net_1    = MMUART_1_TXD_net_0;
-assign MMUART_1_TXD          = MMUART_1_TXD_net_1;
-assign MMUART_4_TXD_net_1    = MMUART_4_TXD_net_0;
-assign MMUART_4_TXD          = MMUART_4_TXD_net_1;
-assign ODT0_net_1            = ODT0_net_0;
-assign ODT0                  = ODT0_net_1;
-assign RAS_N_net_1           = RAS_N_net_0;
-assign RAS_N                 = RAS_N_net_1;
-assign RESET_N_net_1         = RESET_N_net_0;
-assign RESET_N               = RESET_N_net_1;
-assign SD_CLK_net_1          = SD_CLK_net_0;
-assign SD_CLK                = SD_CLK_net_1;
-assign SD_VOLT_CMD_DIR_net_1 = SD_VOLT_CMD_DIR_net_0;
-assign SD_VOLT_CMD_DIR       = SD_VOLT_CMD_DIR_net_1;
-assign SD_VOLT_DIR_0_net_1   = SD_VOLT_DIR_0_net_0;
-assign SD_VOLT_DIR_0         = SD_VOLT_DIR_0_net_1;
-assign SD_VOLT_DIR_1_3_net_1 = SD_VOLT_DIR_1_3_net_0;
-assign SD_VOLT_DIR_1_3       = SD_VOLT_DIR_1_3_net_1;
-assign SD_VOLT_EN_net_1      = SD_VOLT_EN_net_0;
-assign SD_VOLT_EN            = SD_VOLT_EN_net_1;
-assign SD_VOLT_SEL_net_1     = SD_VOLT_SEL_net_0;
-assign SD_VOLT_SEL           = SD_VOLT_SEL_net_1;
-assign SGMII_TX0_N_net_1     = SGMII_TX0_N_net_0;
-assign SGMII_TX0_N           = SGMII_TX0_N_net_1;
-assign SGMII_TX0_P_net_1     = SGMII_TX0_P_net_0;
-assign SGMII_TX0_P           = SGMII_TX0_P_net_1;
-assign SPISCLKO_net_1        = SPISCLKO_net_0;
-assign SPISCLKO              = SPISCLKO_net_1;
-assign SPISDO_net_1          = SPISDO_net_0;
-assign SPISDO                = SPISDO_net_1;
-assign SPISS_net_1           = SPISS_net_0;
-assign SPISS                 = SPISS_net_1;
-assign SPI_1_DO_net_1        = SPI_1_DO_net_0;
-assign SPI_1_DO              = SPI_1_DO_net_1;
-assign WE_N_net_1            = WE_N_net_0;
-assign WE_N                  = WE_N_net_1;
-assign lcd_rd_net_1          = lcd_rd_net_0;
-assign lcd_rd                = lcd_rd_net_1;
-assign lcd_rst_net_1         = lcd_rst_net_0;
-assign lcd_rst               = lcd_rst_net_1;
-assign lcd_cs_net_1          = lcd_cs_net_0;
-assign lcd_cs                = lcd_cs_net_1;
-assign lcd_rs_net_1          = lcd_rs_net_0;
-assign lcd_rs                = lcd_rs_net_1;
-assign lcd_wr_net_1          = lcd_wr_net_0;
-assign lcd_wr                = lcd_wr_net_1;
-assign A_net_1               = A_net_0;
-assign A[13:0]               = A_net_1;
-assign BA_net_1              = BA_net_0;
-assign BA[1:0]               = BA_net_1;
-assign DM_net_1              = DM_net_0;
-assign DM[1:0]               = DM_net_1;
-assign lcd_d_net_1           = lcd_d_net_0;
-assign lcd_d[7:0]            = lcd_d_net_1;
+assign ACT_N_net_1                                                        = ACT_N_net_0;
+assign ACT_N                                                              = ACT_N_net_1;
+assign BG0_net_1                                                          = BG0_net_0;
+assign BG0                                                                = BG0_net_1;
+assign CAS_N_net_1                                                        = CAS_N_net_0;
+assign CAS_N                                                              = CAS_N_net_1;
+assign CK0_N_net_1                                                        = CK0_N_net_0;
+assign CK0_N                                                              = CK0_N_net_1;
+assign CK0_net_1                                                          = CK0_net_0;
+assign CK0                                                                = CK0_net_1;
+assign CKE0_net_1                                                         = CKE0_net_0;
+assign CKE0                                                               = CKE0_net_1;
+assign CS0_N_net_1                                                        = CS0_N_net_0;
+assign CS0_N                                                              = CS0_N_net_1;
+assign FTDI_UART_D_RXD_net_1                                              = FTDI_UART_D_RXD_net_0;
+assign FTDI_UART_D_RXD                                                    = FTDI_UART_D_RXD_net_1;
+assign GPIO_1_20_OUT_net_1                                                = GPIO_1_20_OUT_net_0;
+assign GPIO_1_20_OUT                                                      = GPIO_1_20_OUT_net_1;
+assign GPIO_1_9_OUT_net_1                                                 = GPIO_1_9_OUT_net_0;
+assign GPIO_1_9_OUT                                                       = GPIO_1_9_OUT_net_1;
+assign LED1_net_1                                                         = LED1_net_0;
+assign LED1                                                               = LED1_net_1;
+assign LED2_net_1                                                         = LED2_net_0;
+assign LED2                                                               = LED2_net_1;
+assign LED3_net_1                                                         = LED3_net_0;
+assign LED3                                                               = LED3_net_1;
+assign LED4_net_1                                                         = LED4_net_0;
+assign LED4                                                               = LED4_net_1;
+assign LED5_net_1                                                         = LED5_net_0;
+assign LED5                                                               = LED5_net_1;
+assign LED6_net_1                                                         = LED6_net_0;
+assign LED6                                                               = LED6_net_1;
+assign LED7_net_1                                                         = LED7_net_0;
+assign LED7                                                               = LED7_net_1;
+assign MAC_0_MDC_net_1                                                    = MAC_0_MDC_net_0;
+assign MAC_0_MDC                                                          = MAC_0_MDC_net_1;
+assign MBUS_PWM_net_1                                                     = MBUS_PWM_net_0;
+assign MBUS_PWM                                                           = MBUS_PWM_net_1;
+assign MBUS_SPI_MOSI_net_1                                                = MBUS_SPI_MOSI_net_0;
+assign MBUS_SPI_MOSI                                                      = MBUS_SPI_MOSI_net_1;
+assign MBUS_UART_RXD_net_1                                                = MBUS_UART_RXD_net_0;
+assign MBUS_UART_RXD                                                      = MBUS_UART_RXD_net_1;
+assign MMUART_1_TXD_net_1                                                 = MMUART_1_TXD_net_0;
+assign MMUART_1_TXD                                                       = MMUART_1_TXD_net_1;
+assign MMUART_4_TXD_net_1                                                 = MMUART_4_TXD_net_0;
+assign MMUART_4_TXD                                                       = MMUART_4_TXD_net_1;
+assign ODT0_net_1                                                         = ODT0_net_0;
+assign ODT0                                                               = ODT0_net_1;
+assign RAS_N_net_1                                                        = RAS_N_net_0;
+assign RAS_N                                                              = RAS_N_net_1;
+assign RESET_N_net_1                                                      = RESET_N_net_0;
+assign RESET_N                                                            = RESET_N_net_1;
+assign SD_CLK_net_1                                                       = SD_CLK_net_0;
+assign SD_CLK                                                             = SD_CLK_net_1;
+assign SD_VOLT_CMD_DIR_net_1                                              = SD_VOLT_CMD_DIR_net_0;
+assign SD_VOLT_CMD_DIR                                                    = SD_VOLT_CMD_DIR_net_1;
+assign SD_VOLT_DIR_0_net_1                                                = SD_VOLT_DIR_0_net_0;
+assign SD_VOLT_DIR_0                                                      = SD_VOLT_DIR_0_net_1;
+assign SD_VOLT_DIR_1_3_net_1                                              = SD_VOLT_DIR_1_3_net_0;
+assign SD_VOLT_DIR_1_3                                                    = SD_VOLT_DIR_1_3_net_1;
+assign SD_VOLT_EN_net_1                                                   = SD_VOLT_EN_net_0;
+assign SD_VOLT_EN                                                         = SD_VOLT_EN_net_1;
+assign SD_VOLT_SEL_net_1                                                  = SD_VOLT_SEL_net_0;
+assign SD_VOLT_SEL                                                        = SD_VOLT_SEL_net_1;
+assign SGMII_TX0_N_net_1                                                  = SGMII_TX0_N_net_0;
+assign SGMII_TX0_N                                                        = SGMII_TX0_N_net_1;
+assign SGMII_TX0_P_net_1                                                  = SGMII_TX0_P_net_0;
+assign SGMII_TX0_P                                                        = SGMII_TX0_P_net_1;
+assign SPISCLKO_net_1                                                     = SPISCLKO_net_0;
+assign SPISCLKO                                                           = SPISCLKO_net_1;
+assign SPISDO_net_1                                                       = SPISDO_net_0;
+assign SPISDO                                                             = SPISDO_net_1;
+assign SPISS_net_1                                                        = SPISS_net_0;
+assign SPISS                                                              = SPISS_net_1;
+assign SPI_1_DO_net_1                                                     = SPI_1_DO_net_0;
+assign SPI_1_DO                                                           = SPI_1_DO_net_1;
+assign WE_N_net_1                                                         = WE_N_net_0;
+assign WE_N                                                               = WE_N_net_1;
+assign lcd_rd_net_1                                                       = lcd_rd_net_0;
+assign lcd_rd                                                             = lcd_rd_net_1;
+assign lcd_rst_net_1                                                      = lcd_rst_net_0;
+assign lcd_rst                                                            = lcd_rst_net_1;
+assign lcd_cs_net_1                                                       = lcd_cs_net_0;
+assign lcd_cs                                                             = lcd_cs_net_1;
+assign lcd_rs_net_1                                                       = lcd_rs_net_0;
+assign lcd_rs                                                             = lcd_rs_net_1;
+assign lcd_wr_net_1                                                       = lcd_wr_net_0;
+assign lcd_wr                                                             = lcd_wr_net_1;
+assign A_net_1                                                            = A_net_0;
+assign A[13:0]                                                            = A_net_1;
+assign BA_net_1                                                           = BA_net_0;
+assign BA[1:0]                                                            = BA_net_1;
+assign DM_net_1                                                           = DM_net_0;
+assign DM[1:0]                                                            = DM_net_1;
+assign lcd_d_net_1                                                        = lcd_d_net_0;
+assign lcd_d[7:0]                                                         = lcd_d_net_1;
+assign write_req_o_net_1                                                  = write_req_o_net_0;
+assign write_req_o                                                        = write_req_o_net_1;
+assign frame_valid_o_net_1                                                = frame_valid_o_net_0;
+assign frame_valid_o                                                      = frame_valid_o_net_1;
+assign w0_ack_o_net_1                                                     = w0_ack_o_net_0;
+assign w0_ack_o                                                           = w0_ack_o_net_1;
+assign AXI4mslave0_SLAVE0_AWVALID_net_1                                   = AXI4mslave0_SLAVE0_AWVALID_net_0;
+assign AXI4mslave0_SLAVE0_AWVALID                                         = AXI4mslave0_SLAVE0_AWVALID_net_1;
+assign CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID_net_0  = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID;
+assign FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID                              = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID_net_0;
+assign CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY_net_0 = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY;
+assign FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY                             = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY_net_0;
 //--------------------------------------------------------------------
 // Slices assignments
 //--------------------------------------------------------------------
@@ -937,68 +916,32 @@ CAMERA_DDR CAMERA_DDR_1(
         // Inputs
         .CAM1_RX_CLK_N                                 ( CAM1_RX_CLK_N ),
         .CAM1_RX_CLK_P                                 ( CAM1_RX_CLK_P ),
-        .CAM1_RXD                                      ( CAM1_RXD ),
-        .RXD_N                                         ( RXD_N ),
         .AXI4mslave0_SLAVE0_AWREADY                    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY ),
         .AXI4mslave0_SLAVE0_WREADY                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WREADY ),
-        .AXI4mslave0_SLAVE0_BID                        ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BID_0 ),
-        .AXI4mslave0_SLAVE0_BRESP                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BRESP ),
         .AXI4mslave0_SLAVE0_BVALID                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID ),
         .AXI4mslave0_SLAVE0_ARREADY                    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARREADY ),
+        .AXI4mslave0_SLAVE0_RLAST                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RLAST ),
+        .AXI4mslave0_SLAVE0_RVALID                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RVALID ),
+        .IMX219_IF_TOP_0_pin_FAB_REF_CLK               ( REF_CLK_50MHz ),
+        .DDR_AXI4_ARBITER_PF_C0_0_pin_ddr_ctrl_ready_i ( MSS_DLL_LOCKS ),
+        .DDR_Write_0_pin_ddr_clock_i                   ( CLOCKS_AND_RESETS_0_FIC_2_CLK ),
+        .IMX219_IF_TOP_0_pin_ARST_N                    ( CLOCKS_AND_RESETS_0_RESETN_FIC2_CLK ),
+        .CAM1_RXD                                      ( CAM1_RXD ),
+        .RXD_N                                         ( RXD_N ),
+        .AXI4mslave0_SLAVE0_BID                        ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BID_0 ),
+        .AXI4mslave0_SLAVE0_BRESP                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BRESP ),
         .AXI4mslave0_SLAVE0_RID                        ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RID_0 ),
         .AXI4mslave0_SLAVE0_RDATA                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RDATA ),
         .AXI4mslave0_SLAVE0_RRESP                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RRESP ),
-        .AXI4mslave0_SLAVE0_RLAST                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RLAST ),
-        .AXI4mslave0_SLAVE0_RVALID                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RVALID ),
         .AXI4mslave0_SLAVE0_BUSER                      ( GND_net ), // tied to 1'b0 from definition
         .AXI4mslave0_SLAVE0_RUSER                      ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_AWID                     ( AXI4mmaster0_MASTER0_AWID_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_AWADDR                   ( AXI4mmaster0_MASTER0_AWADDR_const_net_0 ), // tied to 32'h00000000 from definition
-        .AXI4mmaster0_MASTER0_AWLEN                    ( AXI4mmaster0_MASTER0_AWLEN_const_net_0 ), // tied to 8'h00 from definition
-        .AXI4mmaster0_MASTER0_AWSIZE                   ( AXI4mmaster0_MASTER0_AWSIZE_const_net_0 ), // tied to 3'h0 from definition
-        .AXI4mmaster0_MASTER0_AWBURST                  ( AXI4mmaster0_MASTER0_AWBURST_const_net_0 ), // tied to 2'h3 from definition
-        .AXI4mmaster0_MASTER0_AWLOCK                   ( AXI4mmaster0_MASTER0_AWLOCK_const_net_0 ), // tied to 2'h0 from definition
-        .AXI4mmaster0_MASTER0_AWCACHE                  ( AXI4mmaster0_MASTER0_AWCACHE_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_AWPROT                   ( AXI4mmaster0_MASTER0_AWPROT_const_net_0 ), // tied to 3'h0 from definition
-        .AXI4mmaster0_MASTER0_AWQOS                    ( AXI4mmaster0_MASTER0_AWQOS_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_AWREGION                 ( AXI4mmaster0_MASTER0_AWREGION_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_AWVALID                  ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_WDATA                    ( AXI4mmaster0_MASTER0_WDATA_const_net_0 ), // tied to 512'h00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 from definition
-        .AXI4mmaster0_MASTER0_WSTRB                    ( AXI4mmaster0_MASTER0_WSTRB_const_net_0 ), // tied to 64'hFFFFFFFFFFFFFFFF from definition
-        .AXI4mmaster0_MASTER0_WLAST                    ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_WVALID                   ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_BREADY                   ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_ARID                     ( AXI4mmaster0_MASTER0_ARID_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_ARADDR                   ( AXI4mmaster0_MASTER0_ARADDR_const_net_0 ), // tied to 32'h00000000 from definition
-        .AXI4mmaster0_MASTER0_ARLEN                    ( AXI4mmaster0_MASTER0_ARLEN_const_net_0 ), // tied to 8'h00 from definition
-        .AXI4mmaster0_MASTER0_ARSIZE                   ( AXI4mmaster0_MASTER0_ARSIZE_const_net_0 ), // tied to 3'h0 from definition
-        .AXI4mmaster0_MASTER0_ARBURST                  ( AXI4mmaster0_MASTER0_ARBURST_const_net_0 ), // tied to 2'h3 from definition
-        .AXI4mmaster0_MASTER0_ARLOCK                   ( AXI4mmaster0_MASTER0_ARLOCK_const_net_0 ), // tied to 2'h0 from definition
-        .AXI4mmaster0_MASTER0_ARCACHE                  ( AXI4mmaster0_MASTER0_ARCACHE_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_ARPROT                   ( AXI4mmaster0_MASTER0_ARPROT_const_net_0 ), // tied to 3'h0 from definition
-        .AXI4mmaster0_MASTER0_ARQOS                    ( AXI4mmaster0_MASTER0_ARQOS_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_ARREGION                 ( AXI4mmaster0_MASTER0_ARREGION_const_net_0 ), // tied to 4'h0 from definition
-        .AXI4mmaster0_MASTER0_ARVALID                  ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_RREADY                   ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_AWUSER                   ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_WUSER                    ( GND_net ), // tied to 1'b0 from definition
-        .AXI4mmaster0_MASTER0_ARUSER                   ( GND_net ), // tied to 1'b0 from definition
-        .IMX219_IF_TOP_0_pin_FAB_REF_CLK               ( REF_CLK_50MHz ),
-        .DDR_AXI4_ARBITER_PF_C0_0_pin_ddr_ctrl_ready_i ( MSS_WRAPPER_0_MSS_DLL_LOCKS ),
-        .MIRRORED_SLAVE_AXI4_awready                   ( GND_net ), // tied to 1'b0 from definition
-        .MIRRORED_SLAVE_AXI4_wready                    ( GND_net ), // tied to 1'b0 from definition
-        .MIRRORED_SLAVE_AXI4_bid                       ( MIRRORED_SLAVE_AXI4_bid_const_net_0 ), // tied to 4'h0 from definition
-        .MIRRORED_SLAVE_AXI4_bresp                     ( MIRRORED_SLAVE_AXI4_bresp_const_net_0 ), // tied to 2'h0 from definition
-        .MIRRORED_SLAVE_AXI4_bvalid                    ( GND_net ), // tied to 1'b0 from definition
-        .MIRRORED_SLAVE_AXI4_arready                   ( GND_net ), // tied to 1'b0 from definition
-        .MIRRORED_SLAVE_AXI4_rid                       ( MIRRORED_SLAVE_AXI4_rid_const_net_0 ), // tied to 4'h0 from definition
-        .MIRRORED_SLAVE_AXI4_rdata                     ( MIRRORED_SLAVE_AXI4_rdata_const_net_0 ), // tied to 512'h00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 from definition
-        .MIRRORED_SLAVE_AXI4_rresp                     ( MIRRORED_SLAVE_AXI4_rresp_const_net_0 ), // tied to 2'h0 from definition
-        .MIRRORED_SLAVE_AXI4_rlast                     ( GND_net ), // tied to 1'b0 from definition
-        .MIRRORED_SLAVE_AXI4_rvalid                    ( GND_net ), // tied to 1'b0 from definition
-        .DDR_Write_0_pin_ddr_clock_i                   ( CLOCKS_AND_RESETS_0_FIC_2_CLK ),
-        .IMX219_IF_TOP_0_pin_ARST_N                    ( CLOCKS_AND_RESETS_0_RESETN_FIC2_CLK ),
         // Outputs
+        .AXI4mslave0_SLAVE0_AWVALID                    ( AXI4mslave0_SLAVE0_AWVALID_net_0 ),
+        .AXI4mslave0_SLAVE0_WLAST                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST ),
+        .AXI4mslave0_SLAVE0_WVALID                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID ),
+        .AXI4mslave0_SLAVE0_BREADY                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY ),
+        .AXI4mslave0_SLAVE0_ARVALID                    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARVALID ),
+        .AXI4mslave0_SLAVE0_RREADY                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RREADY ),
         .AXI4mslave0_SLAVE0_AWID                       ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWID ),
         .AXI4mslave0_SLAVE0_AWADDR                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWADDR ),
         .AXI4mslave0_SLAVE0_AWLEN                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWLEN ),
@@ -1009,12 +952,8 @@ CAMERA_DDR CAMERA_DDR_1(
         .AXI4mslave0_SLAVE0_AWPROT                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWPROT ),
         .AXI4mslave0_SLAVE0_AWQOS                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWQOS ),
         .AXI4mslave0_SLAVE0_AWREGION                   ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREGION ),
-        .AXI4mslave0_SLAVE0_AWVALID                    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWVALID ),
         .AXI4mslave0_SLAVE0_WDATA                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WDATA ),
         .AXI4mslave0_SLAVE0_WSTRB                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WSTRB ),
-        .AXI4mslave0_SLAVE0_WLAST                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST ),
-        .AXI4mslave0_SLAVE0_WVALID                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID ),
-        .AXI4mslave0_SLAVE0_BREADY                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY ),
         .AXI4mslave0_SLAVE0_ARID                       ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARID ),
         .AXI4mslave0_SLAVE0_ARADDR                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARADDR ),
         .AXI4mslave0_SLAVE0_ARLEN                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARLEN ),
@@ -1025,55 +964,19 @@ CAMERA_DDR CAMERA_DDR_1(
         .AXI4mslave0_SLAVE0_ARPROT                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARPROT ),
         .AXI4mslave0_SLAVE0_ARQOS                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARQOS ),
         .AXI4mslave0_SLAVE0_ARREGION                   ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARREGION ),
-        .AXI4mslave0_SLAVE0_ARVALID                    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARVALID ),
-        .AXI4mslave0_SLAVE0_RREADY                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RREADY ),
         .AXI4mslave0_SLAVE0_AWUSER                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWUSER ),
         .AXI4mslave0_SLAVE0_WUSER                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WUSER ),
         .AXI4mslave0_SLAVE0_ARUSER                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER ),
-        .AXI4mmaster0_MASTER0_AWREADY                  (  ),
-        .AXI4mmaster0_MASTER0_WREADY                   (  ),
-        .AXI4mmaster0_MASTER0_BID                      (  ),
-        .AXI4mmaster0_MASTER0_BRESP                    (  ),
-        .AXI4mmaster0_MASTER0_BVALID                   (  ),
-        .AXI4mmaster0_MASTER0_ARREADY                  (  ),
-        .AXI4mmaster0_MASTER0_RID                      (  ),
-        .AXI4mmaster0_MASTER0_RDATA                    (  ),
-        .AXI4mmaster0_MASTER0_RRESP                    (  ),
-        .AXI4mmaster0_MASTER0_RLAST                    (  ),
-        .AXI4mmaster0_MASTER0_RVALID                   (  ),
-        .AXI4mmaster0_MASTER0_BUSER                    (  ),
-        .AXI4mmaster0_MASTER0_RUSER                    (  ),
-        .MIRRORED_SLAVE_AXI4_awid                      (  ),
-        .MIRRORED_SLAVE_AXI4_awaddr                    (  ),
-        .MIRRORED_SLAVE_AXI4_awlen                     (  ),
-        .MIRRORED_SLAVE_AXI4_awsize                    (  ),
-        .MIRRORED_SLAVE_AXI4_awburst                   (  ),
-        .MIRRORED_SLAVE_AXI4_awlock                    (  ),
-        .MIRRORED_SLAVE_AXI4_awcache                   (  ),
-        .MIRRORED_SLAVE_AXI4_awprot                    (  ),
-        .MIRRORED_SLAVE_AXI4_awvalid                   (  ),
-        .MIRRORED_SLAVE_AXI4_wdata                     (  ),
-        .MIRRORED_SLAVE_AXI4_wstrb                     (  ),
-        .MIRRORED_SLAVE_AXI4_wlast                     (  ),
-        .MIRRORED_SLAVE_AXI4_wvalid                    (  ),
-        .MIRRORED_SLAVE_AXI4_bready                    (  ),
-        .MIRRORED_SLAVE_AXI4_arid                      (  ),
-        .MIRRORED_SLAVE_AXI4_araddr                    (  ),
-        .MIRRORED_SLAVE_AXI4_arlen                     (  ),
-        .MIRRORED_SLAVE_AXI4_arsize                    (  ),
-        .MIRRORED_SLAVE_AXI4_arburst                   (  ),
-        .MIRRORED_SLAVE_AXI4_arlock                    (  ),
-        .MIRRORED_SLAVE_AXI4_arcache                   (  ),
-        .MIRRORED_SLAVE_AXI4_arprot                    (  ),
-        .MIRRORED_SLAVE_AXI4_arvalid                   (  ),
-        .MIRRORED_SLAVE_AXI4_rready                    (  ) 
+        .frame_valid_o                                 ( frame_valid_o_net_0 ),
+        .write_req_o                                   ( write_req_o_net_0 ),
+        .w0_ack_o                                      ( w0_ack_o_net_0 ) 
         );
 
 //--------CLOCKS_AND_RESETS
 CLOCKS_AND_RESETS CLOCKS_AND_RESETS_0(
         // Inputs
         .EXT_RST_N            ( SWITCH2 ),
-        .MSS_DLL_LOCKS        ( MSS_WRAPPER_0_MSS_DLL_LOCKS ),
+        .MSS_DLL_LOCKS        ( MSS_DLL_LOCKS ),
         .MSS_TO_FABRIC_RESETN ( MSS_WRAPPER_0_MSS_RESET_N_M2F ),
         .REF_CLK_50MHz        ( REF_CLK_50MHz ),
         // Outputs
@@ -1121,7 +1024,7 @@ FIC_0_PERIPHERALS FIC_0_PERIPHERALS_0(
         .AXI4mmaster0_MASTER0_AWCACHE  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWCACHE ),
         .AXI4mmaster0_MASTER0_AWPROT   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWPROT ),
         .AXI4mmaster0_MASTER0_AWQOS    ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWQOS ),
-        .AXI4mmaster0_MASTER0_AWREGION ( AXI4mmaster0_MASTER0_AWREGION_const_net_1 ), // tied to 4'h0 from definition
+        .AXI4mmaster0_MASTER0_AWREGION ( AXI4mmaster0_MASTER0_AWREGION_const_net_0 ), // tied to 4'h0 from definition
         .AXI4mmaster0_MASTER0_WDATA    ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WDATA ),
         .AXI4mmaster0_MASTER0_WSTRB    ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WSTRB ),
         .AXI4mmaster0_MASTER0_ARID     ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARID ),
@@ -1133,7 +1036,7 @@ FIC_0_PERIPHERALS FIC_0_PERIPHERALS_0(
         .AXI4mmaster0_MASTER0_ARCACHE  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARCACHE ),
         .AXI4mmaster0_MASTER0_ARPROT   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARPROT ),
         .AXI4mmaster0_MASTER0_ARQOS    ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARQOS ),
-        .AXI4mmaster0_MASTER0_ARREGION ( AXI4mmaster0_MASTER0_ARREGION_const_net_1 ), // tied to 4'h0 from definition
+        .AXI4mmaster0_MASTER0_ARREGION ( AXI4mmaster0_MASTER0_ARREGION_const_net_0 ), // tied to 4'h0 from definition
         .AXI4mmaster0_MASTER0_AWUSER   ( GND_net ), // tied to 1'b0 from definition
         .AXI4mmaster0_MASTER0_WUSER    ( GND_net ), // tied to 1'b0 from definition
         .AXI4mmaster0_MASTER0_ARUSER   ( GND_net ), // tied to 1'b0 from definition
@@ -1260,110 +1163,110 @@ MSS_WRAPPER MSS_WRAPPER_0(
         .SGMII_RX0_P                               ( SGMII_RX0_P ),
         .SPI_0_DI_F2M                              ( MBUS_SPI_MISO ),
         .SPI_1_DI                                  ( SPI_1_DI ),
-        .MSS_INT_F2M                               ( MSS_INT_F2M_net_0 ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWREADY ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWREADY ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WREADY  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WREADY ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BID     ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BID ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BRESP   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BRESP ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BVALID  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BVALID ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARREADY ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARREADY ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RID     ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RID ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RDATA   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RDATA ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RRESP   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RRESP ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RLAST   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RLAST ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RVALID  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RVALID ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWREADY ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WREADY  ( GND_net ), // tied to 1'b0 from definition
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BID     ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BID_const_net_0 ), // tied to 8'h00 from definition
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BRESP   ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BRESP_const_net_0 ), // tied to 2'h0 from definition
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BVALID  ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARREADY ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RLAST   ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RVALID  ( GND_net ), // tied to 1'b0 from definition
+        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PREADY    ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PREADY ),
+        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PSLVERR   ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PSLVERR ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWLOCK     ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWLOCK_0 ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWVALID    ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWVALID ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WLAST      ( FIC_0_PERIPHERALS_0_AXI4mslave0_WLAST ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WVALID     ( FIC_0_PERIPHERALS_0_AXI4mslave0_WVALID ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_BREADY     ( FIC_0_PERIPHERALS_0_AXI4mslave0_BREADY ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARLOCK     ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARLOCK_0 ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARVALID    ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARVALID ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RREADY     ( FIC_0_PERIPHERALS_0_AXI4mslave0_RREADY ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWLOCK     ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWVALID    ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WLAST      ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WVALID     ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_BREADY     ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARLOCK     ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARVALID    ( GND_net ), // tied to 1'b0 from definition
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RREADY     ( GND_net ), // tied to 1'b0 from definition
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWLOCK     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWLOCK_0 ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWVALID    ( AXI4mslave0_SLAVE0_AWVALID_net_0 ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WLAST      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARLOCK     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARLOCK_0 ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARVALID    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARVALID ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RREADY ),
+        .MSS_INT_F2M                               ( MSS_INT_F2M_net_0 ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BID     ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BID ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BRESP   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BRESP ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RID     ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RID ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RDATA   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RDATA ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RRESP   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RRESP ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BID     ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BID_const_net_0 ), // tied to 8'h00 from definition
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BRESP   ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BRESP_const_net_0 ), // tied to 2'h0 from definition
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RID     ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RID_const_net_0 ), // tied to 8'h00 from definition
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RDATA   ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RDATA_const_net_0 ), // tied to 64'h0000000000000000 from definition
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RRESP   ( FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RRESP_const_net_0 ), // tied to 2'h0 from definition
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RLAST   ( GND_net ), // tied to 1'b0 from definition
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RVALID  ( GND_net ), // tied to 1'b0 from definition
         .FIC_3_APB_INITIATOR_FIC_3_APB_M_PRDATA    ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PRDATA ),
-        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PREADY    ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PREADY ),
-        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PSLVERR   ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PSLVERR ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWID       ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWID_0 ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWADDR     ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWADDR_0 ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWLEN      ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWLEN ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWSIZE     ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWSIZE ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWBURST    ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWBURST ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWQOS      ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWQOS ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWLOCK     ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWLOCK_0 ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWCACHE    ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWCACHE ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWPROT     ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWPROT ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWVALID    ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWVALID ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WDATA      ( FIC_0_PERIPHERALS_0_AXI4mslave0_WDATA ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WSTRB      ( FIC_0_PERIPHERALS_0_AXI4mslave0_WSTRB ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WLAST      ( FIC_0_PERIPHERALS_0_AXI4mslave0_WLAST ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WVALID     ( FIC_0_PERIPHERALS_0_AXI4mslave0_WVALID ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_BREADY     ( FIC_0_PERIPHERALS_0_AXI4mslave0_BREADY ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARID       ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARID_0 ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARADDR     ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARADDR_0 ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARLEN      ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARLEN ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARSIZE     ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARSIZE ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARBURST    ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARBURST ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARQOS      ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARQOS ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARLOCK     ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARLOCK_0 ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARCACHE    ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARCACHE ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARPROT     ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARPROT ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARVALID    ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARVALID ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RREADY     ( FIC_0_PERIPHERALS_0_AXI4mslave0_RREADY ),
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWID       ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWID_const_net_0 ), // tied to 4'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWADDR     ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWADDR_const_net_0 ), // tied to 38'h0000000000 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWLEN      ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWLEN_const_net_0 ), // tied to 8'h00 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWSIZE     ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWSIZE_const_net_0 ), // tied to 3'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWBURST    ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWBURST_const_net_0 ), // tied to 2'h3 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWLOCK     ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWCACHE    ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWCACHE_const_net_0 ), // tied to 4'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWQOS      ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWQOS_const_net_0 ), // tied to 4'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWPROT     ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWPROT_const_net_0 ), // tied to 3'h0 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWVALID    ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WDATA      ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WDATA_const_net_0 ), // tied to 64'h0000000000000000 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WSTRB      ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WSTRB_const_net_0 ), // tied to 8'hFF from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WLAST      ( GND_net ), // tied to 1'b0 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WVALID     ( GND_net ), // tied to 1'b0 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_BREADY     ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARID       ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARID_const_net_0 ), // tied to 4'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARADDR     ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARADDR_const_net_0 ), // tied to 38'h0000000000 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARLEN      ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARLEN_const_net_0 ), // tied to 8'h00 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARSIZE     ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARSIZE_const_net_0 ), // tied to 3'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARBURST    ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARBURST_const_net_0 ), // tied to 2'h3 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARQOS      ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARQOS_const_net_0 ), // tied to 4'h0 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARLOCK     ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARCACHE    ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARCACHE_const_net_0 ), // tied to 4'h0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARPROT     ( FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARPROT_const_net_0 ), // tied to 3'h0 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARVALID    ( GND_net ), // tied to 1'b0 from definition
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RREADY     ( GND_net ), // tied to 1'b0 from definition
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWID       ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWID_0 ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWADDR     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWADDR_0 ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWLEN      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWLEN ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWSIZE     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWSIZE ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWBURST    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWBURST ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWLOCK     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWLOCK_0 ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWCACHE    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWCACHE ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWQOS      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWQOS ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWPROT     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWPROT ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWVALID    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWVALID ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WDATA      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WDATA ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WSTRB      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WSTRB ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WLAST      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARID       ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARID_0 ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARADDR     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARADDR_0 ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARLEN      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARLEN ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARSIZE     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARSIZE ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARBURST    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARBURST ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARLOCK     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARLOCK_0 ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARCACHE    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARCACHE ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARQOS      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARQOS ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARPROT     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARPROT ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARVALID    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARVALID ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RREADY ),
         // Outputs
         .ACT_N                                     ( ACT_N_net_0 ),
         .BG0                                       ( BG0_net_0 ),
@@ -1388,7 +1291,7 @@ MSS_WRAPPER MSS_WRAPPER_0(
         .MMUART_0_TXD_M2F                          ( FTDI_UART_D_RXD_net_0 ),
         .MMUART_1_TXD                              ( MMUART_1_TXD_net_0 ),
         .MMUART_4_TXD                              ( MMUART_4_TXD_net_0 ),
-        .MSS_DLL_LOCKS                             ( MSS_WRAPPER_0_MSS_DLL_LOCKS ),
+        .MSS_DLL_LOCKS                             ( MSS_DLL_LOCKS ),
         .MSS_RESET_N_M2F                           ( MSS_WRAPPER_0_MSS_RESET_N_M2F ),
         .ODT0                                      ( ODT0_net_0 ),
         .RAS_N                                     ( RAS_N_net_0 ),
@@ -1404,6 +1307,43 @@ MSS_WRAPPER MSS_WRAPPER_0(
         .SPI_0_DO                                  ( MBUS_SPI_MOSI_net_0 ),
         .SPI_1_DO                                  ( SPI_1_DO_net_0 ),
         .WE_N                                      ( WE_N_net_0 ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWLOCK  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWLOCK ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWVALID ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWVALID ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WLAST   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WLAST ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WVALID  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WVALID ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BREADY  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BREADY ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARLOCK  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARLOCK ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARVALID ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARVALID ),
+        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RREADY  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RREADY ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWLOCK  (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWVALID (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WLAST   (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WVALID  (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BREADY  (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARLOCK  (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARVALID (  ),
+        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RREADY  (  ),
+        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PSEL      ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PSELx ),
+        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PWRITE    ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PWRITE ),
+        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PENABLE   ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PENABLE ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWREADY    ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWREADY ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WREADY     ( FIC_0_PERIPHERALS_0_AXI4mslave0_WREADY ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_BVALID     ( FIC_0_PERIPHERALS_0_AXI4mslave0_BVALID ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARREADY    ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARREADY ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RLAST      ( FIC_0_PERIPHERALS_0_AXI4mslave0_RLAST ),
+        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RVALID     ( FIC_0_PERIPHERALS_0_AXI4mslave0_RVALID ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWREADY    (  ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WREADY     (  ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_BVALID     (  ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARREADY    (  ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RLAST      (  ),
+        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RVALID     (  ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WREADY ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARREADY    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARREADY ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RLAST      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RLAST ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RVALID ),
         .A                                         ( A_net_0 ),
         .BA                                        ( BA_net_0 ),
         .DM                                        ( DM_net_0 ),
@@ -1414,91 +1354,54 @@ MSS_WRAPPER MSS_WRAPPER_0(
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWLEN   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWLEN ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWSIZE  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWSIZE ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWBURST ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWBURST ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWLOCK  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWLOCK ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWQOS   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWQOS ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWCACHE ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWCACHE ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWPROT  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWPROT ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_AWVALID ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_AWVALID ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WDATA   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WDATA ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WSTRB   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WSTRB ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WLAST   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WLAST ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_WVALID  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_WVALID ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_BREADY  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_BREADY ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARID    ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARID ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARADDR  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARADDR ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARLEN   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARLEN ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARSIZE  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARSIZE ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARBURST ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARBURST ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARLOCK  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARLOCK ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARQOS   ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARQOS ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARCACHE ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARCACHE ),
         .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARPROT  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARPROT ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_ARVALID ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_ARVALID ),
-        .FIC_0_AXI4_INITIATOR_FIC_0_AXI4_M_RREADY  ( MSS_WRAPPER_0_FIC_0_AXI4_INITIATOR_RREADY ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWID    (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWADDR  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWLEN   (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWSIZE  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWBURST (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWLOCK  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWQOS   (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWCACHE (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWPROT  (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_AWVALID (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WDATA   (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WSTRB   (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WLAST   (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_WVALID  (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_BREADY  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARID    (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARADDR  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARLEN   (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARSIZE  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARBURST (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARLOCK  (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARQOS   (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARCACHE (  ),
         .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARPROT  (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_ARVALID (  ),
-        .FIC_1_AXI4_INITIATOR_FIC_1_AXI4_M_RREADY  (  ),
-        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PSEL      ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PSELx ),
         .FIC_3_APB_INITIATOR_FIC_3_APB_M_PADDR     ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PADDR ),
-        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PWRITE    ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PWRITE ),
-        .FIC_3_APB_INITIATOR_FIC_3_APB_M_PENABLE   ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PENABLE ),
         .FIC_3_APB_INITIATOR_FIC_3_APB_M_PWDATA    ( MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PWDATA ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_AWREADY    ( FIC_0_PERIPHERALS_0_AXI4mslave0_AWREADY ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_WREADY     ( FIC_0_PERIPHERALS_0_AXI4mslave0_WREADY ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_BID        ( FIC_0_PERIPHERALS_0_AXI4mslave0_BID ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_BRESP      ( FIC_0_PERIPHERALS_0_AXI4mslave0_BRESP ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_BVALID     ( FIC_0_PERIPHERALS_0_AXI4mslave0_BVALID ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_ARREADY    ( FIC_0_PERIPHERALS_0_AXI4mslave0_ARREADY ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RID        ( FIC_0_PERIPHERALS_0_AXI4mslave0_RID ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RDATA      ( FIC_0_PERIPHERALS_0_AXI4mslave0_RDATA ),
         .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RRESP      ( FIC_0_PERIPHERALS_0_AXI4mslave0_RRESP ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RLAST      ( FIC_0_PERIPHERALS_0_AXI4mslave0_RLAST ),
-        .FIC_0_AXI4_TARGET_FIC_0_AXI4_S_RVALID     ( FIC_0_PERIPHERALS_0_AXI4mslave0_RVALID ),
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_AWREADY    (  ),
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_WREADY     (  ),
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_BID        (  ),
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_BRESP      (  ),
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_BVALID     (  ),
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARREADY    (  ),
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RID        (  ),
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RDATA      (  ),
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RRESP      (  ),
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RLAST      (  ),
-        .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RVALID     (  ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WREADY ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BID        ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BID ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BRESP      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BRESP ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_ARREADY    ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARREADY ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RID        ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RID ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RDATA      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RDATA ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RRESP      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RRESP ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RLAST      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RLAST ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_RVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_RVALID ),
         // Inouts
         .I2C_0_SCL                                 ( MBUS_I2C_SCL ),
         .I2C_0_SDA                                 ( MBUS_I2C_SDA ),
@@ -1512,13 +1415,13 @@ MSS_WRAPPER MSS_WRAPPER_0(
         .SPI_0_SS                                  ( MBUS_SPI_CS ),
         .SPI_1_CLK                                 ( SPI_1_CLK ),
         .SPI_1_SS0                                 ( SPI_1_SS0 ),
-        .DQS_N                                     ( DQS_N ),
-        .DQS                                       ( DQS ),
-        .DQ                                        ( DQ ),
         .CAM_I2C_SCL                               ( CAM_I2C_SCL ),
         .CAM_I2C_SDA                               ( CAM_I2C_SDA ),
         .CAM_GPIO                                  ( CAM_GPIO ),
-        .CAM_EN                                    ( CAM_EN ) 
+        .CAM_EN                                    ( CAM_EN ),
+        .DQS_N                                     ( DQS_N ),
+        .DQS                                       ( DQS ),
+        .DQ                                        ( DQ ) 
         );
 
 //--------OR2

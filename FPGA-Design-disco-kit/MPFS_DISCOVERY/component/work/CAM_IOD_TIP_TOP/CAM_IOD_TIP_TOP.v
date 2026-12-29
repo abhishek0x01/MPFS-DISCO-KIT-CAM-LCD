@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Thu Dec 24 16:21:27 2026
+// Created by SmartDesign Mon Dec 28 10:58:27 2026
 // Version: 2025.2 2025.2.0.14
 //////////////////////////////////////////////////////////////////////
 
@@ -198,12 +198,12 @@ MIPI_TRAINING_LITE_C0 MIPI_TRAINING_LITE_C0_0(
         .CLK_I                 ( RX_CLK_G_net_0 ),
         .RESET_N_I             ( CORERESET_PF_C2_0_FABRIC_RESET_N ),
         .PLL_LOCK_I            ( VCC_net ),
-        .TAP_DELAYS_I          ( TAP_DELAYS_I_const_net_0 ),
-        .VALID_WIN_LEN_I       ( VALID_WIN_LEN_I_const_net_0 ),
         .IOD_EARLY_I           ( PF_IOD_GENERIC_RX_C0_0_EYE_MONITOR_EARLY0to0 ),
         .IOD_LATE_I            ( PF_IOD_GENERIC_RX_C0_0_EYE_MONITOR_LATE0to0 ),
         .IOD_OOR_I             ( PF_IOD_GENERIC_RX_C0_0_DELAY_LINE_OUT_OF_RANGE0to0 ),
         .LP_DATA_N_I           ( L0_LP_DATA_N_net_0 ),
+        .TAP_DELAYS_I          ( TAP_DELAYS_I_const_net_0 ),
+        .VALID_WIN_LEN_I       ( VALID_WIN_LEN_I_const_net_0 ),
         .FALSE_FLG_THRESHOLD_I ( FALSE_FLG_THRESHOLD_I_const_net_0 ),
         // Outputs
         .BIT_ALGN_CLR_FLAGS_O  ( MIPI_TRAINING_LITE_C0_0_BIT_ALGN_CLR_FLAGS_O ),
@@ -221,12 +221,12 @@ MIPI_TRAINING_LITE_C1 MIPI_TRAINING_LITE_C1_0(
         .CLK_I                 ( RX_CLK_G_net_0 ),
         .RESET_N_I             ( CORERESET_PF_C2_0_FABRIC_RESET_N ),
         .PLL_LOCK_I            ( VCC_net ),
-        .TAP_DELAYS_I          ( TAP_DELAYS_I_const_net_1 ),
-        .VALID_WIN_LEN_I       ( VALID_WIN_LEN_I_const_net_1 ),
         .IOD_EARLY_I           ( PF_IOD_GENERIC_RX_C0_0_EYE_MONITOR_EARLY1to1 ),
         .IOD_LATE_I            ( PF_IOD_GENERIC_RX_C0_0_EYE_MONITOR_LATE1to1 ),
         .IOD_OOR_I             ( PF_IOD_GENERIC_RX_C0_0_DELAY_LINE_OUT_OF_RANGE1to1 ),
         .LP_DATA_N_I           ( L1_LP_DATA_N_net_0 ),
+        .TAP_DELAYS_I          ( TAP_DELAYS_I_const_net_1 ),
+        .VALID_WIN_LEN_I       ( VALID_WIN_LEN_I_const_net_1 ),
         .FALSE_FLG_THRESHOLD_I ( FALSE_FLG_THRESHOLD_I_const_net_1 ),
         // Outputs
         .BIT_ALGN_CLR_FLAGS_O  ( MIPI_TRAINING_LITE_C1_0_BIT_ALGN_CLR_FLAGS_O ),

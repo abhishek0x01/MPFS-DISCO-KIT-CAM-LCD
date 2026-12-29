@@ -2,10 +2,10 @@ Resource Usage Report for MPFS_DISCOVERY_KIT
 
 Mapping to part: mpfs095tfcvg784-1
 Cell usage:
-AND2            4 uses
-AND3            1 use
+AND2            5 uses
+AND3            2 uses
 AND4            2 uses
-CLKINT          13 uses
+CLKINT          17 uses
 DRI             1 use
 HS_IO_CLK       3 uses
 ICB_CLKDIVDELAY  2 uses
@@ -20,43 +20,46 @@ OR2             7 uses
 OR3             64 uses
 OR4             1600 uses
 PLL             2 uses
-CFG1           118 uses
-CFG2           2292 uses
-CFG3           4716 uses
-CFG4           5602 uses
+CFG1           150 uses
+CFG2           3179 uses
+CFG3           6391 uses
+CFG4           7213 uses
 
 Carry cells:
-ARI1            2447 uses - used for arithmetic functions
-ARI1            814 uses - used for Wide-Mux implementation
-Total ARI1      3261 uses
+ARI1            3788 uses - used for arithmetic functions
+ARI1            1459 uses - used for Wide-Mux implementation
+Total ARI1      5247 uses
 
 
 Sequential Cells: 
-SLE            11102 uses
+SLE            17441 uses
 
-DSP Blocks:    0 of 292 (0%)
+DSP Blocks:   24 of 292 (8%)
+ MACC_PA:        14 MultAdds
+ MACC_PA:         2 MultSubs
+ MACC_PA:         8 Mults
 
-I/O ports: 141
-I/O primitives: 130
+I/O ports: 147
+I/O primitives: 136
 BIBUF          34 uses
 BIBUF_DIFF     2 uses
 INBUF          19 uses
 INBUF_DIFF     3 uses
-OUTBUF         70 uses
+OUTBUF         76 uses
 OUTBUF_DIFF    2 uses
 
 
-Global Clock Buffers: 13
+Global Clock Buffers: 17
 
-Total LUTs:    15989
+Total LUTs:    22180
 
 Extra resources required for RAM and MACC_PA interface logic during P&R:
 
-RAM64X12 Interface Logic : SLEs = 720; LUTs = 720;
-RAM1K20  Interface Logic : SLEs = 6228; LUTs = 6228;
-MACC_PA     Interface Logic : SLEs = 0; LUTs = 0;
+RAM64X12 Interface Logic : SLEs = 804; LUTs = 804;
+RAM1K20  Interface Logic : SLEs = 8352; LUTs = 8352;
+MACC_PA     Interface Logic : SLEs = 864; LUTs = 864;
 MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
 
-Total number of SLEs after P&R:  11102 + 720 + 6228 + 0 = 18050;
-Total number of LUTs after P&R:  15989 + 720 + 6228 + 0 = 22937;
+Total number of SLEs after P&R:  17441 + 804 + 8352 + 864 = 27461;
+Total number of LUTs after P&R:  22180 + 804 + 8352 + 864 = 32200;
 

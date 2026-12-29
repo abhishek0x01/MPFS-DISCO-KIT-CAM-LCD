@@ -20,9 +20,12 @@ set_defvar -name {USE_CONSTRAINT_FLOW} -value True
 set_defvar -name {FHB_AUTO_INSTANTIATION} -value {0}
 set_defvar -name {SYSTEM_CONTROLLER_SUSPEND_MODE} -value {0}
 
-set_partition_info -name "/MPFS_DISCOVERY_KIT" -timestamp "1798186550"
-set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798186550"
-set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798186550"
+set_partition_info -name "/MPFS_DISCOVERY_KIT" -timestamp "1798541828"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798443868"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798443868"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798443868"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798443868"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798541406"
 set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798186550"
 set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798186550"
 set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1798186550"
@@ -69,16 +72,16 @@ set_compile_info \
 set_compile_info \
     -category {"Source Files"} \
     -name {"Source"} \
-    -value {"C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.vm"}
+    -value {"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.vm"}
 set_compile_info \
     -category {"Options"} \
     -name {"Limit the number of high fanout nets to display to"} \
     -value {"10"}
 compile \
-    -desdir {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} \
+    -desdir {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} \
     -design MPFS_DISCOVERY_KIT \
     -fam PolarFireSoC \
     -die PA5SOC095T \
     -pkg fcsg325 \
-    -partition_pdc_file {C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.nmatinit.pdc} \
+    -partition_pdc_file {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.nmatinit.pdc} \
     -merge_pdc 0

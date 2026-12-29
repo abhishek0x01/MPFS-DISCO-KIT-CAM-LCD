@@ -27,14 +27,14 @@
 #ifndef FPGA_DESIGN_CONFIG_H_
 #define FPGA_DESIGN_CONFIG_H_
 
-#define  LIBERO_SETTING_MSS_CONFIGURATOR_VERSION                    "2023.1"
+#define  LIBERO_SETTING_MSS_CONFIGURATOR_VERSION                    "2025.2"
 #define  LIBERO_SETTING_DESIGN_NAME                                 "MPFS_DISCOVERY_KIT_MSS"
 #define  LIBERO_SETTING_MPFS_PART                                   "MPFS095T"
-#define  LIBERO_SETTING_GENERATION_DATE                             "11-14-2023_00:11:37"
-#define  LIBERO_SETTING_XML_VERSION                                 "0.6.5"
+#define  LIBERO_SETTING_GENERATION_DATE                             "12-28-2026_10:56:10"
+#define  LIBERO_SETTING_XML_VERSION                                 "0.6.8"
 #define  LIBERO_SETTING_XML_VERSION_MAJOR                           0
 #define  LIBERO_SETTING_XML_VERSION_MINOR                           6
-#define  LIBERO_SETTING_XML_VERSION_PATCH                           5
+#define  LIBERO_SETTING_XML_VERSION_PATCH                           8
 #define  LIBERO_SETTING_HEADER_GENERATOR_VERSION                    "0.6.4"
 #define  LIBERO_SETTING_HEADER_GENERATOR_VERSION_MAJOR              0
 #define  LIBERO_SETTING_HEADER_GENERATOR_VERSION_MINOR              6

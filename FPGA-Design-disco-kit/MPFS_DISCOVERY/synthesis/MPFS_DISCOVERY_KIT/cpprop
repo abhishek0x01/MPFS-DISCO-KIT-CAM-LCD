@@ -1,9 +1,9 @@
 n work MPFS_DISCOVERY_KIT verilog;
 av .compile_point_summary_status "Remapped";
-av .compile_point_summary_reason "Interface of a contained Compile Point changed";
+av .compile_point_summary_reason "Design changed";
 av .compile_point_update_model 1;
 av .compile_point_fast_synthesis "No";
-av .compile_point_cputime_used 54.5938;
-av .compile_point_starttime_stamp "Fri Dec 25 13:45:54 2026";
-av .compile_point_endtime_stamp "Fri Dec 25 13:46:49 2026";
-av .compile_point_realtime_used 54.628;
+av .compile_point_cputime_used 37.5;
+av .compile_point_starttime_stamp "Tue Dec 29 16:27:15 2026";
+av .compile_point_endtime_stamp "Tue Dec 29 16:27:53 2026";
+av .compile_point_realtime_used 37.657;

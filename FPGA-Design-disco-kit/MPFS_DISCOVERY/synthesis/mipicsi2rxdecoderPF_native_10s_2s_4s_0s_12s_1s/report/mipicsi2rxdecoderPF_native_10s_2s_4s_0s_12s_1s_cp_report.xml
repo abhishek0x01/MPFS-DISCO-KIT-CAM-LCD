@@ -13,10 +13,10 @@ The file contains the information about all compile points from mapper to be dis
 <data>
 <value>mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s</value>
 <report_link name="Report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s\mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s.srr</data>
 </report_link>
 </data>
-<data>Mapped</data>
-<data>No database</data>
+<data>Remapped</data>
+<data>Design changed</data>
 </row>
 </report_table>

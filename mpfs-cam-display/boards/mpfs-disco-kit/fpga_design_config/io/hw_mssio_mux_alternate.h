@@ -155,8 +155,8 @@ IOMUX structure */
 #endif
 #if !defined (LIBERO_SETTING_ALT_MSSIO_BANK4_IO_CFG_0_1_CR)
 /*IO electrical configuration for MSSIO pad */
-#define LIBERO_SETTING_ALT_MSSIO_BANK4_IO_CFG_0_1_CR    0x09300928UL
-    /* IO_CFG_0                          [0:16]  RW value= 0x0928 */
+#define LIBERO_SETTING_ALT_MSSIO_BANK4_IO_CFG_0_1_CR    0x09300930UL
+    /* IO_CFG_0                          [0:16]  RW value= 0x0930 */
     /* IO_CFG_1                          [16:16] RW value= 0x0930 */
 #endif
 #if !defined (LIBERO_SETTING_ALT_MSSIO_BANK4_IO_CFG_2_3_CR)
@@ -319,11 +319,13 @@ IOMUX structure */
 #endif
 #if !defined (LIBERO_SETTING_ALT_GPIO_INTERRUPT_FAB_CR)
 /*To limit the number of interrupts fed to the PLINT, the seventy GPIO
-interrupts (GPIO0=14, GPIO1=24, GPIO2=32) are multiplexed down to 41
-interrupts. The muxing is controlled by a 32-bit system register
-(GPIO_INTERRUPT_FAB_CR). For example, if bit 0 of thei register is set to 1,
-gpio2_0 is chosen as a direct interrupt and gpio0_0 will be added to the muxed
-interrupt for gpio0. Please see the GPIO driver for more detail. */
+interrupts (GPIO0=14, GPIO1=24, GPIO2=32) are reduced down to 41 interrupts by
+OR'ing some together. There is some flexibility regarding which interrupts are
+OR'd or are direct. This selection is controlled by a 32-bit system
+register(GPIO_INTERRUPT_FAB_CR). For example, if bit 0 of the register is set
+to 1, gpio2_0 is chosen as a direct interrupt on the PLIC and gpio0_0 will be
+OR'd with any other non-direct gpio0 interrupts. Please see the GPIO driver for
+more details on using GPIO interrupts. */
 #define LIBERO_SETTING_ALT_GPIO_INTERRUPT_FAB_CR    0x00000000UL
     /* GPIO0_0_OR_GPIO2_0                [0:1]   RW value= 0x0 */
     /* GPIO0_1_OR_GPIO2_1                [1:1]   RW value= 0x0 */

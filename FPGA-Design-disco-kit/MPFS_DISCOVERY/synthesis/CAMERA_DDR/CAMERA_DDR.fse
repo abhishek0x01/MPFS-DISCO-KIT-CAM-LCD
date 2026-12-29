@@ -1,0 +1,280 @@
+
+fsm_encoding {93356135652} sequential
+
+fsm_state_encoding {93356135652} 00 {00}
+
+fsm_state_encoding {93356135652} 01 {01}
+
+fsm_state_encoding {93356135652} 10 {10}
+
+fsm_state_encoding {93356135652} 11 {11}
+
+fsm_registers {93356135652} {local_wbus_state[1]}  {local_wbus_state[0]} 
+
+fsm_encoding {93449144951} onehot
+
+fsm_state_encoding {93449144951} 000 {00001}
+
+fsm_state_encoding {93449144951} 001 {00010}
+
+fsm_state_encoding {93449144951} 010 {00100}
+
+fsm_state_encoding {93449144951} 101 {01000}
+
+fsm_state_encoding {93449144951} 110 {10000}
+
+fsm_registers {93449144951} {video_bus_state[4]}  {video_bus_state[3]}  {video_bus_state[2]}  {video_bus_state[1]}  {video_bus_state[0]} 
+
+fsm_encoding {11253122531} onehot
+
+fsm_state_encoding {11253122531} idle {000001}
+
+fsm_state_encoding {11253122531} scan {000010}
+
+fsm_state_encoding {11253122531} assign_req {000100}
+
+fsm_state_encoding {11253122531} assign_req_1 {001000}
+
+fsm_state_encoding {11253122531} wait_for_ack {010000}
+
+fsm_state_encoding {11253122531} wait_for_done {100000}
+
+fsm_registers {11253122531} {s_state[0]}  {s_state[1]}  {s_state[2]}  {s_state[3]}  {s_state[4]}  {s_state[5]} 
+
+fsm_encoding {16179121794} sequential
+
+fsm_state_encoding {16179121794} idle {00}
+
+fsm_state_encoding {16179121794} write_requesting {01}
+
+fsm_state_encoding {16179121794} writing {10}
+
+fsm_registers {16179121794} {s_state[1]}  {s_state[0]} 
+
+fsm_encoding {144235442352} onehot
+
+fsm_state_encoding {144235442352} idle {00001}
+
+fsm_state_encoding {144235442352} first_line {00010}
+
+fsm_state_encoding {144235442352} mid_range {00100}
+
+fsm_state_encoding {144235442352} wait_state {01000}
+
+fsm_state_encoding {144235442352} last_line {10000}
+
+fsm_registers {144235442352} {s_state[0]}  {s_state[1]}  {s_state[2]}  {s_state[3]}  {s_state[4]} 
+
+fsm_encoding {144157441573} sequential
+
+fsm_state_encoding {144157441573} idle {00}
+
+fsm_state_encoding {144157441573} line_start {01}
+
+fsm_state_encoding {144157441573} line_read {10}
+
+fsm_registers {144157441573} {s_r_state[1]}  {s_r_state[0]} 
+
+fsm_encoding {68183118343} sequential
+
+fsm_state_encoding {68183118343} IDLE {00}
+
+fsm_state_encoding {68183118343} NO_DAT {01}
+
+fsm_state_encoding {68183118343} TWO_DAT {10}
+
+fsm_state_encoding {68183118343} ONE_DAT {11}
+
+fsm_registers {68183118343} {currState[1]}  {currState[0]} 
+
+fsm_encoding {68183118344} sequential
+
+fsm_state_encoding {68183118344} IDLE {00}
+
+fsm_state_encoding {68183118344} NO_DAT {01}
+
+fsm_state_encoding {68183118344} TWO_DAT {10}
+
+fsm_state_encoding {68183118344} ONE_DAT {11}
+
+fsm_registers {68183118344} {currState[1]}  {currState[0]} 
+
+fsm_encoding {68183118345} sequential
+
+fsm_state_encoding {68183118345} IDLE {00}
+
+fsm_state_encoding {68183118345} NO_DAT {01}
+
+fsm_state_encoding {68183118345} TWO_DAT {10}
+
+fsm_state_encoding {68183118345} ONE_DAT {11}
+
+fsm_registers {68183118345} {currState[1]}  {currState[0]} 
+
+fsm_encoding {68183118346} sequential
+
+fsm_state_encoding {68183118346} IDLE {00}
+
+fsm_state_encoding {68183118346} NO_DAT {01}
+
+fsm_state_encoding {68183118346} TWO_DAT {10}
+
+fsm_state_encoding {68183118346} ONE_DAT {11}
+
+fsm_registers {68183118346} {currState[1]}  {currState[0]} 
+
+fsm_encoding {68183118346} sequential
+
+fsm_state_encoding {68183118346} IDLE {00}
+
+fsm_state_encoding {68183118346} NO_DAT {01}
+
+fsm_state_encoding {68183118346} TWO_DAT {10}
+
+fsm_state_encoding {68183118346} ONE_DAT {11}
+
+fsm_registers {68183118346} {currState[1]}  {currState[0]} 
+
+fsm_encoding {112214321442} gray
+
+fsm_state_encoding {112214321442} CLKALIGN_HOLD_ST {000000}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_ST {000001}
+
+fsm_state_encoding {112214321442} CLKALIGN_RESE_ST {000011}
+
+fsm_state_encoding {112214321442} CLKALIGN_RESW_ST {000010}
+
+fsm_state_encoding {112214321442} CLKALIGN_START_ST {000110}
+
+fsm_state_encoding {112214321442} CLKALIGN_LOAD_ST {000111}
+
+fsm_state_encoding {112214321442} CLKALIGN_CLRFLAGS_ST {000101}
+
+fsm_state_encoding {112214321442} CLKALIGN_EM_ST {000100}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPSTORE_ST {001100}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCALC_ST {001101}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCALC_STRT_DLY_ST {001111}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCALC_STRT_DLY1_ST {001110}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCALC_STRT_DLY2_ST {001010}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCALC_STRT_ST {001011}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_ELY_LTE_DLY_ST {001001}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_ELY_LTE_DLY1_ST {001000}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_ELY_LTE_DLY2_ST {011000}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_ELY_LTE_ST {011001}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_NO_ELY_LTE_DLY_ST {011011}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_NO_ELY_LTE_DLY1_ST {011010}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_NO_ELY_LTE_DLY2_ST {011110}
+
+fsm_state_encoding {112214321442} CLKALIGN_INIT_NO_ELY_LTE_ST {011111}
+
+fsm_state_encoding {112214321442} CLKALIGN_NXT_ELY_LTE_DLY_ST {011101}
+
+fsm_state_encoding {112214321442} CLKALIGN_NXT_ELY_LTE_DLY1_ST {011100}
+
+fsm_state_encoding {112214321442} CLKALIGN_NXT_ELY_LTE_DLY2_ST {010100}
+
+fsm_state_encoding {112214321442} CLKALIGN_NXT_ELY_LTE_ST {010101}
+
+fsm_state_encoding {112214321442} CLKALIGN_VALID_TAP_CHK_DLY_ST {010111}
+
+fsm_state_encoding {112214321442} CLKALIGN_VALID_TAP_CHK_ST {010110}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCMP_ST {010010}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCMP2_ST {010011}
+
+fsm_state_encoding {112214321442} CLKALIGN_VALID_TAP_WAIT_ST1 {010001}
+
+fsm_state_encoding {112214321442} CLKALIGN_VALID_TAP_WAIT_ST2 {010000}
+
+fsm_state_encoding {112214321442} CLKALIGN_DONE_ST {110000}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCMP_OFFSET_ST {110001}
+
+fsm_state_encoding {112214321442} CLKALIGN_TAPCMP2_OFFSET_ST {110011}
+
+fsm_state_encoding {112214321442} CLKALIGN_VALID_TAP_WAIT_OFFSET_ST1 {110010}
+
+fsm_state_encoding {112214321442} CLKALIGN_VALID_TAP_WAIT_OFFSET_ST2 {110110}
+
+fsm_state_encoding {112214321442} CLKALIGN_PAUSE_ST {110111}
+
+fsm_state_encoding {112214321442} CLKALIGN_RESE1_ST {110101}
+
+fsm_state_encoding {112214321442} CLKALIGN_DONE1_ST {110100}
+
+fsm_state_encoding {112214321442} 101000 {111100}
+
+fsm_state_encoding {112214321442} 101001 {111101}
+
+fsm_state_encoding {112214321442} 101010 {111111}
+
+fsm_state_encoding {112214321442} 101011 {111110}
+
+fsm_state_encoding {112214321442} 101100 {111010}
+
+fsm_state_encoding {112214321442} 101101 {111011}
+
+fsm_state_encoding {112214321442} 101110 {111001}
+
+fsm_state_encoding {112214321442} 101111 {111000}
+
+fsm_state_encoding {112214321442} 110000 {101000}
+
+fsm_state_encoding {112214321442} 110001 {101001}
+
+fsm_state_encoding {112214321442} 110010 {101011}
+
+fsm_state_encoding {112214321442} 110011 {101010}
+
+fsm_state_encoding {112214321442} 110100 {101110}
+
+fsm_state_encoding {112214321442} 110101 {101111}
+
+fsm_state_encoding {112214321442} 110110 {101101}
+
+fsm_state_encoding {112214321442} 110111 {101100}
+
+fsm_state_encoding {112214321442} 111000 {100100}
+
+fsm_state_encoding {112214321442} 111001 {100101}
+
+fsm_state_encoding {112214321442} 111010 {100111}
+
+fsm_state_encoding {112214321442} 111011 {100110}
+
+fsm_state_encoding {112214321442} 111100 {100010}
+
+fsm_state_encoding {112214321442} 111101 {100011}
+
+fsm_state_encoding {112214321442} 111110 {100001}
+
+fsm_state_encoding {112214321442} 111111 {100000}
+
+fsm_registers {112214321442} {clkalign_curr_state[5]}  {clkalign_curr_state[4]}  {clkalign_curr_state[3]}  {clkalign_curr_state[2]}  {clkalign_curr_state[1]}  {clkalign_curr_state[0]} 
+
+fsm_encoding {1248848837} sequential
+
+fsm_state_encoding {1248848837} 00 {00}
+
+fsm_state_encoding {1248848837} 01 {01}
+
+fsm_state_encoding {1248848837} 10 {10}
+
+fsm_state_encoding {1248848837} 11 {11}
+
+fsm_registers {1248848837} {pix_sub[1]}  {pix_sub[0]} 

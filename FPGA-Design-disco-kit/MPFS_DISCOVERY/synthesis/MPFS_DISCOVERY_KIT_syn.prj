@@ -1,7 +1,7 @@
 #--  Synopsys, Inc.
 #--  Version W-2025.03M-SP1-1
 #--  Project file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT_syn.prj
-#--  Written on Fri Dec 25 13:47:04 2026
+#--  Written on Tue Dec 29 16:28:17 2026
 
 
 #project files
@@ -145,6 +145,7 @@ add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/com
 add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/Microchip/SolutionCore/mipicsi2rxdecoderPF/4.7.0/RTL_Combined/mipicsi2rxdecoderPF.v"
 add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/mipicsi2rxdecoderPF_C1/mipicsi2rxdecoderPF_C1.v"
 add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/IMX219_IF_TOP/IMX219_IF_TOP.v"
+add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/hdl/line_smoother.v"
 add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/CAMERA_DDR/CAMERA_DDR.v"
 add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/CORERESET/CORERESET_0/core/corereset_pf.v"
 add_file -verilog "C:/CAM-LCD-disco-kit/FPGA-Design-disco-kit/MPFS_DISCOVERY/component/work/CORERESET/CORERESET.v"

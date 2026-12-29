@@ -16,7 +16,7 @@
 </header>
 <row>
  <cell>0.1</cell>
- <cell>Fri Dec 25 14:07:10 2026</cell>
+ <cell>Tue Dec 29 16:52:07 2026</cell>
  <cell>Designer</cell>
  <cell>2025.2</cell>
  <cell>2025.2.0.14</cell>
@@ -790,10 +790,28 @@
 </row>
 <row>
  <cell>A20</cell>
- <cell>---</cell>
+ <cell>FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY</cell>
  <cell>GPIO5PB1/CLKIN_S_7</cell>
  <cell>Bank1</cell>
- <cell>Unassigned</cell>
+ <cell>Fixed</cell>
+ <cell>LVCMOS33</cell>
+ <cell>Output</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -806,25 +824,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF</cell>
+ <cell>FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY</cell>
 </row>
 <row>
  <cell>A21</cell>
@@ -1474,10 +1474,28 @@
 </row>
 <row>
  <cell>AA17</cell>
- <cell>---</cell>
+ <cell>SPISDO</cell>
  <cell>HSIO69PB0/DQS/CCC_NW_PLL0_OUT0</cell>
  <cell>Bank0</cell>
- <cell>Unassigned</cell>
+ <cell>Assigned</cell>
+ <cell>LVCMOS18</cell>
+ <cell>Output</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>120</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -1490,25 +1508,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON</cell>
+ <cell>SPISDO</cell>
 </row>
 <row>
  <cell>AA18</cell>
@@ -2424,10 +2424,28 @@
 </row>
 <row>
  <cell>B21</cell>
- <cell>---</cell>
+ <cell>AXI4mslave0_SLAVE0_AWVALID</cell>
  <cell>GPIO5NB1</cell>
  <cell>Bank1</cell>
- <cell>Unassigned</cell>
+ <cell>Fixed</cell>
+ <cell>LVCMOS33</cell>
+ <cell>Output</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -2440,25 +2458,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF</cell>
+ <cell>AXI4mslave0_SLAVE0_AWVALID</cell>
 </row>
 <row>
  <cell>C1</cell>
@@ -4476,10 +4476,28 @@
 </row>
 <row>
  <cell>F20</cell>
- <cell>---</cell>
+ <cell>frame_valid_o</cell>
  <cell>GPIO17PB1/CCC_SE_CLKIN_S_11</cell>
  <cell>Bank1</cell>
- <cell>Unassigned</cell>
+ <cell>Fixed</cell>
+ <cell>LVCMOS33</cell>
+ <cell>Output</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -4492,32 +4510,32 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF</cell>
+ <cell>frame_valid_o</cell>
 </row>
 <row>
  <cell>F21</cell>
- <cell>---</cell>
+ <cell>w0_ack_o</cell>
  <cell>GPIO17NB1</cell>
  <cell>Bank1</cell>
- <cell>Unassigned</cell>
+ <cell>Fixed</cell>
+ <cell>LVCMOS33</cell>
+ <cell>Output</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -4530,25 +4548,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF</cell>
+ <cell>w0_ack_o</cell>
 </row>
 <row>
  <cell>G1</cell>
@@ -5084,10 +5084,28 @@
 </row>
 <row>
  <cell>G18</cell>
- <cell>---</cell>
+ <cell>write_req_o</cell>
  <cell>GPIO14NB1/DQS</cell>
  <cell>Bank1</cell>
- <cell>Unassigned</cell>
+ <cell>Fixed</cell>
+ <cell>LVCMOS33</cell>
+ <cell>Output</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -5100,25 +5118,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDDI1 through resistor (10K ohm) is allowed. CLAMP=OFF</cell>
+ <cell>write_req_o</cell>
 </row>
 <row>
  <cell>G20</cell>
@@ -9720,22 +9720,22 @@
 </row>
 <row>
  <cell>T17</cell>
- <cell>RPI_I2C_SDA</cell>
+ <cell>FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID</cell>
  <cell>HSIO55PB0/CCC_NE_PLL1_OUT1</cell>
  <cell>Bank0</cell>
- <cell>Assigned</cell>
+ <cell>Fixed</cell>
  <cell>LVCMOS18</cell>
- <cell>Inout</cell>
+ <cell>Output</cell>
  <cell>None</cell>
  <cell>No</cell>
  <cell>ON</cell>
- <cell>Up</cell>
+ <cell>None</cell>
  <cell>No</cell>
- <cell>OFF</cell>
  <cell>---</cell>
- <cell>OFF</cell>
+ <cell>---</cell>
+ <cell>---</cell>
  <cell>120</cell>
- <cell>OFF</cell>
+ <cell>---</cell>
  <cell>OFF</cell>
  <cell>8</cell>
  <cell>---</cell>
@@ -9754,7 +9754,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>RPI_I2C_SDA</cell>
+ <cell>FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID</cell>
 </row>
 <row>
  <cell>T18</cell>
@@ -11126,7 +11126,7 @@
 </row>
 <row>
  <cell>V15</cell>
- <cell>RPI_I2C_SCL</cell>
+ <cell>RPI_I2C_SDA</cell>
  <cell>HSIO75PB0/DQS/CCC_NW_PLL1_OUT0</cell>
  <cell>Bank0</cell>
  <cell>Assigned</cell>
@@ -11160,7 +11160,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>RPI_I2C_SCL</cell>
+ <cell>RPI_I2C_SDA</cell>
 </row>
 <row>
  <cell>V16</cell>
@@ -11240,10 +11240,28 @@
 </row>
 <row>
  <cell>V18</cell>
- <cell>---</cell>
+ <cell>RPI_I2C_SCL</cell>
  <cell>HSIO57PB0/DQS/CCC_NE_PLL1_OUT0</cell>
  <cell>Bank0</cell>
- <cell>Unassigned</cell>
+ <cell>Assigned</cell>
+ <cell>LVCMOS18</cell>
+ <cell>Inout</cell>
+ <cell>None</cell>
+ <cell>No</cell>
+ <cell>ON</cell>
+ <cell>Up</cell>
+ <cell>No</cell>
+ <cell>OFF</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
+ <cell>120</cell>
+ <cell>OFF</cell>
+ <cell>OFF</cell>
+ <cell>8</cell>
+ <cell>---</cell>
+ <cell>5</cell>
+ <cell>---</cell>
+ <cell>OFF</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -11256,25 +11274,7 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON</cell>
+ <cell>RPI_I2C_SCL</cell>
 </row>
 <row>
  <cell>V20</cell>
@@ -11509,7 +11509,7 @@
  <cell>SPISCLKO</cell>
  <cell>HSIO73PB0/CCC_NW_PLL1_OUT1</cell>
  <cell>Bank0</cell>
- <cell>Fixed</cell>
+ <cell>Assigned</cell>
  <cell>LVCMOS18</cell>
  <cell>Output</cell>
  <cell>None</cell>
@@ -12155,7 +12155,7 @@
  <cell>SPISS</cell>
  <cell>HSIO74PB0/CLKIN_N_2/CCC_NW_CLKIN_N_2/CCC_NW_PLL1_OUT0</cell>
  <cell>Bank0</cell>
- <cell>Fixed</cell>
+ <cell>Assigned</cell>
  <cell>LVCMOS18</cell>
  <cell>Output</cell>
  <cell>None</cell>
@@ -12304,28 +12304,10 @@
 </row>
 <row>
  <cell>Y19</cell>
- <cell>SPISDO</cell>
+ <cell>---</cell>
  <cell>HSIO67PB0/CCC_NW_PLL0_OUT1</cell>
  <cell>Bank0</cell>
- <cell>Fixed</cell>
- <cell>LVCMOS18</cell>
- <cell>Output</cell>
- <cell>None</cell>
- <cell>No</cell>
- <cell>ON</cell>
- <cell>None</cell>
- <cell>No</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>---</cell>
- <cell>120</cell>
- <cell>---</cell>
- <cell>OFF</cell>
- <cell>8</cell>
- <cell>---</cell>
- <cell>5</cell>
- <cell>---</cell>
- <cell>OFF</cell>
+ <cell>Unassigned</cell>
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
@@ -12338,7 +12320,25 @@
  <cell>---</cell>
  <cell>---</cell>
  <cell>---</cell>
- <cell>SPISDO</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>---</cell>
+ <cell>DNC, LiberoSOC Defined High-Z with weak pull up ON. Connection to VDD18 through resistor (10K ohm) is allowed. CLAMP=ON</cell>
 </row>
 <row>
  <cell>Y20</cell>
