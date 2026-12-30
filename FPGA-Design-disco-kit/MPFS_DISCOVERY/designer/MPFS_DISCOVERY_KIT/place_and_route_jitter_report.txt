@@ -1,7 +1,7 @@
 Jitter Estimation Report
 ========================
 
-Date           : Tue Oct  6 15:01:50 2026
+Date           : Wed Dec 30 12:27:35 2026
 Libero version : 2025.2.0.14
 Design         : MPFS_DISCOVERY_KIT
 Family         : PolarFireSoC
@@ -15,31 +15,15 @@ System Jitter Calculation
 -------------------------
 
 Worst aggressor based on load:    REF_CLK_50MHz
-System jitter (worst aggressor):  0.052 ns
+System jitter (worst aggressor):  0.098 ns
 
 
 Jitter Calculation per Clock Domain
 -----------------------------------
 
-Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3
-
- (1) System jitter (worst aggressor):              0.052 ns
- (2) PLL jitter:                                   0.135 ns
-
-     Resulting clock jitter (max of (1) and (2)):  0.135 ns
-
-
-Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2
-
- (1) System jitter (worst aggressor):              0.052 ns
- (2) PLL jitter:                                   0.135 ns
-
-     Resulting clock jitter (max of (1) and (2)):  0.135 ns
-
-
 Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1
 
- (1) System jitter (worst aggressor):              0.052 ns
+ (1) System jitter (worst aggressor):              0.098 ns
  (2) PLL jitter:                                   0.135 ns
 
      Resulting clock jitter (max of (1) and (2)):  0.135 ns
@@ -47,17 +31,55 @@ Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1
 
 Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0
 
- (1) System jitter (worst aggressor):              0.052 ns
+ (1) System jitter (worst aggressor):              0.098 ns
  (2) PLL jitter:                                   0.135 ns
 
      Resulting clock jitter (max of (1) and (2)):  0.135 ns
 
 
+Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3
+
+ (1) System jitter (worst aggressor):              0.098 ns
+ (2) PLL jitter:                                   0.135 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.135 ns
+
+
+Clock: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2
+
+ (1) System jitter (worst aggressor):              0.098 ns
+ (2) PLL jitter:                                   0.135 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.135 ns
+
+
+Clock: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0
+
+ (1) System jitter (worst aggressor):              0.098 ns
+ (2) PLL jitter:                                   0.135 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.135 ns
+
+
+Clock: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV
+
+ (1) System jitter (worst aggressor):              0.098 ns
+ (2) Master Clock jitter:                          0.098 ns
+
+     Resulting clock jitter (max of (1) and (2)):  0.098 ns
+
+
 Clock: REF_CLK_50MHz
 
- (1) System jitter (worst aggressor):              0.052 ns
+ (1) System jitter (worst aggressor):              0.098 ns
  (2) Input jitter:                                 0.000 ns
 
-     Resulting clock jitter (max of (1) and (2)):  0.052 ns
+     Resulting clock jitter (max of (1) and (2)):  0.098 ns
+
+
+Clock: CAM1_RX_CLK_P
+
+     System jitter (worst aggressor):              0.098 ns
+     Resulting clock jitter:                       0.098 ns
 
 

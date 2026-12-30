@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Tue Dec 29 16:15:59 2026
+// Created by SmartDesign Wed Dec 30 11:54:28 2026
 // Version: 2025.2 2025.2.0.14
 //////////////////////////////////////////////////////////////////////
 
@@ -60,10 +60,7 @@ module CAMERA_DDR(
     AXI4mslave0_SLAVE0_WLAST,
     AXI4mslave0_SLAVE0_WSTRB,
     AXI4mslave0_SLAVE0_WUSER,
-    AXI4mslave0_SLAVE0_WVALID,
-    frame_valid_o,
-    w0_ack_o,
-    write_req_o
+    AXI4mslave0_SLAVE0_WVALID
 );
 
 //--------------------------------------------------------------------
@@ -124,9 +121,6 @@ output        AXI4mslave0_SLAVE0_WLAST;
 output [7:0]  AXI4mslave0_SLAVE0_WSTRB;
 output [0:0]  AXI4mslave0_SLAVE0_WUSER;
 output        AXI4mslave0_SLAVE0_WVALID;
-output        frame_valid_o;
-output        w0_ack_o;
-output        write_req_o;
 //--------------------------------------------------------------------
 // Nets
 //--------------------------------------------------------------------
@@ -219,7 +213,7 @@ wire           AXI4mslave0_SLAVE0_WREADY;
 wire   [7:0]   FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WSTRB;
 wire   [0:0]   FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WUSER;
 wire           FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID;
-wire           frame_valid_o_net_0;
+wire           frame_valid_o;
 wire   [31:0]  IMX219_IF_TOP_0_c1_data_out_o;
 wire           IMX219_IF_TOP_0_CAMCLK_RESET_N;
 wire           IMX219_IF_TOP_0_line_valid_o;
@@ -230,8 +224,8 @@ wire   [31:0]  line_smoother_0_data_o;
 wire           line_smoother_0_frame_valid_o;
 wire           line_smoother_0_line_valid_o;
 wire   [1:0]   RXD_N;
-wire           w0_ack_o_net_0;
-wire           write_req_o_net_0;
+wire           w0_ack_o;
+wire           write_req_o;
 wire           FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWVALID_net_0;
 wire           FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST_net_0;
 wire           FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID_net_0;
@@ -263,9 +257,6 @@ wire   [3:0]   FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARREGION_net_0;
 wire   [0:0]   FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWUSER_net_0;
 wire   [0:0]   FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WUSER_net_0;
 wire   [0:0]   FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER_net_0;
-wire           frame_valid_o_net_1;
-wire           write_req_o_net_1;
-wire           w0_ack_o_net_1;
 wire   [15:8]  beats_to_write_o_slice_0;
 wire   [15:0]  beats_to_write_o_net_0;
 //--------------------------------------------------------------------
@@ -357,12 +348,6 @@ assign FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WUSER_net_0[0]  = FIC2_CAM_INTERC
 assign AXI4mslave0_SLAVE0_WUSER[0:0]                           = FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WUSER_net_0[0];
 assign FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER_net_0[0] = FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER[0];
 assign AXI4mslave0_SLAVE0_ARUSER[0:0]                          = FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER_net_0[0];
-assign frame_valid_o_net_1                                     = frame_valid_o_net_0;
-assign frame_valid_o                                           = frame_valid_o_net_1;
-assign write_req_o_net_1                                       = write_req_o_net_0;
-assign write_req_o                                             = write_req_o_net_1;
-assign w0_ack_o_net_1                                          = w0_ack_o_net_0;
-assign w0_ack_o                                                = w0_ack_o_net_1;
 //--------------------------------------------------------------------
 // Slices assignments
 //--------------------------------------------------------------------
@@ -379,7 +364,7 @@ DDR_AXI4_ARBITER_PF_C0 DDR_AXI4_ARBITER_PF_C0_0(
         .ddr_ctrl_ready_i ( DDR_AXI4_ARBITER_PF_C0_0_pin_ddr_ctrl_ready_i ),
         .r0_req_i         ( GND_net ),
         .w0_data_valid_i  ( DDR_Write_0_rdata_rdy_o ),
-        .w0_req_i         ( write_req_o_net_0 ),
+        .w0_req_i         ( write_req_o ),
         .awready          ( FIC2_CAM_INTERCONNECT_0_MASTER0_AWREADY ),
         .wready           ( FIC2_CAM_INTERCONNECT_0_MASTER0_WREADY ),
         .bvalid           ( FIC2_CAM_INTERCONNECT_0_MASTER0_BVALID ),
@@ -400,7 +385,7 @@ DDR_AXI4_ARBITER_PF_C0 DDR_AXI4_ARBITER_PF_C0_0(
         .r0_ack_o         (  ),
         .r0_data_valid_o  (  ),
         .r0_done_o        (  ),
-        .w0_ack_o         ( w0_ack_o_net_0 ),
+        .w0_ack_o         ( w0_ack_o ),
         .w0_done_o        ( DDR_AXI4_ARBITER_PF_C0_0_w0_done_o ),
         .awvalid          ( DDR_AXI4_ARBITER_PF_C0_0_awvalid ),
         .wlast            ( DDR_AXI4_ARBITER_PF_C0_0_wlast ),
@@ -437,14 +422,14 @@ DDR_Write DDR_Write_0(
         .frame_valid_i        ( line_smoother_0_frame_valid_o ),
         .parallel_clk_i       ( IMX219_IF_TOP_0_PARALLEL_CLOCK ),
         .reset_i              ( IMX219_IF_TOP_0_CAMCLK_RESET_N ),
-        .write_ackn_i         ( w0_ack_o_net_0 ),
+        .write_ackn_i         ( w0_ack_o ),
         .write_done_i         ( DDR_AXI4_ARBITER_PF_C0_0_w0_done_o ),
         .bayer_format         ( bayer_format_const_net_0 ),
         .data_i               ( line_smoother_0_data_o ),
         .frame_ddr_addr_i     ( frame_ddr_addr_i_const_net_0 ),
         // Outputs
         .rdata_rdy_o          ( DDR_Write_0_rdata_rdy_o ),
-        .write_req_o          ( write_req_o_net_0 ),
+        .write_req_o          ( write_req_o ),
         .beats_to_write_o     ( beats_to_write_o_net_0 ),
         .display_frame_addr_o (  ),
         .rdata_o              ( DDR_Write_0_rdata_o ),
@@ -566,7 +551,7 @@ IMX219_IF_TOP IMX219_IF_TOP_0(
         .PARALLEL_CLOCK  ( IMX219_IF_TOP_0_PARALLEL_CLOCK ),
         .frame_end_o     (  ),
         .frame_start_o   (  ),
-        .frame_valid_o   ( frame_valid_o_net_0 ),
+        .frame_valid_o   ( frame_valid_o ),
         .line_valid_o    ( IMX219_IF_TOP_0_line_valid_o ),
         .pll_lock_o      (  ),
         .training_done_o (  ),
@@ -578,7 +563,7 @@ line_smoother line_smoother_0(
         // Inputs
         .clk           ( IMX219_IF_TOP_0_PARALLEL_CLOCK ),
         .reset_n       ( IMX219_IF_TOP_0_CAMCLK_RESET_N ),
-        .frame_valid_i ( frame_valid_o_net_0 ),
+        .frame_valid_i ( frame_valid_o ),
         .line_valid_i  ( IMX219_IF_TOP_0_line_valid_o ),
         .data_i        ( IMX219_IF_TOP_0_c1_data_out_o ),
         // Outputs

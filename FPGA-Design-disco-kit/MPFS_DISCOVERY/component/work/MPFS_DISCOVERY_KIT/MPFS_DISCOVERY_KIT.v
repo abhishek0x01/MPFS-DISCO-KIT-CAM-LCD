@@ -1,5 +1,5 @@
 //////////////////////////////////////////////////////////////////////
-// Created by SmartDesign Tue Dec 29 10:57:37 2026
+// Created by SmartDesign Wed Dec 30 11:54:43 2026
 // Version: 2025.2 2025.2.0.14
 //////////////////////////////////////////////////////////////////////
 
@@ -38,7 +38,6 @@ module MPFS_DISCOVERY_KIT(
     // Outputs
     A,
     ACT_N,
-    AXI4mslave0_SLAVE0_AWVALID,
     BA,
     BG0,
     CAS_N,
@@ -47,8 +46,6 @@ module MPFS_DISCOVERY_KIT(
     CKE0,
     CS0_N,
     DM,
-    FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY,
-    FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID,
     FTDI_UART_D_RXD,
     GPIO_1_20_OUT,
     GPIO_1_9_OUT,
@@ -85,15 +82,12 @@ module MPFS_DISCOVERY_KIT(
     VSC_RESETN,
     VSC_TXDIS_SRESETN,
     WE_N,
-    frame_valid_o,
     lcd_cs,
     lcd_d,
     lcd_rd,
     lcd_rs,
     lcd_rst,
     lcd_wr,
-    w0_ack_o,
-    write_req_o,
     // Inouts
     CAM_EN,
     CAM_GPIO,
@@ -153,7 +147,6 @@ input         mBUS_INT;
 //--------------------------------------------------------------------
 output [13:0] A;
 output        ACT_N;
-output        AXI4mslave0_SLAVE0_AWVALID;
 output [1:0]  BA;
 output        BG0;
 output        CAS_N;
@@ -162,8 +155,6 @@ output        CK0_N;
 output        CKE0;
 output        CS0_N;
 output [1:0]  DM;
-output        FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY;
-output        FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID;
 output        FTDI_UART_D_RXD;
 output        GPIO_1_20_OUT;
 output        GPIO_1_9_OUT;
@@ -200,15 +191,12 @@ output        SPI_1_DO;
 output        VSC_RESETN;
 output        VSC_TXDIS_SRESETN;
 output        WE_N;
-output        frame_valid_o;
 output        lcd_cs;
 output [7:0]  lcd_d;
 output        lcd_rd;
 output        lcd_rs;
 output        lcd_rst;
 output        lcd_wr;
-output        w0_ack_o;
-output        write_req_o;
 //--------------------------------------------------------------------
 // Inout
 //--------------------------------------------------------------------
@@ -238,7 +226,7 @@ inout         SPI_1_SS0;
 //--------------------------------------------------------------------
 wire   [13:0] A_net_0;
 wire          ACT_N_net_0;
-wire          AXI4mslave0_SLAVE0_AWVALID_net_0;
+wire          AXI4mslave0_SLAVE0_AWVALID;
 wire   [1:0]  BA_net_0;
 wire          BG0_net_0;
 wire          CAM1_RX_CLK_N;
@@ -351,7 +339,6 @@ wire          FIC_3_PERIPHERALS_0_OVERFLOW;
 wire          FIC_3_PERIPHERALS_0_PARITY_ERR;
 wire          FIC_3_PERIPHERALS_0_RXRDY;
 wire          FIC_3_PERIPHERALS_0_TXRDY;
-wire          frame_valid_o_net_0;
 wire          FTDI_UART_D_RXD_net_0;
 wire          FTDI_UART_D_TXD;
 wire          GPIO_1_9_OUT_net_0;
@@ -474,9 +461,7 @@ wire          SPISCLKO_net_0;
 wire          SPISDO_net_0;
 wire          SPISS_net_0;
 wire          SWITCH2;
-wire          w0_ack_o_net_0;
 wire          WE_N_net_0;
-wire          write_req_o_net_0;
 wire          ACT_N_net_1;
 wire          BG0_net_1;
 wire          CAS_N_net_1;
@@ -525,12 +510,6 @@ wire   [13:0] A_net_1;
 wire   [1:0]  BA_net_1;
 wire   [1:0]  DM_net_1;
 wire   [7:0]  lcd_d_net_1;
-wire          write_req_o_net_1;
-wire          frame_valid_o_net_1;
-wire          w0_ack_o_net_1;
-wire          AXI4mslave0_SLAVE0_AWVALID_net_1;
-wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID_net_0;
-wire          CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY_net_0;
 wire   [6:0]  GPIO_OUT_net_0;
 wire   [63:0] MSS_INT_F2M_net_0;
 //--------------------------------------------------------------------
@@ -706,121 +685,109 @@ assign SWITCH1_IN_POST_INV8_0 = ~ SWITCH1;
 //--------------------------------------------------------------------
 // TieOff assignments
 //--------------------------------------------------------------------
-assign MBUS_AN                                                            = 1'b1;
-assign MBUS_RST                                                           = 1'b1;
-assign VSC_RESETN                                                         = 1'b1;
-assign VSC_TXDIS_SRESETN                                                  = 1'b1;
+assign MBUS_AN               = 1'b1;
+assign MBUS_RST              = 1'b1;
+assign VSC_RESETN            = 1'b1;
+assign VSC_TXDIS_SRESETN     = 1'b1;
 //--------------------------------------------------------------------
 // Top level output port assignments
 //--------------------------------------------------------------------
-assign ACT_N_net_1                                                        = ACT_N_net_0;
-assign ACT_N                                                              = ACT_N_net_1;
-assign BG0_net_1                                                          = BG0_net_0;
-assign BG0                                                                = BG0_net_1;
-assign CAS_N_net_1                                                        = CAS_N_net_0;
-assign CAS_N                                                              = CAS_N_net_1;
-assign CK0_N_net_1                                                        = CK0_N_net_0;
-assign CK0_N                                                              = CK0_N_net_1;
-assign CK0_net_1                                                          = CK0_net_0;
-assign CK0                                                                = CK0_net_1;
-assign CKE0_net_1                                                         = CKE0_net_0;
-assign CKE0                                                               = CKE0_net_1;
-assign CS0_N_net_1                                                        = CS0_N_net_0;
-assign CS0_N                                                              = CS0_N_net_1;
-assign FTDI_UART_D_RXD_net_1                                              = FTDI_UART_D_RXD_net_0;
-assign FTDI_UART_D_RXD                                                    = FTDI_UART_D_RXD_net_1;
-assign GPIO_1_20_OUT_net_1                                                = GPIO_1_20_OUT_net_0;
-assign GPIO_1_20_OUT                                                      = GPIO_1_20_OUT_net_1;
-assign GPIO_1_9_OUT_net_1                                                 = GPIO_1_9_OUT_net_0;
-assign GPIO_1_9_OUT                                                       = GPIO_1_9_OUT_net_1;
-assign LED1_net_1                                                         = LED1_net_0;
-assign LED1                                                               = LED1_net_1;
-assign LED2_net_1                                                         = LED2_net_0;
-assign LED2                                                               = LED2_net_1;
-assign LED3_net_1                                                         = LED3_net_0;
-assign LED3                                                               = LED3_net_1;
-assign LED4_net_1                                                         = LED4_net_0;
-assign LED4                                                               = LED4_net_1;
-assign LED5_net_1                                                         = LED5_net_0;
-assign LED5                                                               = LED5_net_1;
-assign LED6_net_1                                                         = LED6_net_0;
-assign LED6                                                               = LED6_net_1;
-assign LED7_net_1                                                         = LED7_net_0;
-assign LED7                                                               = LED7_net_1;
-assign MAC_0_MDC_net_1                                                    = MAC_0_MDC_net_0;
-assign MAC_0_MDC                                                          = MAC_0_MDC_net_1;
-assign MBUS_PWM_net_1                                                     = MBUS_PWM_net_0;
-assign MBUS_PWM                                                           = MBUS_PWM_net_1;
-assign MBUS_SPI_MOSI_net_1                                                = MBUS_SPI_MOSI_net_0;
-assign MBUS_SPI_MOSI                                                      = MBUS_SPI_MOSI_net_1;
-assign MBUS_UART_RXD_net_1                                                = MBUS_UART_RXD_net_0;
-assign MBUS_UART_RXD                                                      = MBUS_UART_RXD_net_1;
-assign MMUART_1_TXD_net_1                                                 = MMUART_1_TXD_net_0;
-assign MMUART_1_TXD                                                       = MMUART_1_TXD_net_1;
-assign MMUART_4_TXD_net_1                                                 = MMUART_4_TXD_net_0;
-assign MMUART_4_TXD                                                       = MMUART_4_TXD_net_1;
-assign ODT0_net_1                                                         = ODT0_net_0;
-assign ODT0                                                               = ODT0_net_1;
-assign RAS_N_net_1                                                        = RAS_N_net_0;
-assign RAS_N                                                              = RAS_N_net_1;
-assign RESET_N_net_1                                                      = RESET_N_net_0;
-assign RESET_N                                                            = RESET_N_net_1;
-assign SD_CLK_net_1                                                       = SD_CLK_net_0;
-assign SD_CLK                                                             = SD_CLK_net_1;
-assign SD_VOLT_CMD_DIR_net_1                                              = SD_VOLT_CMD_DIR_net_0;
-assign SD_VOLT_CMD_DIR                                                    = SD_VOLT_CMD_DIR_net_1;
-assign SD_VOLT_DIR_0_net_1                                                = SD_VOLT_DIR_0_net_0;
-assign SD_VOLT_DIR_0                                                      = SD_VOLT_DIR_0_net_1;
-assign SD_VOLT_DIR_1_3_net_1                                              = SD_VOLT_DIR_1_3_net_0;
-assign SD_VOLT_DIR_1_3                                                    = SD_VOLT_DIR_1_3_net_1;
-assign SD_VOLT_EN_net_1                                                   = SD_VOLT_EN_net_0;
-assign SD_VOLT_EN                                                         = SD_VOLT_EN_net_1;
-assign SD_VOLT_SEL_net_1                                                  = SD_VOLT_SEL_net_0;
-assign SD_VOLT_SEL                                                        = SD_VOLT_SEL_net_1;
-assign SGMII_TX0_N_net_1                                                  = SGMII_TX0_N_net_0;
-assign SGMII_TX0_N                                                        = SGMII_TX0_N_net_1;
-assign SGMII_TX0_P_net_1                                                  = SGMII_TX0_P_net_0;
-assign SGMII_TX0_P                                                        = SGMII_TX0_P_net_1;
-assign SPISCLKO_net_1                                                     = SPISCLKO_net_0;
-assign SPISCLKO                                                           = SPISCLKO_net_1;
-assign SPISDO_net_1                                                       = SPISDO_net_0;
-assign SPISDO                                                             = SPISDO_net_1;
-assign SPISS_net_1                                                        = SPISS_net_0;
-assign SPISS                                                              = SPISS_net_1;
-assign SPI_1_DO_net_1                                                     = SPI_1_DO_net_0;
-assign SPI_1_DO                                                           = SPI_1_DO_net_1;
-assign WE_N_net_1                                                         = WE_N_net_0;
-assign WE_N                                                               = WE_N_net_1;
-assign lcd_rd_net_1                                                       = lcd_rd_net_0;
-assign lcd_rd                                                             = lcd_rd_net_1;
-assign lcd_rst_net_1                                                      = lcd_rst_net_0;
-assign lcd_rst                                                            = lcd_rst_net_1;
-assign lcd_cs_net_1                                                       = lcd_cs_net_0;
-assign lcd_cs                                                             = lcd_cs_net_1;
-assign lcd_rs_net_1                                                       = lcd_rs_net_0;
-assign lcd_rs                                                             = lcd_rs_net_1;
-assign lcd_wr_net_1                                                       = lcd_wr_net_0;
-assign lcd_wr                                                             = lcd_wr_net_1;
-assign A_net_1                                                            = A_net_0;
-assign A[13:0]                                                            = A_net_1;
-assign BA_net_1                                                           = BA_net_0;
-assign BA[1:0]                                                            = BA_net_1;
-assign DM_net_1                                                           = DM_net_0;
-assign DM[1:0]                                                            = DM_net_1;
-assign lcd_d_net_1                                                        = lcd_d_net_0;
-assign lcd_d[7:0]                                                         = lcd_d_net_1;
-assign write_req_o_net_1                                                  = write_req_o_net_0;
-assign write_req_o                                                        = write_req_o_net_1;
-assign frame_valid_o_net_1                                                = frame_valid_o_net_0;
-assign frame_valid_o                                                      = frame_valid_o_net_1;
-assign w0_ack_o_net_1                                                     = w0_ack_o_net_0;
-assign w0_ack_o                                                           = w0_ack_o_net_1;
-assign AXI4mslave0_SLAVE0_AWVALID_net_1                                   = AXI4mslave0_SLAVE0_AWVALID_net_0;
-assign AXI4mslave0_SLAVE0_AWVALID                                         = AXI4mslave0_SLAVE0_AWVALID_net_1;
-assign CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID_net_0  = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID;
-assign FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BVALID                              = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BVALID_net_0;
-assign CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY_net_0 = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY;
-assign FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWREADY                             = CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWREADY_net_0;
+assign ACT_N_net_1           = ACT_N_net_0;
+assign ACT_N                 = ACT_N_net_1;
+assign BG0_net_1             = BG0_net_0;
+assign BG0                   = BG0_net_1;
+assign CAS_N_net_1           = CAS_N_net_0;
+assign CAS_N                 = CAS_N_net_1;
+assign CK0_N_net_1           = CK0_N_net_0;
+assign CK0_N                 = CK0_N_net_1;
+assign CK0_net_1             = CK0_net_0;
+assign CK0                   = CK0_net_1;
+assign CKE0_net_1            = CKE0_net_0;
+assign CKE0                  = CKE0_net_1;
+assign CS0_N_net_1           = CS0_N_net_0;
+assign CS0_N                 = CS0_N_net_1;
+assign FTDI_UART_D_RXD_net_1 = FTDI_UART_D_RXD_net_0;
+assign FTDI_UART_D_RXD       = FTDI_UART_D_RXD_net_1;
+assign GPIO_1_20_OUT_net_1   = GPIO_1_20_OUT_net_0;
+assign GPIO_1_20_OUT         = GPIO_1_20_OUT_net_1;
+assign GPIO_1_9_OUT_net_1    = GPIO_1_9_OUT_net_0;
+assign GPIO_1_9_OUT          = GPIO_1_9_OUT_net_1;
+assign LED1_net_1            = LED1_net_0;
+assign LED1                  = LED1_net_1;
+assign LED2_net_1            = LED2_net_0;
+assign LED2                  = LED2_net_1;
+assign LED3_net_1            = LED3_net_0;
+assign LED3                  = LED3_net_1;
+assign LED4_net_1            = LED4_net_0;
+assign LED4                  = LED4_net_1;
+assign LED5_net_1            = LED5_net_0;
+assign LED5                  = LED5_net_1;
+assign LED6_net_1            = LED6_net_0;
+assign LED6                  = LED6_net_1;
+assign LED7_net_1            = LED7_net_0;
+assign LED7                  = LED7_net_1;
+assign MAC_0_MDC_net_1       = MAC_0_MDC_net_0;
+assign MAC_0_MDC             = MAC_0_MDC_net_1;
+assign MBUS_PWM_net_1        = MBUS_PWM_net_0;
+assign MBUS_PWM              = MBUS_PWM_net_1;
+assign MBUS_SPI_MOSI_net_1   = MBUS_SPI_MOSI_net_0;
+assign MBUS_SPI_MOSI         = MBUS_SPI_MOSI_net_1;
+assign MBUS_UART_RXD_net_1   = MBUS_UART_RXD_net_0;
+assign MBUS_UART_RXD         = MBUS_UART_RXD_net_1;
+assign MMUART_1_TXD_net_1    = MMUART_1_TXD_net_0;
+assign MMUART_1_TXD          = MMUART_1_TXD_net_1;
+assign MMUART_4_TXD_net_1    = MMUART_4_TXD_net_0;
+assign MMUART_4_TXD          = MMUART_4_TXD_net_1;
+assign ODT0_net_1            = ODT0_net_0;
+assign ODT0                  = ODT0_net_1;
+assign RAS_N_net_1           = RAS_N_net_0;
+assign RAS_N                 = RAS_N_net_1;
+assign RESET_N_net_1         = RESET_N_net_0;
+assign RESET_N               = RESET_N_net_1;
+assign SD_CLK_net_1          = SD_CLK_net_0;
+assign SD_CLK                = SD_CLK_net_1;
+assign SD_VOLT_CMD_DIR_net_1 = SD_VOLT_CMD_DIR_net_0;
+assign SD_VOLT_CMD_DIR       = SD_VOLT_CMD_DIR_net_1;
+assign SD_VOLT_DIR_0_net_1   = SD_VOLT_DIR_0_net_0;
+assign SD_VOLT_DIR_0         = SD_VOLT_DIR_0_net_1;
+assign SD_VOLT_DIR_1_3_net_1 = SD_VOLT_DIR_1_3_net_0;
+assign SD_VOLT_DIR_1_3       = SD_VOLT_DIR_1_3_net_1;
+assign SD_VOLT_EN_net_1      = SD_VOLT_EN_net_0;
+assign SD_VOLT_EN            = SD_VOLT_EN_net_1;
+assign SD_VOLT_SEL_net_1     = SD_VOLT_SEL_net_0;
+assign SD_VOLT_SEL           = SD_VOLT_SEL_net_1;
+assign SGMII_TX0_N_net_1     = SGMII_TX0_N_net_0;
+assign SGMII_TX0_N           = SGMII_TX0_N_net_1;
+assign SGMII_TX0_P_net_1     = SGMII_TX0_P_net_0;
+assign SGMII_TX0_P           = SGMII_TX0_P_net_1;
+assign SPISCLKO_net_1        = SPISCLKO_net_0;
+assign SPISCLKO              = SPISCLKO_net_1;
+assign SPISDO_net_1          = SPISDO_net_0;
+assign SPISDO                = SPISDO_net_1;
+assign SPISS_net_1           = SPISS_net_0;
+assign SPISS                 = SPISS_net_1;
+assign SPI_1_DO_net_1        = SPI_1_DO_net_0;
+assign SPI_1_DO              = SPI_1_DO_net_1;
+assign WE_N_net_1            = WE_N_net_0;
+assign WE_N                  = WE_N_net_1;
+assign lcd_rd_net_1          = lcd_rd_net_0;
+assign lcd_rd                = lcd_rd_net_1;
+assign lcd_rst_net_1         = lcd_rst_net_0;
+assign lcd_rst               = lcd_rst_net_1;
+assign lcd_cs_net_1          = lcd_cs_net_0;
+assign lcd_cs                = lcd_cs_net_1;
+assign lcd_rs_net_1          = lcd_rs_net_0;
+assign lcd_rs                = lcd_rs_net_1;
+assign lcd_wr_net_1          = lcd_wr_net_0;
+assign lcd_wr                = lcd_wr_net_1;
+assign A_net_1               = A_net_0;
+assign A[13:0]               = A_net_1;
+assign BA_net_1              = BA_net_0;
+assign BA[1:0]               = BA_net_1;
+assign DM_net_1              = DM_net_0;
+assign DM[1:0]               = DM_net_1;
+assign lcd_d_net_1           = lcd_d_net_0;
+assign lcd_d[7:0]            = lcd_d_net_1;
 //--------------------------------------------------------------------
 // Slices assignments
 //--------------------------------------------------------------------
@@ -936,7 +903,7 @@ CAMERA_DDR CAMERA_DDR_1(
         .AXI4mslave0_SLAVE0_BUSER                      ( GND_net ), // tied to 1'b0 from definition
         .AXI4mslave0_SLAVE0_RUSER                      ( GND_net ), // tied to 1'b0 from definition
         // Outputs
-        .AXI4mslave0_SLAVE0_AWVALID                    ( AXI4mslave0_SLAVE0_AWVALID_net_0 ),
+        .AXI4mslave0_SLAVE0_AWVALID                    ( AXI4mslave0_SLAVE0_AWVALID ),
         .AXI4mslave0_SLAVE0_WLAST                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST ),
         .AXI4mslave0_SLAVE0_WVALID                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID ),
         .AXI4mslave0_SLAVE0_BREADY                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY ),
@@ -966,10 +933,7 @@ CAMERA_DDR CAMERA_DDR_1(
         .AXI4mslave0_SLAVE0_ARREGION                   ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARREGION ),
         .AXI4mslave0_SLAVE0_AWUSER                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWUSER ),
         .AXI4mslave0_SLAVE0_WUSER                      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WUSER ),
-        .AXI4mslave0_SLAVE0_ARUSER                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER ),
-        .frame_valid_o                                 ( frame_valid_o_net_0 ),
-        .write_req_o                                   ( write_req_o_net_0 ),
-        .w0_ack_o                                      ( w0_ack_o_net_0 ) 
+        .AXI4mslave0_SLAVE0_ARUSER                     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_ARUSER ) 
         );
 
 //--------CLOCKS_AND_RESETS
@@ -1194,7 +1158,7 @@ MSS_WRAPPER MSS_WRAPPER_0(
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_ARVALID    ( GND_net ), // tied to 1'b0 from definition
         .FIC_1_AXI4_TARGET_FIC_1_AXI4_S_RREADY     ( GND_net ), // tied to 1'b0 from definition
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWLOCK     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_AWLOCK_0 ),
-        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWVALID    ( AXI4mslave0_SLAVE0_AWVALID_net_0 ),
+        .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_AWVALID    ( AXI4mslave0_SLAVE0_AWVALID ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WLAST      ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WLAST ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_WVALID     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_WVALID ),
         .FIC_2_AXI4_TARGET_FIC_2_AXI4_S_BREADY     ( CAMERA_DDR_1_FIC2_CAM_INTERCONNECT_0_pin_AXI4mslave0_BREADY ),

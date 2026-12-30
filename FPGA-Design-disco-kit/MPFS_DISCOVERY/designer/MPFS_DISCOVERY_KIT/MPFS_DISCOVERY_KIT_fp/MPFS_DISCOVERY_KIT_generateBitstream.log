@@ -1,15 +1,15 @@
 Software Version: 2025.2.0.14
 Opened 'C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT_fp\MPFS_DISCOVERY_KIT.pro'
 PDB file 'C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.pdb' has been loaded successfully.
-DESIGN : MPFS_DISCOVERY_KIT;  CHECKSUM : 60A5;  PDB_VERSION : 1.9
+DESIGN : MPFS_DISCOVERY_KIT;  CHECKSUM : B4FC;  PDB_VERSION : 1.9
 Info: Programming Interface selected is JTAG.
 Info: Design version: 0
 File/Folder 'C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.ppd' will be overwritten.
 Successfully exported PPD file for currently secured device: 'C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.ppd'; file programs Fabric and sNVM.
-Fabric component bitstream digest: 986a5fd83de3ced730a61c909cc42700944bd64dc59e22957bab83e43117a168
+Fabric component bitstream digest: c4012f4f2e1a769c1b2f0b39b600070290930fbe813485b18522fe2fa85eadf0
 sNVM component bitstream digest: b0a9e2be29f47fa951a6a131a8dd9a9016e5ba87de5833c742b7f654428ea6e7
-Entire bitstream digest: 7624512a871cebbfad611b10061a7133d606d49b42a56761b779ba0e0b659a66
-Finished: Tue Dec 29 16:57:53 2026 (Elapsed time 00:00:21)
+Entire bitstream digest: d23b775c458cfd569ff51217e0a35d01d220a5fa40746de63772006fac97cf60
+Finished: Wed Dec 30 14:20:40 2026 (Elapsed time 00:00:21)
 
 Project saved.
 Project closed.

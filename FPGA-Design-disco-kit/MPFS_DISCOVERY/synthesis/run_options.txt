@@ -1,7 +1,7 @@
 #--  Synopsys, Inc.
 #--  Version W-2025.03M-SP1-1
 #--  Project file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\run_options.txt
-#--  Written on Tue Dec 29 16:23:36 2026
+#--  Written on Wed Dec 30 12:20:56 2026
 
 
 #project files

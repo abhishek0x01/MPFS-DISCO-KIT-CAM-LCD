@@ -11,5 +11,10 @@
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance rdCmdFifoWriteCtrl.CmdFifoWrData[4] (in view: work.caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_cmdfifowritectrl.v":522:3:522:8|Removing sequential instance rdCmdFifoWriteCtrl.fixed_flag (in view: work.caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_hold_reg_rd.v":79:2:79:7|Removing sequential instance genblk1\.caxi4interconnect_DWC_DownConv_Hold_Reg_Rd.slaveSize_one_hot_hold[4] (in view: work.caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_(verilog)) because it does not drive other instances.
+@N: MT615 |Found clock REF_CLK_50MHz with period 20.00ns 
+@N: MT615 |Found clock CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0 with period 8.00ns 
+@N: MT615 |Found clock CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1 with period 8.00ns 
+@N: MT615 |Found clock CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2 with period 8.00ns 
+@N: MT615 |Found clock CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3 with period 20.00ns 
 @N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
 @N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.

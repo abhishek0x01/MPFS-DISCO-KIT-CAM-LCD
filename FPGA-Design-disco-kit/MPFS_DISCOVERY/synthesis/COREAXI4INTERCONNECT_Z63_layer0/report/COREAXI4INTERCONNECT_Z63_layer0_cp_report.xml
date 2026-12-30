@@ -13,7 +13,7 @@ The file contains the information about all compile points from mapper to be dis
 <data>
 <value>COREAXI4INTERCONNECT_Z63_layer0</value>
 <report_link name="Report">
-<data>C:\discovery-kit-reference-design-LCD-LVGL\MPFS_DISCOVERY\synthesis\COREAXI4INTERCONNECT_Z63_layer0\COREAXI4INTERCONNECT_Z63_layer0.srr</data>
+<data>C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\COREAXI4INTERCONNECT_Z63_layer0\COREAXI4INTERCONNECT_Z63_layer0.srr</data>
 </report_link>
 </data>
 <data>Remapped</data>

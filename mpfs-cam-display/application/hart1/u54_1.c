@@ -5,13 +5,12 @@
  *
  * @file u54_1.c
  * @author Abhishek
- * @brief Application code running on u54_1
- *        (Parallel LCD Demo + IMX219 Camera Enable/I2C1 + FIC_2 DDR4 -> LCD)
+ * @brief PolarFire SoC Parallel LCD + IMX219 Camera Controller (GUI-controlled)
  *
  */
 
+#include <stddef.h>
 #include <stdint.h>
-#include "stdlib.h"
 #include "mpfs_hal/mss_hal.h"
 #include "drivers/mss/mss_mmuart/mss_uart.h"
 #include "drivers/mss/mss_gpio/mss_gpio.h"
@@ -21,33 +20,22 @@
 
 extern struct mss_uart_instance *p_uartmap_u54_1;
 
-const uint8_t g_message1[] =
-    "\r\n\r\n\r\n **** PolarFire SoC Parallel LCD + IMX219 Camera Demo ****\r\n\r\n";
+/* UART command parser buffers ("!<cmd>\n") */
+#define RX_BUFF_SIZE  32U
+#define CMD_BUFF_SIZE 24U
 
-const uint8_t g_message2[] = "\r\n\
- ______________________________________________\r\n\
-|      PolarFire SoC LCD & Camera Panel        |\r\n\
-| Menu:                                        |\r\n\
-| 1. Display Color Bars                        |\r\n\
-| 2. Display Black Screen                      |\r\n\
-| 3. Probe IMX219 Chip ID (I2C1 @ 0x10)        |\r\n\
-| 4. Init & Start IMX219 (1280x720 RAW10, 2-ln)|\r\n\
-| 5. Start IMX219 Test Pattern (Color Bars)    |\r\n\
-| 6. Stop IMX219 Stream                        |\r\n\
-| 7. Check DDR4 Rows (0x88000000 FB0..FB3)     |\r\n\
-| 8. Repeat 50 I2C1 Probes (Scope Capture)     |\r\n\
-| 9. Scan I2C1 Bus (0x08..0x77)                |\r\n\
-| 0. Dump Midline & Show 1 Cam Frame on LCD    |\r\n\
-| L. Live Camera Preview on LCD (key to stop)  |\r\n\
-|______________________________________________|\r\n\
- Enter your choice: ";
+static uint8_t g_rx_buff[RX_BUFF_SIZE];
+static char g_cmd_buf[CMD_BUFF_SIZE];
+static uint8_t g_cmd_len    = 0U;
+static uint8_t g_cmd_active = 0U;
 
-#define RX_BUFF_SIZE 10U
+/* Runtime state */
+static uint16_t g_chip_id      = 0U;
+static uint8_t g_stream_active = 0U;
+static uint8_t g_live_preview  = 0U;
+static uint8_t g_showing_cam   = 0U;
 
-uint8_t g_rx_buff[RX_BUFF_SIZE] = {0};
-volatile uint8_t g_rx_size = 0U;
-
-/* RGB565 colors matching panel bar test */
+/* RGB565 colors for panel color bars */
 #define COLOR_BLACK   0x0000U
 #define COLOR_WHITE   0xFFFFU
 #define COLOR_RED     0xF800U
@@ -57,15 +45,14 @@ volatile uint8_t g_rx_size = 0U;
 #define COLOR_CYAN    0x07FFU
 #define COLOR_MAGENTA 0xF81FU
 
-/* Landscape Mode (0x68 MADCTL configuration) */
-#define DISPLAY_WIDTH     480U
-#define DISPLAY_HEIGHT    320U
-#define FRAMEBUFFER_WORDS ((DISPLAY_WIDTH * DISPLAY_HEIGHT) / 2U)
+/* Parallel LCD geometry & AXI SRAM framebuffer */
+#define DISPLAY_WIDTH  480U
+#define DISPLAY_HEIGHT 320U
+#define LCD_FB_BASE    0x60080000UL
 
-/* AXI Base Address for the PF_SRAM_AHBL_AXI */
-volatile uint32_t *frame_buffer = (volatile uint32_t *)0x60080000UL;
+static volatile uint32_t *const g_lcd_fb = (volatile uint32_t *)LCD_FB_BASE;
 
-/* IMX219 Camera Configuration */
+/* IMX219 GPIO & I2C1 interface */
 #define CAM_EN_GPIO_INST        GPIO2_LO
 #define CAM_EN_GPIO_PIN         MSS_GPIO_15
 #define CAM_I2C_INST            (&g_mss_i2c1_lo)
@@ -73,26 +60,25 @@ volatile uint32_t *frame_buffer = (volatile uint32_t *)0x60080000UL;
 #define IMX219_I2C_ADDR         0x10U
 #define IMX219_CHIP_ID_EXPECTED 0x0219U
 
-/*
- * Camera DDR4 bases matching DDR_Write frame_ddr_addr_i = 8'h88
- * (4 rotating 32 MB slots):
- *   - SEG0_0 cached alias:     0x88000000, 0x8A000000, 0x8C000000, 0x8E000000
- *   - SEG1_2 non-cached alias: 0xC8000000, 0xCA000000, 0xCC000000, 0xCE000000
- */
-#define CAM_DDR_CACHED_BASE   0x88000000UL
-#define CAM_DDR_UNCACHED_BASE 0xC8000000UL
-#define CAM_DDR_READ_BASE     CAM_DDR_CACHED_BASE
+/* Camera DDR4 FB0 base (SEG0_0 coherent alias) & line stride (c_LINE_GAP = 0x2000) */
+#define CAM_DDR_READ_BASE     0x88000000UL
+#define CAM_LINE_STRIDE_WORDS (0x2000U / 4U)
 
-#define CAM_DDR_SLOT_STRIDE   0x02000000UL
-#define CAM_DDR_NUM_SLOTS     4U
-#define CAM_DDR_SENTINEL      0xDEADBEEFUL
+/* Software ISP parameters (Q8 fixed-point gains: 256 = 1.00x) */
+#define CAM_BLACK_LEVEL  16
+#define ISP_GAIN_MIN     128
+#define ISP_GAIN_MAX     768
+#define ISP_DEFAULT_WB_R 410
+#define ISP_DEFAULT_WB_G 272
+#define ISP_DEFAULT_WB_B 272
 
-/* Line stride from c_LINE_GAP = x"2000" in DDR_write_controller.vhd */
-#define CAM_LINE_STRIDE_BYTES 0x2000U
-#define CAM_LINE_STRIDE_WORDS (CAM_LINE_STRIDE_BYTES / 4U) /* 2048 words/line */
-
-static volatile mss_i2c_status_t g_last_i2c_status = MSS_I2C_SUCCESS;
-static volatile uint32_t g_i2c_cb_count = 0U;
+static int32_t g_wb_r      = ISP_DEFAULT_WB_R;
+static int32_t g_wb_g      = ISP_DEFAULT_WB_G;
+static int32_t g_wb_b      = ISP_DEFAULT_WB_B;
+static uint8_t g_use_ccm   = 1U;
+static uint8_t g_use_gamma = 1U;
+static uint8_t g_h_flip    = 1U;
+static uint8_t g_gamma_lut[256];
 
 typedef struct
 {
@@ -100,26 +86,17 @@ typedef struct
     uint8_t val;
 } imx219_reg_t;
 
-/*
- * IMX219 1280x720, RAW10, 2-lane CSI-2, assuming 24 MHz sensor EXTCLK.
- */
+/* IMX219 1280x720 RAW10, 2-lane CSI-2, 24 MHz EXTCLK */
 static const imx219_reg_t g_imx219_init_720p_raw10[] =
 {
-    /* Common startup sequence */
-    {0x30EB, 0x05},
-    {0x30EB, 0x0C},
-    {0x300A, 0xFF},
-    {0x300B, 0xFF},
-    {0x30EB, 0x05},
-    {0x30EB, 0x09},
+    /* Startup sequence */
+    {0x30EB, 0x05}, {0x30EB, 0x0C}, {0x300A, 0xFF},
+    {0x300B, 0xFF}, {0x30EB, 0x05}, {0x30EB, 0x09},
 
     /* 2-lane CSI-2, manual D-PHY, 24.0 MHz EXTCLK */
-    {0x0114, 0x01},
-    {0x0128, 0x01},
-    {0x012A, 0x18},
-    {0x012B, 0x00},
+    {0x0114, 0x01}, {0x0128, 0x01}, {0x012A, 0x18}, {0x012B, 0x00},
 
-    /* Manual D-PHY timings (widened for 448 Mbps/lane) */
+    /* Manual D-PHY timings (448 Mbps/lane) */
     {0x0118, 0x00}, {0x0119, 0xAF}, /* TCLK_POST  */
     {0x011A, 0x00}, {0x011B, 0x3F}, /* THS_PREP   */
     {0x011C, 0x00}, {0x011D, 0x77}, /* THS_ZERO   */
@@ -129,78 +106,43 @@ static const imx219_reg_t g_imx219_init_720p_raw10[] =
     {0x0124, 0x00}, {0x0125, 0xEF}, /* TCLK_ZERO  */
     {0x0126, 0x00}, {0x0127, 0x2F}, /* TLPX       */
 
-    /* Frame length = 1763, Line length = 3448 (~14.7 fps at 89.6 MP/s) */
-    {0x0160, 0x06},
-    {0x0161, 0xE3},
-    {0x0162, 0x0D},
-    {0x0163, 0x78},
+    /* Frame length = 1763, Line length = 3448 (~14.7 fps) */
+    {0x0160, 0x06}, {0x0161, 0xE3}, {0x0162, 0x0D}, {0x0163, 0x78},
 
-    /* 1280x720 center crop (unbinned) - IMX219 order: X_STA, X_END, Y_STA, Y_END */
-    {0x0164, 0x03},
-    {0x0165, 0xE8}, /* X_ADD_STA = 1000 */
-    {0x0166, 0x08},
-    {0x0167, 0xE7}, /* X_ADD_END = 2279 (2279 - 1000 + 1 = 1280) */
-    {0x0168, 0x03},
-    {0x0169, 0x68}, /* Y_ADD_STA = 872  */
-    {0x016A, 0x06},
-    {0x016B, 0x37}, /* Y_ADD_END = 1591 (1591 - 872 + 1 = 720) */
-    {0x016C, 0x05},
-    {0x016D, 0x00}, /* X_OUTPUT_SIZE = 1280 */
-    {0x016E, 0x02},
-    {0x016F, 0xD0}, /* Y_OUTPUT_SIZE = 720  */
+    /* 1280x720 center crop (X_STA=1000, X_END=2279, Y_STA=872, Y_END=1591) */
+    {0x0164, 0x03}, {0x0165, 0xE8},
+    {0x0166, 0x08}, {0x0167, 0xE7},
+    {0x0168, 0x03}, {0x0169, 0x68},
+    {0x016A, 0x06}, {0x016B, 0x37},
+    {0x016C, 0x05}, {0x016D, 0x00}, /* X_OUTPUT_SIZE = 1280 */
+    {0x016E, 0x02}, {0x016F, 0xD0}, /* Y_OUTPUT_SIZE = 720  */
 
-    {0x0170, 0x01},
-    {0x0171, 0x01},
-    {0x0172, 0x00},
-    {0x0174, 0x00},
-    {0x0175, 0x00},
-    {0x0176, 0x00},
-    {0x0177, 0x00},
+    {0x0170, 0x01}, {0x0171, 0x01}, {0x0172, 0x00},
+    {0x0174, 0x00}, {0x0175, 0x00}, {0x0176, 0x00}, {0x0177, 0x00},
 
-    /* RAW10 output matching mipicsi2rxdecoderPF_C1 (g_DATAWIDTH = 10) */
-    {0x018C, 0x0A},
-    {0x018D, 0x0A},
+    /* RAW10 data format */
+    {0x018C, 0x0A}, {0x018D, 0x0A},
 
     /* Exposure & gain */
-    {0x015A, 0x04},
-    {0x015B, 0x00},
-    {0x0157, 0xC0},
-    {0x0158, 0x01},
-    {0x0159, 0x00},
+    {0x015A, 0x04}, {0x015B, 0x00},
+    {0x0157, 0xC0}, {0x0158, 0x01}, {0x0159, 0x00},
 
-    /* PLL: 24/3 = 8 MHz; VT = 448/10 (44.8 MHz/pipe), OP = 448 Mbps/lane */
-    {0x0301, 0x0A},
-    {0x0303, 0x01},
-    {0x0304, 0x03},
-    {0x0305, 0x03},
-    {0x0306, 0x00},
-    {0x0307, 0x38}, /* PLL_VT_MPY = 56 */
-    {0x0309, 0x0A},
-    {0x030B, 0x01}, /* OPPXCK_DIV = 10 (RAW10) */
-    {0x030C, 0x00},
-    {0x030D, 0x38}, /* PLL_OP_MPY = 56 (448 Mbps/lane) */
+    /* PLL: 24/3 = 8 MHz; VT/OP = 448 MHz (448 Mbps/lane) */
+    {0x0301, 0x0A}, {0x0303, 0x01}, {0x0304, 0x03}, {0x0305, 0x03},
+    {0x0306, 0x00}, {0x0307, 0x38},
+    {0x0309, 0x0A}, {0x030B, 0x01}, {0x030C, 0x00}, {0x030D, 0x38},
 
-    /* Test pattern off (overridden by option 5) */
-    {0x0600, 0x00},
-    {0x0601, 0x00},
+    /* Test pattern off */
+    {0x0600, 0x00}, {0x0601, 0x00},
 
-    /* Sony IMX219 analog / D-PHY init registers from working PIC64GX imx219.c */
-    {0x455E, 0x00},
-    {0x471E, 0x4B},
-    {0x4767, 0x0F},
-    {0x4750, 0x14},
-    {0x4540, 0x00},
-    {0x47B4, 0x14},
-    {0x4713, 0x30},
-    {0x478B, 0x10},
-    {0x478F, 0x10},
-    {0x4793, 0x10},
-    {0x4797, 0x0E},
-    {0x479B, 0x0E},
+    /* Sony IMX219 analog / D-PHY init registers */
+    {0x455E, 0x00}, {0x471E, 0x4B}, {0x4767, 0x0F}, {0x4750, 0x14},
+    {0x4540, 0x00}, {0x47B4, 0x14}, {0x4713, 0x30}, {0x478B, 0x10},
+    {0x478F, 0x10}, {0x4793, 0x10}, {0x4797, 0x0E}, {0x479B, 0x0E},
 };
 
 /* ============================================================================
- * Minimal UART Helpers (no stdio/newlib overhead)
+ * Minimal UART & Math Helpers
  * ========================================================================== */
 static void uart_puts(const char *s)
 {
@@ -249,9 +191,42 @@ static void uart_put_dec(uint32_t val)
     uart_puts(out);
 }
 
+static uint32_t parse_u32(const char *s, uint8_t *ok)
+{
+    uint32_t val  = 0U;
+    uint8_t found = 0U;
+
+    while ((*s == ' ') || (*s == '='))
+    {
+        s++;
+    }
+    while ((*s >= '0') && (*s <= '9'))
+    {
+        val = (val * 10U) + (uint32_t)(*s - '0');
+        found = 1U;
+        s++;
+    }
+
+    *ok = found;
+    return val;
+}
+
+static inline int32_t clamp_gain(int32_t g)
+{
+    if (g < ISP_GAIN_MIN) return ISP_GAIN_MIN;
+    if (g > ISP_GAIN_MAX) return ISP_GAIN_MAX;
+    return g;
+}
+
+static inline uint8_t clamp_u8(int32_t v)
+{
+    if (v < 0)   return 0U;
+    if (v > 255) return 255U;
+    return (uint8_t)v;
+}
+
 static void delay_approx_ms(uint32_t ms)
 {
-    /* Approximate busy-wait assuming ~600 MHz CPU clock */
     for (uint32_t m = 0U; m < ms; m++)
     {
         for (volatile uint32_t i = 0U; i < 60000U; i++)
@@ -262,58 +237,85 @@ static void delay_approx_ms(uint32_t ms)
 }
 
 /* ============================================================================
- * Existing LCD Functions
+ * GUI Telemetry
  * ========================================================================== */
-static void fill_screen(uint16_t color)
+static void cam_print_state(void)
 {
-    uint32_t color_word = ((uint32_t)color << 16U) | (uint32_t)color;
-
-    for (uint32_t i = 0U; i < FRAMEBUFFER_WORDS; i++)
-    {
-        frame_buffer[i] = color_word;
-    }
-
-    __asm volatile("fence" ::: "memory");
+    uart_puts("[STATE] LIVE=");
+    uart_put_dec((uint32_t)g_live_preview);
+    uart_puts(" STREAM=");
+    uart_put_dec((uint32_t)g_stream_active);
+    uart_puts(" CHIP=0x");
+    uart_put_hex((uint32_t)g_chip_id, 4U);
+    uart_puts("\r\n");
 }
 
-void draw_color_bars(void)
+static void cam_print_isp_status(void)
 {
-    uint32_t word_index = 0U;
-    uint16_t palette[8] = {
-        COLOR_WHITE, COLOR_YELLOW, COLOR_CYAN, COLOR_GREEN,
-        COLOR_MAGENTA, COLOR_RED, COLOR_BLUE, COLOR_BLACK};
+    uart_puts("[ISP] R=");
+    uart_put_dec((uint32_t)g_wb_r);
+    uart_puts(" G=");
+    uart_put_dec((uint32_t)g_wb_g);
+    uart_puts(" B=");
+    uart_put_dec((uint32_t)g_wb_b);
+    uart_puts(" CCM=");
+    uart_put_dec((uint32_t)g_use_ccm);
+    uart_puts(" GAMMA=");
+    uart_put_dec((uint32_t)g_use_gamma);
+    uart_puts(" HFLIP=");
+    uart_put_dec((uint32_t)g_h_flip);
+    uart_puts("\r\n");
+}
 
-    for (int band = 0; band < 8; band++)
+/* ============================================================================
+ * LCD Color Bars
+ * ========================================================================== */
+static void draw_color_bars(void)
+{
+    static const uint16_t palette[8] = {
+        COLOR_WHITE, COLOR_YELLOW, COLOR_CYAN, COLOR_GREEN,
+        COLOR_MAGENTA, COLOR_RED, COLOR_BLUE, COLOR_BLACK
+    };
+    uint32_t word_index = 0U;
+
+    for (uint32_t band = 0U; band < 8U; band++)
     {
         uint32_t color_word = ((uint32_t)palette[band] << 16U) | (uint32_t)palette[band];
-        for (int i = 0; i < 9600; i++)
+        for (uint32_t i = 0U; i < 9600U; i++)
         {
-            frame_buffer[word_index++] = color_word;
+            g_lcd_fb[word_index++] = color_word;
         }
     }
 
     __asm volatile("fence" ::: "memory");
 }
 
-void draw_black_screen(void)
-{
-    fill_screen(COLOR_BLACK);
-}
-
 /* ============================================================================
- * YUYV (DDR4) -> RGB565 (LCD SRAM) Helpers
+ * Software ISP & DDR4 YUYV -> LCD RGB565 Renderer
  * ========================================================================== */
-static inline uint8_t clamp_u8(int32_t v)
+static void cam_init_gamma_lut(void)
 {
-    if (v < 0)
+    static const uint8_t kx[] = {
+        0U, 2U, 4U, 8U, 16U, 32U, 48U, 64U, 80U, 96U,
+        112U, 128U, 144U, 160U, 176U, 192U, 208U, 224U, 240U, 255U
+    };
+    static const uint8_t ky[] = {
+        0U, 21U, 34U, 50U, 71U, 99U, 120U, 137U, 152U, 165U,
+        177U, 188U, 198U, 207U, 216U, 225U, 233U, 241U, 248U, 255U
+    };
+    const uint32_t segs = (uint32_t)(sizeof(kx) / sizeof(kx[0])) - 1U;
+
+    for (uint32_t s = 0U; s < segs; s++)
     {
-        return 0U;
+        uint32_t x0 = kx[s], x1 = kx[s + 1U];
+        uint32_t y0 = ky[s], y1 = ky[s + 1U];
+        uint32_t dx = x1 - x0;
+
+        for (uint32_t x = x0; x <= x1; x++)
+        {
+            g_gamma_lut[x] = (uint8_t)(y0 + (((x - x0) * (y1 - y0) + (dx >> 1U)) / dx));
+        }
     }
-    if (v > 255)
-    {
-        return 255U;
-    }
-    return (uint8_t)v;
 }
 
 static inline uint16_t ycbcr_to_rgb565(uint8_t y, uint8_t cb, uint8_t cr)
@@ -322,73 +324,109 @@ static inline uint16_t ycbcr_to_rgb565(uint8_t y, uint8_t cb, uint8_t cr)
     int32_t d = (int32_t)cb - 128;
     int32_t e = (int32_t)cr - 128;
 
-    int32_t r = clamp_u8((298 * c + 409 * e + 128) >> 8);
-    int32_t g = clamp_u8((298 * c - 100 * d - 208 * e + 128) >> 8);
-    int32_t b = clamp_u8((298 * c + 516 * d + 128) >> 8);
+    int32_t r = (int32_t)clamp_u8((298 * c + 409 * e + 128) >> 8);
+    int32_t g = (int32_t)clamp_u8((298 * c - 100 * d - 208 * e + 128) >> 8);
+    int32_t b = (int32_t)clamp_u8((298 * c + 516 * d + 128) >> 8);
 
-    /* RGB565 matching COLOR_RED=0xF800, COLOR_GREEN=0x07E0, COLOR_BLUE=0x001F */
-    return (uint16_t)((((uint32_t)r & 0xF8U) << 8U) |
-                      (((uint32_t)g & 0xFCU) << 3U) |
-                      (((uint32_t)b & 0xF8U) >> 3U));
+    r = (r > CAM_BLACK_LEVEL) ? (r - CAM_BLACK_LEVEL) : 0;
+    g = (g > CAM_BLACK_LEVEL) ? (g - CAM_BLACK_LEVEL) : 0;
+    b = (b > CAM_BLACK_LEVEL) ? (b - CAM_BLACK_LEVEL) : 0;
+
+    r = (r * g_wb_r) >> 8;
+    g = (g * g_wb_g) >> 8;
+    b = (b * g_wb_b) >> 8;
+
+    if (g_use_ccm != 0U)
+    {
+        int32_t rc = (422 * r - 128 * g -  38 * b + 128) >> 8;
+        int32_t gc = (-64 * r + 371 * g -  51 * b + 128) >> 8;
+        int32_t bc = (-13 * r - 128 * g + 397 * b + 128) >> 8;
+        r = (int32_t)clamp_u8(rc);
+        g = (int32_t)clamp_u8(gc);
+        b = (int32_t)clamp_u8(bc);
+    }
+    else
+    {
+        r = (int32_t)clamp_u8(r);
+        g = (int32_t)clamp_u8(g);
+        b = (int32_t)clamp_u8(b);
+    }
+
+    uint8_t rg = (g_use_gamma != 0U) ? g_gamma_lut[r] : (uint8_t)r;
+    uint8_t gg = (g_use_gamma != 0U) ? g_gamma_lut[g] : (uint8_t)g;
+    uint8_t bg = (g_use_gamma != 0U) ? g_gamma_lut[b] : (uint8_t)b;
+
+    return (uint16_t)((((uint32_t)rg & 0xF8U) << 8U) |
+                      (((uint32_t)gg & 0xFCU) << 3U) |
+                      (((uint32_t)bg & 0xF8U) >> 3U));
 }
 
-/* Sample one YUYV pixel (src_x: 0..1279) from a row of 0xCrY1CbY0 words. */
 static inline uint16_t sample_yuyv_rgb565(const volatile uint32_t *row, uint32_t src_x)
 {
     uint32_t w = row[src_x >> 1U];
-    uint8_t y = (uint8_t)((src_x & 1U) ? ((w >> 16U) & 0xFFU) : (w & 0xFFU));
+    uint8_t y  = (uint8_t)((src_x & 1U) ? ((w >> 16U) & 0xFFU) : (w & 0xFFU));
     uint8_t cb = (uint8_t)((w >> 8U) & 0xFFU);
     uint8_t cr = (uint8_t)((w >> 24U) & 0xFFU);
     return ycbcr_to_rgb565(y, cb, cr);
 }
 
-/* Dump 8 evenly spaced points across row y = 360 (centers of 160-px bars). */
-static void cam_dump_midline_bars(uint32_t fb_base)
+static void cam_auto_white_balance(uint32_t fb_base)
 {
-    const volatile uint32_t *row =
-        (const volatile uint32_t *)(uintptr_t)(fb_base + (360U * CAM_LINE_STRIDE_BYTES));
+    const volatile uint32_t *src = (const volatile uint32_t *)(uintptr_t)fb_base;
+    uint64_t sum_r = 0U, sum_g = 0U, sum_b = 0U;
 
-    uart_puts("\r\n[CAM] Midline y=360 @ 0x");
-    uart_put_hex(fb_base, 8U);
-    uart_puts(":\r\n");
-
-    for (uint32_t i = 0U; i < 8U; i++)
+    for (uint32_t y = 280U; y < 440U; y += 2U)
     {
-        uint32_t x = (i * 160U) + 80U;
-        uint32_t w = row[x >> 1U];
-        uint8_t y0 = (uint8_t)(w & 0xFFU);
-        uint8_t cb = (uint8_t)((w >> 8U) & 0xFFU);
-        uint8_t cr = (uint8_t)((w >> 24U) & 0xFFU);
+        const volatile uint32_t *row = src + (y * CAM_LINE_STRIDE_WORDS);
+        for (uint32_t x = 512U; x < 768U; x += 2U)
+        {
+            uint32_t w = row[x >> 1U];
+            int32_t c  = (int32_t)(w & 0xFFU) - 16;
+            int32_t d  = (int32_t)((w >> 8U) & 0xFFU) - 128;
+            int32_t e  = (int32_t)((w >> 24U) & 0xFFU) - 128;
 
-        uart_puts("  x=");
-        uart_put_dec(x);
-        uart_puts(": 0x");
-        uart_put_hex(w, 8U);
-        uart_puts(" (Y=0x");
-        uart_put_hex(y0, 2U);
-        uart_puts(" Cb=0x");
-        uart_put_hex(cb, 2U);
-        uart_puts(" Cr=0x");
-        uart_put_hex(cr, 2U);
-        uart_puts(")\r\n");
+            int32_t r = (int32_t)clamp_u8((298 * c + 409 * e + 128) >> 8) - CAM_BLACK_LEVEL;
+            int32_t g = (int32_t)clamp_u8((298 * c - 100 * d - 208 * e + 128) >> 8) - CAM_BLACK_LEVEL;
+            int32_t b = (int32_t)clamp_u8((298 * c + 516 * d + 128) >> 8) - CAM_BLACK_LEVEL;
+
+            if (r > 0) sum_r += (uint64_t)r;
+            if (g > 0) sum_g += (uint64_t)g;
+            if (b > 0) sum_b += (uint64_t)b;
+        }
     }
+
+    if ((sum_r > 1024U) && (sum_g > 1024U) && (sum_b > 1024U))
+    {
+        g_wb_r = clamp_gain((int32_t)((sum_g * (uint64_t)g_wb_g) / sum_r));
+        g_wb_b = clamp_gain((int32_t)((sum_g * (uint64_t)g_wb_g) / sum_b));
+    }
+
+    cam_print_isp_status();
 }
 
-/* Scale 1280x720 YUYV from DDR4 to 480x320 RGB565 in LCD SRAM. */
 static void cam_render_frame_to_lcd(uint32_t fb_base)
 {
     const volatile uint32_t *src = (const volatile uint32_t *)(uintptr_t)fb_base;
 
     for (uint32_t dy = 0U; dy < DISPLAY_HEIGHT; dy++)
     {
-        uint32_t src_y = (dy * 9U) / 4U; /* 0..717 inside 720p frame */
+        uint32_t src_y = (dy * 9U) / 4U;
         const volatile uint32_t *row = src + (src_y * CAM_LINE_STRIDE_WORDS);
-        volatile uint32_t *out = frame_buffer + (dy * (DISPLAY_WIDTH / 2U));
+        volatile uint32_t *out = g_lcd_fb + (dy * (DISPLAY_WIDTH / 2U));
 
         for (uint32_t dx = 0U; dx < DISPLAY_WIDTH; dx += 2U)
         {
-            uint16_t p0 = sample_yuyv_rgb565(row, (dx * 8U) / 3U);
-            uint16_t p1 = sample_yuyv_rgb565(row, ((dx + 1U) * 8U) / 3U);
+            uint32_t sx0 = (dx * 8U) / 3U;
+            uint32_t sx1 = ((dx + 1U) * 8U) / 3U;
+
+            if (g_h_flip != 0U)
+            {
+                sx0 = 1279U - sx0;
+                sx1 = 1279U - sx1;
+            }
+
+            uint16_t p0 = sample_yuyv_rgb565(row, sx0);
+            uint16_t p1 = sample_yuyv_rgb565(row, sx1);
             out[dx >> 1U] = ((uint32_t)p1 << 16U) | (uint32_t)p0;
         }
     }
@@ -396,63 +434,12 @@ static void cam_render_frame_to_lcd(uint32_t fb_base)
     __asm volatile("fence" ::: "memory");
 }
 
-static void cam_show_single_frame(uint32_t fb_base)
-{
-    const volatile uint32_t *fb = (const volatile uint32_t *)(uintptr_t)fb_base;
-
-    if (fb[0] == CAM_DDR_SENTINEL)
-    {
-        uart_puts("\r\n[CAM] Note: FB0 @ 0x");
-        uart_put_hex(fb_base, 8U);
-        uart_puts(" still holds sentinel; check option 7.\r\n");
-    }
-
-    cam_dump_midline_bars(fb_base);
-    uart_puts("[CAM] Rendering frame from 0x");
-    uart_put_hex(fb_base, 8U);
-    uart_puts(" to LCD...\r\n");
-    cam_render_frame_to_lcd(fb_base);
-    uart_puts("[CAM] Done.\r\n");
-}
-
-static void cam_live_stream_to_lcd(uint32_t fb_base)
-{
-    uart_puts("\r\n[CAM] Live LCD preview from 0x");
-    uart_put_hex(fb_base, 8U);
-    uart_puts(" (press any key to stop)...\r\n");
-
-    while (1U)
-    {
-        cam_render_frame_to_lcd(fb_base);
-        if (MSS_UART_get_rx(p_uartmap_u54_1, g_rx_buff, sizeof(g_rx_buff)) > 0U)
-        {
-            g_rx_size = 0U;
-            break;
-        }
-    }
-
-    uart_puts("[CAM] Live preview stopped.\r\n");
-    MSS_UART_polled_tx(p_uartmap_u54_1, g_message2, sizeof(g_message2) - 1U);
-}
-
 /* ============================================================================
- * I2C1 Helpers
+ * IMX219 I2C1 Control
  * ========================================================================== */
-void i2c1_completion_handler(mss_i2c_instance_t *instance, mss_i2c_status_t status)
-{
-    (void)instance;
-    g_last_i2c_status = status;
-    g_i2c_cb_count++;
-}
-
 static void cam_i2c1_init(void)
 {
-    /*
-     * PCLK_DIV_960 keeps SCL conservative (~104-156 kHz for 100-150 MHz PCLK),
-     * safely within IMX219's 400 kHz Fast-Mode limit.
-     */
     MSS_I2C_init(CAM_I2C_INST, MASTER_SER_ADDR, MSS_I2C_PCLK_DIV_960);
-    MSS_I2C_register_transfer_completion_handler(CAM_I2C_INST, i2c1_completion_handler);
 }
 
 static mss_i2c_status_t cam_i2c1_wait_done(void)
@@ -468,7 +455,6 @@ static mss_i2c_status_t cam_i2c1_wait_done(void)
 
     if (timeout == 0U)
     {
-        /* Recover controller state cleanly so subsequent menu actions can retry */
         PLIC_DisableIRQ(I2C1_MAIN_PLIC);
         cam_i2c1_init();
         PLIC_EnableIRQ(I2C1_MAIN_PLIC);
@@ -480,388 +466,283 @@ static mss_i2c_status_t cam_i2c1_wait_done(void)
 
 static mss_i2c_status_t imx219_write_reg(uint16_t reg, uint8_t val)
 {
-    uint8_t tx_buf[3];
+    uint8_t tx_buf[3] = {
+        (uint8_t)((reg >> 8U) & 0xFFU),
+        (uint8_t)(reg & 0xFFU),
+        val
+    };
 
-    tx_buf[0] = (uint8_t)((reg >> 8U) & 0xFFU);
-    tx_buf[1] = (uint8_t)(reg & 0xFFU);
-    tx_buf[2] = val;
-
-    MSS_I2C_write(CAM_I2C_INST,
-                  IMX219_I2C_ADDR,
-                  tx_buf,
-                  (uint16_t)sizeof(tx_buf),
-                  MSS_I2C_RELEASE_BUS);
-
-    return cam_i2c1_wait_done();
-}
-
-static mss_i2c_status_t cam_i2c1_read_reg_at(uint8_t dev_addr, uint16_t reg, uint8_t *val)
-{
-    uint8_t addr_buf[2];
-
-    addr_buf[0] = (uint8_t)((reg >> 8U) & 0xFFU);
-    addr_buf[1] = (uint8_t)(reg & 0xFFU);
-
-    MSS_I2C_write_read(CAM_I2C_INST,
-                       dev_addr,
-                       addr_buf,
-                       (uint16_t)sizeof(addr_buf),
-                       val,
-                       1U,
-                       MSS_I2C_RELEASE_BUS);
-
+    MSS_I2C_write(CAM_I2C_INST, IMX219_I2C_ADDR, tx_buf, 3U, MSS_I2C_RELEASE_BUS);
     return cam_i2c1_wait_done();
 }
 
 static mss_i2c_status_t imx219_read_reg(uint16_t reg, uint8_t *val)
 {
-    return cam_i2c1_read_reg_at(IMX219_I2C_ADDR, reg, val);
+    uint8_t addr_buf[2] = {
+        (uint8_t)((reg >> 8U) & 0xFFU),
+        (uint8_t)(reg & 0xFFU)
+    };
+
+    MSS_I2C_write_read(CAM_I2C_INST, IMX219_I2C_ADDR, addr_buf, 2U, val, 1U, MSS_I2C_RELEASE_BUS);
+    return cam_i2c1_wait_done();
 }
 
 static uint8_t imx219_probe_id(void)
 {
-    uint8_t id_hi = 0U;
-    uint8_t id_lo = 0U;
-    uint32_t cb_before = g_i2c_cb_count;
-    mss_i2c_status_t st;
+    uint8_t id_hi = 0U, id_lo = 0U;
 
-    st = imx219_read_reg(0x0000U, &id_hi);
-    if (st != MSS_I2C_SUCCESS)
+    if ((imx219_read_reg(0x0000U, &id_hi) != MSS_I2C_SUCCESS) ||
+        (imx219_read_reg(0x0001U, &id_lo) != MSS_I2C_SUCCESS))
     {
-        uart_puts("\r\n[CAM] I2C1 read 0x0000 failed, status=0x");
-        uart_put_hex((uint32_t)st, 2U);
-        uart_puts(", cb_delta=0x");
-        uart_put_hex(g_i2c_cb_count - cb_before, 2U);
-        uart_puts(", last_cb=0x");
-        uart_put_hex((uint32_t)g_last_i2c_status, 2U);
-        uart_puts("\r\n");
+        g_chip_id = 0U;
+        uart_puts("[CAM] IMX219 I2C1 probe failed.\r\n");
         return 0U;
     }
 
-    st = imx219_read_reg(0x0001U, &id_lo);
-    if (st != MSS_I2C_SUCCESS)
-    {
-        uart_puts("\r\n[CAM] I2C1 read 0x0001 failed, status=0x");
-        uart_put_hex((uint32_t)st, 2U);
-        uart_puts("\r\n");
-        return 0U;
-    }
-
-    uint16_t chip_id = ((uint16_t)id_hi << 8U) | (uint16_t)id_lo;
-    uart_puts("\r\n[CAM] IMX219 Chip ID = 0x");
-    uart_put_hex(chip_id, 4U);
-    if (chip_id == IMX219_CHIP_ID_EXPECTED)
+    g_chip_id = ((uint16_t)id_hi << 8U) | (uint16_t)id_lo;
+    uart_puts("[CAM] IMX219 Chip ID = 0x");
+    uart_put_hex((uint32_t)g_chip_id, 4U);
+    if (g_chip_id == IMX219_CHIP_ID_EXPECTED)
     {
         uart_puts(" (OK)\r\n");
         return 1U;
     }
-    uart_puts(" (unexpected, expected 0x0219)\r\n");
+
+    uart_puts(" (ERR)\r\n");
     return 0U;
 }
 
-static void cam_i2c1_burst_probe(void)
+static uint8_t imx219_init_and_start(void)
 {
-    uint8_t dummy = 0U;
-    uint32_t cb_before = g_i2c_cb_count;
-    uint32_t timeouts = 0U;
-    mss_i2c_status_t last_st = MSS_I2C_SUCCESS;
-
-    uart_puts("\r\n[CAM] Sending 50 I2C1 probes to 0x10 for scope capture...\r\n");
-    for (uint32_t k = 0U; k < 50U; k++)
-    {
-        last_st = imx219_read_reg(0x0000U, &dummy);
-        if (last_st == MSS_I2C_TIMED_OUT)
-        {
-            timeouts++;
-            if (timeouts >= 3U)
-            {
-                uart_puts("[CAM] Aborting burst early after 3 timeouts.\r\n");
-                break;
-            }
-        }
-        delay_approx_ms(10U);
-    }
-
-    uart_puts("[CAM] Done. last_status=0x");
-    uart_put_hex((uint32_t)last_st, 2U);
-    uart_puts(", cb_delta=0x");
-    uart_put_hex(g_i2c_cb_count - cb_before, 2U);
-    uart_puts("\r\n");
-}
-
-static void cam_i2c1_scan(void)
-{
-    uint8_t val = 0U;
-    uint32_t found = 0U;
-
-    uart_puts("\r\n[CAM] Scanning I2C1 (0x08..0x77)...\r\n");
-    for (uint8_t addr = 0x08U; addr <= 0x77U; addr++)
-    {
-        mss_i2c_status_t st = cam_i2c1_read_reg_at(addr, 0x0000U, &val);
-        if (st == MSS_I2C_SUCCESS)
-        {
-            uart_puts("  ACK at 0x");
-            uart_put_hex((uint32_t)addr, 2U);
-            uart_puts(" (reg 0x0000 = 0x");
-            uart_put_hex((uint32_t)val, 2U);
-            uart_puts(")\r\n");
-            found++;
-        }
-        else if (st == MSS_I2C_TIMED_OUT)
-        {
-            uart_puts("  TIMEOUT at 0x");
-            uart_put_hex((uint32_t)addr, 2U);
-            uart_puts(" (aborting scan — check PLIC/BIBUF/SCL-SDA).\r\n");
-            return;
-        }
-    }
-
-    if (found == 0U)
-    {
-        uart_puts("  No devices ACKed (bus responded cleanly with NACK).\r\n");
-    }
-}
-
-static void imx219_configure_and_start(uint8_t enable_test_pattern)
-{
-    mss_i2c_status_t st;
-
     if (!imx219_probe_id())
     {
-        uart_puts("[CAM] Aborting init: sensor not detected on I2C1.\r\n");
-        return;
+        g_stream_active = 0U;
+        return 0U;
     }
 
     /* Software reset and enter standby */
     (void)imx219_write_reg(0x0103U, 0x01U);
     delay_approx_ms(10U);
-    st = imx219_write_reg(0x0100U, 0x00U);
-    if (st != MSS_I2C_SUCCESS)
+    if (imx219_write_reg(0x0100U, 0x00U) != MSS_I2C_SUCCESS)
     {
-        uart_puts("[CAM] Failed to enter standby, status=0x");
-        uart_put_hex((uint32_t)st, 2U);
-        uart_puts("\r\n");
-        return;
+        uart_puts("[CAM] Standby failed.\r\n");
+        g_stream_active = 0U;
+        return 0U;
     }
 
-    uint32_t count = (uint32_t)(sizeof(g_imx219_init_720p_raw10) /
-                                sizeof(g_imx219_init_720p_raw10[0]));
-
+    const uint32_t count = (uint32_t)(sizeof(g_imx219_init_720p_raw10) /
+                                      sizeof(g_imx219_init_720p_raw10[0]));
     for (uint32_t i = 0U; i < count; i++)
     {
-        st = imx219_write_reg(g_imx219_init_720p_raw10[i].reg,
-                              g_imx219_init_720p_raw10[i].val);
-        if (st != MSS_I2C_SUCCESS)
+        if (imx219_write_reg(g_imx219_init_720p_raw10[i].reg,
+                             g_imx219_init_720p_raw10[i].val) != MSS_I2C_SUCCESS)
         {
-            uart_puts("[CAM] Write failed at reg 0x");
+            uart_puts("[CAM] Init write failed at 0x");
             uart_put_hex(g_imx219_init_720p_raw10[i].reg, 4U);
-            uart_puts(", status=0x");
-            uart_put_hex((uint32_t)st, 2U);
             uart_puts("\r\n");
-            return;
+            g_stream_active = 0U;
+            return 0U;
         }
     }
 
-    if (enable_test_pattern)
-{
-    (void)imx219_write_reg(0x0620U, 0x00U); (void)imx219_write_reg(0x0621U, 0x00U);
-    (void)imx219_write_reg(0x0622U, 0x00U); (void)imx219_write_reg(0x0623U, 0x00U);
-    (void)imx219_write_reg(0x0624U, 0x05U); (void)imx219_write_reg(0x0625U, 0x00U);
-    (void)imx219_write_reg(0x0626U, 0x02U); (void)imx219_write_reg(0x0627U, 0xD0U);
-    (void)imx219_write_reg(0x0600U, 0x00U);
-    (void)imx219_write_reg(0x0601U, 0x02U);
+    if (imx219_write_reg(0x0100U, 0x01U) != MSS_I2C_SUCCESS)
+    {
+        uart_puts("[CAM] Stream start failed.\r\n");
+        g_stream_active = 0U;
+        return 0U;
+    }
+
+    g_stream_active = 1U;
+    uart_puts("[CAM] Initialized and streaming (1280x720 RAW10, 2-lane).\r\n");
+    return 1U;
 }
 
-
-    st = imx219_write_reg(0x0100U, 0x01U);
-
-    uint8_t rb_mode = 0U, rb_fmt = 0U, rb_div = 0U, rb_mpy = 0U;
-    uint8_t rb_crop[8] = {0};
-    uint8_t rb_tp_hi = 0U, rb_tp_lo = 0U;
-
-    (void)imx219_read_reg(0x0100U, &rb_mode);
-    (void)imx219_read_reg(0x018CU, &rb_fmt);
-    (void)imx219_read_reg(0x0309U, &rb_div);
-    (void)imx219_read_reg(0x030DU, &rb_mpy);
-    for (uint16_t r = 0U; r < 8U; r++)
+/* ============================================================================
+ * GUI Command Dispatcher ("!<cmd>\n")
+ *   !1          Display Color Bar       !W          Auto White Balance
+ *   !2          Show 1 Frame            !R<val>     Red WB gain (128..768)
+ *   !3          Live                    !G<val>     Green WB gain (128..768)
+ *   !4          Stop Live               !B<val>     Blue WB gain (128..768)
+ *   !S          Sync [STATE] & [ISP]    !C<0|1>     3x3 CCM enable
+ *   !D          Reset ISP defaults      !Y<0|1>     sRGB Gamma LUT enable
+ *                                       !M<0|1>     Horizontal Un-Mirror
+ * ========================================================================== */
+static void refresh_if_still_cam(void)
+{
+    if ((g_showing_cam != 0U) && (g_live_preview == 0U))
     {
-        (void)imx219_read_reg((uint16_t)(0x0164U + r), &rb_crop[r]);
-    }
-    (void)imx219_read_reg(0x0600U, &rb_tp_hi);
-    (void)imx219_read_reg(0x0601U, &rb_tp_lo);
-
-    uart_puts("[CAM] RB 0100/018C/0309/030D = ");
-    uart_put_hex(rb_mode, 2U);
-    uart_puts(" ");
-    uart_put_hex(rb_fmt, 2U);
-    uart_puts(" ");
-    uart_put_hex(rb_div, 2U);
-    uart_puts(" ");
-    uart_put_hex(rb_mpy, 2U);
-    uart_puts("\r\n");
-
-    uart_puts("[CAM] RB 0164..016B = ");
-    for (uint32_t r = 0U; r < 8U; r++)
-    {
-        uart_put_hex(rb_crop[r], 2U);
-        uart_puts((r < 7U) ? " " : "\r\n");
-    }
-
-    uart_puts("[CAM] RB 0600/0601 = ");
-    uart_put_hex(rb_tp_hi, 2U);
-    uart_puts(" ");
-    uart_put_hex(rb_tp_lo, 2U);
-    uart_puts("\r\n");
-
-    if (st == MSS_I2C_SUCCESS)
-    {
-        uart_puts(enable_test_pattern
-                      ? "[CAM] Streaming started (color-bar test pattern).\r\n"
-                      : "[CAM] Streaming started (1280x720 RAW10, 2-lane).\r\n");
-    }
-    else
-    {
-        uart_puts("[CAM] Failed to start stream, status=0x");
-        uart_put_hex((uint32_t)st, 2U);
-        uart_puts("\r\n");
+        cam_render_frame_to_lcd((uint32_t)CAM_DDR_READ_BASE);
     }
 }
 
-static void imx219_stop(void)
+static void handle_gui_command(const char *cmd)
 {
-    mss_i2c_status_t st = imx219_write_reg(0x0100U, 0x00U);
-    uart_puts((st == MSS_I2C_SUCCESS)
-                  ? "\r\n[CAM] Stream stopped (standby).\r\n"
-                  : "\r\n[CAM] Stop command failed.\r\n");
-}
+    uint8_t ok = 0U;
+    uint32_t val;
 
-static uint32_t print_ddr_slots_at(uint32_t base_addr)
-{
-    uint32_t any_changed = 0U;
-
-    for (uint32_t slot = 0U; slot < CAM_DDR_NUM_SLOTS; slot++)
+    switch (cmd[0])
     {
-        uint32_t addr = (uint32_t)(base_addr + (slot * CAM_DDR_SLOT_STRIDE));
-        volatile uint32_t *ptr = (volatile uint32_t *)(uintptr_t)addr;
-        uint32_t changed = 0U;
+    case '1': /* Display Color Bar */
+        g_live_preview = 0U;
+        g_showing_cam  = 0U;
+        draw_color_bars();
+        uart_puts("[LCD] Color bars displayed.\r\n");
+        cam_print_state();
+        break;
 
-        uart_puts("  FB");
-        uart_put_hex(slot, 1U);
-        uart_puts(" @ 0x");
-        uart_put_hex(addr, 8U);
-        uart_puts(": ");
-
-        for (uint32_t w = 0U; w < 4U; w++)
+    case '2': /* Show 1 Frame */
+        g_live_preview = 0U;
+        if (g_stream_active == 0U)
         {
-            uint32_t v = ptr[w];
-            if (v != CAM_DDR_SENTINEL)
+            (void)imx219_init_and_start();
+            delay_approx_ms(120U);
+        }
+        cam_render_frame_to_lcd((uint32_t)CAM_DDR_READ_BASE);
+        g_showing_cam = 1U;
+        uart_puts("[CAM] Single frame captured to LCD.\r\n");
+        cam_print_state();
+        break;
+
+    case '3': /* Live */
+        if (g_stream_active == 0U)
+        {
+            (void)imx219_init_and_start();
+        }
+        g_live_preview = 1U;
+        g_showing_cam  = 1U;
+        uart_puts("[CAM] Live preview started.\r\n");
+        cam_print_state();
+        break;
+
+    case '4': /* Stop Live */
+        g_live_preview = 0U;
+        uart_puts("[CAM] Live preview stopped.\r\n");
+        cam_print_state();
+        break;
+
+    case 'W': case 'w': /* Auto White Balance */
+        cam_auto_white_balance((uint32_t)CAM_DDR_READ_BASE);
+        refresh_if_still_cam();
+        break;
+
+    case 'R': case 'r':
+        val = parse_u32(&cmd[1], &ok);
+        if (ok != 0U)
+        {
+            g_wb_r = clamp_gain((int32_t)val);
+            cam_print_isp_status();
+            refresh_if_still_cam();
+        }
+        break;
+
+    case 'G': case 'g':
+        val = parse_u32(&cmd[1], &ok);
+        if (ok != 0U)
+        {
+            g_wb_g = clamp_gain((int32_t)val);
+            cam_print_isp_status();
+            refresh_if_still_cam();
+        }
+        break;
+
+    case 'B': case 'b':
+        val = parse_u32(&cmd[1], &ok);
+        if (ok != 0U)
+        {
+            g_wb_b = clamp_gain((int32_t)val);
+            cam_print_isp_status();
+            refresh_if_still_cam();
+        }
+        break;
+
+    case 'C': case 'c':
+        val = parse_u32(&cmd[1], &ok);
+        if (ok != 0U)
+        {
+            g_use_ccm = (val != 0U) ? 1U : 0U;
+            cam_print_isp_status();
+            refresh_if_still_cam();
+        }
+        break;
+
+    case 'Y': case 'y':
+        val = parse_u32(&cmd[1], &ok);
+        if (ok != 0U)
+        {
+            g_use_gamma = (val != 0U) ? 1U : 0U;
+            cam_print_isp_status();
+            refresh_if_still_cam();
+        }
+        break;
+
+    case 'M': case 'm':
+        val = parse_u32(&cmd[1], &ok);
+        if (ok != 0U)
+        {
+            g_h_flip = (val != 0U) ? 1U : 0U;
+            cam_print_isp_status();
+            refresh_if_still_cam();
+        }
+        break;
+
+    case 'D': case 'd': /* Reset ISP defaults */
+        g_wb_r      = ISP_DEFAULT_WB_R;
+        g_wb_g      = ISP_DEFAULT_WB_G;
+        g_wb_b      = ISP_DEFAULT_WB_B;
+        g_use_ccm   = 1U;
+        g_use_gamma = 1U;
+        g_h_flip    = 1U;
+        cam_print_isp_status();
+        refresh_if_still_cam();
+        break;
+
+    case 'S': case 's': /* Sync GUI state */
+        cam_print_state();
+        cam_print_isp_status();
+        break;
+
+    default:
+        break;
+    }
+}
+
+static void uart_poll_and_dispatch(void)
+{
+    size_t rx_len = MSS_UART_get_rx(p_uartmap_u54_1, g_rx_buff, sizeof(g_rx_buff));
+
+    while (rx_len > 0U)
+    {
+        for (size_t i = 0U; i < rx_len; i++)
+        {
+            uint8_t ch = g_rx_buff[i];
+
+            if (g_cmd_active != 0U)
             {
-                changed = 1U;
+                if ((ch == (uint8_t)'\r') || (ch == (uint8_t)'\n'))
+                {
+                    g_cmd_buf[g_cmd_len] = '\0';
+                    g_cmd_active = 0U;
+                    g_cmd_len    = 0U;
+                    handle_gui_command(g_cmd_buf);
+                }
+                else if (g_cmd_len < (CMD_BUFF_SIZE - 1U))
+                {
+                    g_cmd_buf[g_cmd_len++] = (char)ch;
+                }
+                else
+                {
+                    g_cmd_active = 0U;
+                    g_cmd_len    = 0U;
+                }
             }
-            uart_put_hex(v, 8U);
-            uart_puts(" ");
+            else if (ch == (uint8_t)'!')
+            {
+                g_cmd_active = 1U;
+                g_cmd_len    = 0U;
+            }
         }
 
-        any_changed |= changed;
-        uart_puts(changed ? "[MODIFIED]\r\n" : "[UNCHANGED]\r\n");
-    }
-
-    return any_changed;
-}
-
-static void check_camera_ddr_slots(void)
-{
-    static const uint32_t test_rows[] = {
-        0U, 1U, 2U, 3U, 4U, 5U, 6U, 7U, 8U, 15U, 31U, 32U, 64U, 360U
-    };
-    static const uint32_t sample_xs[] = {
-        0U, 512U, 956U, 960U, 1020U, 1024U, 1028U, 1200U
-    };
-    const uint32_t num_rows = (uint32_t)(sizeof(test_rows) / sizeof(test_rows[0]));
-    const uint32_t num_xs   = (uint32_t)(sizeof(sample_xs) / sizeof(sample_xs[0]));
-    const uint32_t base     = (uint32_t)CAM_DDR_READ_BASE;
-
-    uart_puts("\r\n[DDR] Seeding 0xDEADBEEF across FB0..FB3 y=0 and FB0 rows @ 0x");
-    uart_put_hex(base, 8U);
-    uart_puts("...\r\n");
-
-    for (uint32_t slot = 0U; slot < CAM_DDR_NUM_SLOTS; slot++)
-    {
-        volatile uint32_t *fb_y0 =
-            (volatile uint32_t *)(uintptr_t)(base + (slot * CAM_DDR_SLOT_STRIDE));
-        for (uint32_t w = 0U; w < 16U; w++)
-        {
-            fb_y0[w] = CAM_DDR_SENTINEL;
-        }
-    }
-
-    for (uint32_t r = 0U; r < num_rows; r++)
-    {
-        volatile uint32_t *row =
-            (volatile uint32_t *)(uintptr_t)(base + (test_rows[r] * CAM_LINE_STRIDE_BYTES));
-        for (uint32_t w = 0U; w < 8U; w++)
-        {
-            row[w]        = CAM_DDR_SENTINEL; /* x = 0..15 */
-            row[512U + w] = CAM_DDR_SENTINEL; /* x = 1024..1039 (byte offset 0x800) */
-        }
-    }
-
-    __asm volatile("fence" ::: "memory");
-    delay_approx_ms(800U);
-    __asm volatile("fence" ::: "memory");
-
-    uart_puts("[DDR] FB0 row-write test (cached 0x");
-    uart_put_hex(base, 8U);
-    uart_puts("):\r\n");
-    for (uint32_t r = 0U; r < num_rows; r++)
-    {
-        uint32_t y = test_rows[r];
-        volatile uint32_t *row =
-            (volatile uint32_t *)(uintptr_t)(base + (y * CAM_LINE_STRIDE_BYTES));
-        uint32_t w0  = row[0];
-        uint32_t w1  = row[1];
-        uint32_t wx0 = row[512];
-        uint32_t wx1 = row[513];
-        uint32_t chg = ((w0 != CAM_DDR_SENTINEL) || (w1 != CAM_DDR_SENTINEL) ||
-                        (wx0 != CAM_DDR_SENTINEL) || (wx1 != CAM_DDR_SENTINEL));
-
-        uart_puts("  y=");
-        uart_put_dec(y);
-        uart_puts(" (0x");
-        uart_put_hex(base + (y * CAM_LINE_STRIDE_BYTES), 8U);
-        uart_puts("): x0=");
-        uart_put_hex(w0, 8U);
-        uart_puts(" ");
-        uart_put_hex(w1, 8U);
-        uart_puts(" | x1024=");
-        uart_put_hex(wx0, 8U);
-        uart_puts(" ");
-        uart_put_hex(wx1, 8U);
-        uart_puts(chg ? " [MODIFIED]\r\n" : " [UNCHANGED]\r\n");
-    }
-
-    uart_puts("[DDR] FB0..FB3 y=0 (cached 0x");
-    uart_put_hex(base, 8U);
-    uart_puts("):\r\n");
-    (void)print_ddr_slots_at(base);
-
-    for (uint32_t t = 0U; t < 2U; t++)
-    {
-        uint32_t y = (t == 0U) ? 0U : 360U;
-        volatile uint32_t *row =
-            (volatile uint32_t *)(uintptr_t)(base + (y * CAM_LINE_STRIDE_BYTES));
-        uart_puts("[DDR] y=");
-        uart_put_dec(y);
-        uart_puts(" profile:\r\n");
-        for (uint32_t i = 0U; i < num_xs; i++)
-        {
-            uint32_t x = sample_xs[i];
-            uart_puts("  x=");
-            uart_put_dec(x);
-            uart_puts(": 0x");
-            uart_put_hex(row[x >> 1U], 8U);
-        }
-        uart_puts("\r\n");
+        rx_len = MSS_UART_get_rx(p_uartmap_u54_1, g_rx_buff, sizeof(g_rx_buff));
     }
 }
 
@@ -883,11 +764,6 @@ void u54_1(void)
 #endif
 
     (void)mss_config_clk_rst(MSS_PERIPH_MMUART_U54_1, (uint8_t)1, PERIPHERAL_ON);
-    (void)mss_config_clk_rst(MSS_PERIPH_MMUART_U54_2, (uint8_t)1, PERIPHERAL_ON);
-    (void)mss_config_clk_rst(MSS_PERIPH_MMUART_U54_3, (uint8_t)1, PERIPHERAL_ON);
-    (void)mss_config_clk_rst(MSS_PERIPH_MMUART_U54_4, (uint8_t)1, PERIPHERAL_ON);
-    (void)mss_config_clk_rst(MSS_PERIPH_CFM, (uint8_t)1, PERIPHERAL_ON);
-    (void)mss_config_clk_rst(MSS_PERIPH_GPIO1, (uint8_t)MPFS_HAL_FIRST_HART, PERIPHERAL_ON);
     (void)mss_config_clk_rst(MSS_PERIPH_GPIO2, (uint8_t)MPFS_HAL_FIRST_HART, PERIPHERAL_ON);
     (void)mss_config_clk_rst(MSS_PERIPH_I2C1, (uint8_t)MPFS_HAL_FIRST_HART, PERIPHERAL_ON);
     (void)mss_config_clk_rst(MSS_PERIPH_FIC0, (uint8_t)1, PERIPHERAL_ON);
@@ -897,16 +773,12 @@ void u54_1(void)
                   MSS_UART_115200_BAUD,
                   MSS_UART_DATA_8_BITS | MSS_UART_NO_PARITY | MSS_UART_ONE_STOP_BIT);
 
-    MSS_UART_polled_tx(p_uartmap_u54_1, g_message1, sizeof(g_message1) - 1U);
-
-    /* Confirm LCD path at boot even when camera is disconnected */
+    cam_init_gamma_lut();
     draw_color_bars();
 
-    /* Configure camera enable pin (GPIO2_15) */
+    /* Configure camera enable pin (GPIO2_15) and I2C1 interrupt path */
     MSS_GPIO_init(CAM_EN_GPIO_INST);
     MSS_GPIO_config(CAM_EN_GPIO_INST, CAM_EN_GPIO_PIN, MSS_GPIO_OUTPUT_MODE);
-
-    /* Initialize I2C1 before enabling PLIC and machine external interrupts */
     cam_i2c1_init();
 
     PLIC_init();
@@ -915,7 +787,7 @@ void u54_1(void)
     set_csr(mie, MIP_MEIP);
     __enable_irq();
 
-    /* Reset/enable pulse on GPIO2_15 */
+    /* Power-up / reset pulse on GPIO2_15 */
     MSS_GPIO_set_output(CAM_EN_GPIO_INST, CAM_EN_GPIO_PIN, 1U);
     delay_approx_ms(20U);
     MSS_GPIO_set_output(CAM_EN_GPIO_INST, CAM_EN_GPIO_PIN, 0U);
@@ -923,58 +795,19 @@ void u54_1(void)
     MSS_GPIO_set_output(CAM_EN_GPIO_INST, CAM_EN_GPIO_PIN, 1U);
     delay_approx_ms(20U);
 
-    uart_puts("[CAM] GPIO2_15 set HIGH.\r\n");
-    (void)imx219_probe_id();
+    /* Probe Chip ID, configure IMX219, and start streaming so camera is ready */
+    (void)imx219_init_and_start();
 
-    MSS_UART_polled_tx(p_uartmap_u54_1, g_message2, sizeof(g_message2) - 1U);
+    cam_print_state();
+    cam_print_isp_status();
 
-    while (1u)
+    while (1U)
     {
-        g_rx_size = (uint8_t)MSS_UART_get_rx(p_uartmap_u54_1, g_rx_buff, sizeof(g_rx_buff));
+        uart_poll_and_dispatch();
 
-        if (g_rx_size > 0u)
+        if (g_live_preview != 0U)
         {
-            switch (g_rx_buff[0u])
-            {
-            case '1':
-                draw_color_bars();
-                break;
-            case '2':
-                draw_black_screen();
-                break;
-            case '3':
-                (void)imx219_probe_id();
-                break;
-            case '4':
-                imx219_configure_and_start(0U);
-                break;
-            case '5':
-                imx219_configure_and_start(1U);
-                break;
-            case '6':
-                imx219_stop();
-                break;
-            case '7':
-                check_camera_ddr_slots();
-                break;
-            case '8':
-                cam_i2c1_burst_probe();
-                break;
-            case '9':
-                cam_i2c1_scan();
-                break;
-            case '0':
-                cam_show_single_frame((uint32_t)CAM_DDR_READ_BASE);
-                break;
-            case 'L':
-            case 'l':
-                cam_live_stream_to_lcd((uint32_t)CAM_DDR_READ_BASE);
-                break;
-            default:
-                MSS_UART_polled_tx(p_uartmap_u54_1, g_rx_buff, g_rx_size);
-                break;
-            }
-            g_rx_size = 0U;
+            cam_render_frame_to_lcd((uint32_t)CAM_DDR_READ_BASE);
         }
     }
 }

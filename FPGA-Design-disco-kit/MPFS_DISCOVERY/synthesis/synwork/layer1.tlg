@@ -87,14 +87,14 @@ Running optimization stage 1 on BAYER_FILTER_4k .......
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_b_18(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_g_17(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_r_23(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 167MB peak: 169MB)
+Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 168MB peak: 170MB)
 @N: CD630 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3004:7:3004:21|Synthesizing work.bayer_filter_4k.bayer_filter.
 Post processing for work.bayer_filter_4k.bayer_filter
 Running optimization stage 1 on BAYER_FILTER_4k .......
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_b_18(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_g_17(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3179:4:3179:5|Pruning unused bits 12 to 8 of s_r_23(12 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 168MB peak: 169MB)
+Finished optimization stage 1 on BAYER_FILTER_4k (CPU Time 0h:00m:00s, Memory Used current: 168MB peak: 170MB)
 @N: CD630 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3004:7:3004:21|Synthesizing work.bayer_filter_4k.bayer_filter.
 Post processing for work.bayer_filter_4k.bayer_filter
 Running optimization stage 1 on BAYER_FILTER_4k .......
@@ -320,15 +320,15 @@ State machine has 3 reachable states with original encodings of:
 Finished optimization stage 2 on READ_LSRAM_4k_8_16 (CPU Time 0h:00m:00s, Memory Used current: 178MB peak: 264MB)
 Running optimization stage 2 on BAYER_FILTER_4k_8_0 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3034:4:3034:10|Input H_MAX_I is unused.
-Finished optimization stage 2 on BAYER_FILTER_4k_8_0 (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Finished optimization stage 2 on BAYER_FILTER_4k_8_0 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
 Running optimization stage 2 on BAYER_FILTER_4k_8_1 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3028:4:3028:7|Input HC_I is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3034:4:3034:10|Input H_MAX_I is unused.
-Finished optimization stage 2 on BAYER_FILTER_4k_8_1 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
+Finished optimization stage 2 on BAYER_FILTER_4k_8_1 (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
 Running optimization stage 2 on BAYER_FILTER_4k_8_2 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3028:4:3028:7|Input HC_I is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\Bayer_Interpolation\4.7.0\RTL\Bayer_Interpolation.vhd":3034:4:3034:10|Input H_MAX_I is unused.
-Finished optimization stage 2 on BAYER_FILTER_4k_8_2 (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Finished optimization stage 2 on BAYER_FILTER_4k_8_2 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
 Running optimization stage 2 on BAYER_FILTER_4k_8_3 .......
 Finished optimization stage 2 on BAYER_FILTER_4k_8_3 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
 Running optimization stage 2 on ramDualPort_bayer_4k_32_16_2048 .......
@@ -404,9 +404,9 @@ State machine has 3 reachable states with original encodings of:
    01
    10
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\DDR_write_controller.vhd":57:4:57:19|Input port bits 2 to 0 of frame_ddr_addr_i(7 downto 0) are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on DDR_write_controller (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Finished optimization stage 2 on DDR_write_controller (CPU Time 0h:00m:00s, Memory Used current: 180MB peak: 264MB)
 Running optimization stage 2 on work_register_config_register_config_1_1_G_REGISTER_WIDTH .......
-Finished optimization stage 2 on work_register_config_register_config_1_1_G_REGISTER_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 181MB peak: 264MB)
+Finished optimization stage 2 on work_register_config_register_config_1_1_G_REGISTER_WIDTH (CPU Time 0h:00m:00s, Memory Used current: 180MB peak: 264MB)
 Running optimization stage 2 on RGB2YCbCr_8_8 .......
 Finished optimization stage 2 on RGB2YCbCr_8_8 (CPU Time 0h:00m:00s, Memory Used current: 182MB peak: 264MB)
 Running optimization stage 2 on RGBtoYCbCr_8_8_3_0_1 .......

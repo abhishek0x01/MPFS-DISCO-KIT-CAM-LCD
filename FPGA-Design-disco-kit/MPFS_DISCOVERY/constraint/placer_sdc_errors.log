@@ -1,1 +1,2 @@
-No errors or warnings found.
+Warning: SDC0028: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc:93: Invalid multicycle constraint: No existing path.
+Warning: SDC0028: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc:95: Invalid multicycle constraint: No existing path.

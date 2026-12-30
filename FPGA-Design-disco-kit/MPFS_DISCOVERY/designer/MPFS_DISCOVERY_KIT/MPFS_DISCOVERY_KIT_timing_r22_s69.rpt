@@ -1,0 +1,3019 @@
+Timing Report Max Delay Analysis
+
+SmartTime Version 2025.2
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+Date: Wed Dec 30 10:48:10 2026
+
+
+Design: MPFS_DISCOVERY_KIT
+Family: PolarFireSoC
+Die: MPFS095T
+Package: FCSG325
+Temperature Range: 0 - 100 C
+Voltage Range: 0.97 - 1.03 V
+Speed Grade: -1
+Design State: Post-Layout
+Data source: Production
+Multi Corner Report Operating Conditions: slow_lv_lt,fast_hv_lt,slow_lv_ht
+
+
+-----------------------------------------------------
+SUMMARY
+
+Clock Domain:               CAM1_RX_CLK_P
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C0_0/MIPI_TRAINING_LITE_C0_0/genblk1.bit_algn_move_reg:Q
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.bit_algn_move_reg:Q
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/RX_CLK_ALIGN_MOVE:Q
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               MBUS_SPI_CLK
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_M2F
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_M2F
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+Clock Domain:               REF_CLK_50MHz
+Required Period (ns):       N/A
+Required Frequency (MHz):   N/A
+Worst Slack (ns):           
+Operating Conditions:       
+
+                            Input to Output
+Max Delay (ns):             N/A
+
+END SUMMARY
+-----------------------------------------------------
+
+Clock Domain CAM1_RX_CLK_P
+
+Info: The maximum frequency of this clock domain is limited by the period of pin CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_RXCLK/I_CDD:A
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C0_0/MIPI_TRAINING_LITE_C0_0/genblk1.bit_algn_move_reg:Q
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.bit_algn_move_reg:Q
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/RX_CLK_ALIGN_MOVE:Q
+
+Info: The maximum frequency of this clock domain is limited by the period of pin CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:DELAY_LINE_MOVE
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/RX_CLK_ALIGN_MOVE:Q
+
+No Path 
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/RX_CLK_ALIGN_MOVE:Q
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+SET Register to Register
+
+Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[2]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+  Delay (ns):              6.173
+  Arrival (ns):            8.163
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.234
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[3]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+  Delay (ns):              5.968
+  Arrival (ns):            7.958
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.029
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+  Delay (ns):              5.949
+  Arrival (ns):            7.939
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.010
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C0_0/MIPI_TRAINING_LITE_C0_0/win_len_reg[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+  Delay (ns):              5.962
+  Arrival (ns):            7.930
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.001
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[1]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+  Delay (ns):              5.868
+  Arrival (ns):            7.858
+  Setup (ns):              0.000
+  Minimum Period (ns):     5.929
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[2]:CLK
+  To: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+  data required time                                    N/C
+  data arrival time                          -        8.163
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+               +     0.000          Clock source
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV (r)
+               +     0.561          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO_CLK_DIV_OUT
+  0.561                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:A (r)
+               +     0.174          cell: ADLIB:ICB_CLKINT
+  0.735                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:Y (r)
+               +     0.127          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_NET
+  0.862                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A (r)
+               +     0.158          cell: ADLIB:GB
+  1.020                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:Y (r)
+               +     0.393          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y
+  1.413                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.471                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:Y (f)
+               +     0.519          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK
+  1.990                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[2]:CLK (r)
+               +     0.209          cell: ADLIB:SLE
+  2.199                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.win_valid_cnt[2]:Q (r)
+               +     0.596          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un6_win_valid_w_2
+  2.795                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un55_win_valid_cnt_NE_2_0:B (r)
+               +     0.156          cell: ADLIB:CFG3
+  2.951                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un55_win_valid_cnt_NE_2_0:Y (r)
+               +     0.113          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un55_win_valid_cnt_NE_2_0
+  3.064                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un55_win_valid_cnt_NE_2:C (r)
+               +     0.053          cell: ADLIB:CFG4
+  3.117                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un55_win_valid_cnt_NE_2:Y (r)
+               +     0.356          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un55_win_valid_cnt_NE_2
+  3.473                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un55_win_valid_cnt_NE:B (r)
+               +     0.156          cell: ADLIB:CFG2
+  3.629                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un55_win_valid_cnt_NE:Y (r)
+               +     0.517          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un56_win_valid_cnt
+  4.146                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un1_genblk1.wait_cnt_2:B (r)
+               +     0.142          cell: ADLIB:CFG4
+  4.288                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.un1_genblk1.wait_cnt_2:Y (f)
+               +     0.436          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/wait_cnt_2
+  4.724                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un1_genblk1.state_23_1_1:D (f)
+               +     0.166          cell: ADLIB:CFG4
+  4.890                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un1_genblk1.state_23_1_1:Y (r)
+               +     0.703          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/state_23_1_1
+  5.593                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un1_genblk1.state_23_1:C (r)
+               +     0.142          cell: ADLIB:CFG3
+  5.735                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un1_genblk1.state_23_1:Y (f)
+               +     0.609          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/state_23_1
+  6.344                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un1_genblk1.state_23:B (f)
+               +     0.278          cell: ADLIB:CFG4
+  6.622                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/un1_genblk1.state_23:Y (r)
+               +     0.259          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/state_23
+  6.881                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16_m5s4:B (r)
+               +     0.135          cell: ADLIB:CFG3
+  7.016                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16_m5s4:Y (r)
+               +     0.131          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/N_323
+  7.147                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16_1_0:B (r)
+               +     0.148          cell: ADLIB:CFG4
+  7.295                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16_1_0:Y (f)
+               +     0.361          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/state_16_1_0
+  7.656                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16_1[2]:A (f)
+               +     0.193          cell: ADLIB:CFG4
+  7.849                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16_1[2]:Y (f)
+               +     0.137          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/state_16_1[2]
+  7.986                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16[2]:A (f)
+               +     0.151          cell: ADLIB:CFG2
+  8.137                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state_16[2]:Y (f)
+               +     0.026          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/state_16[2]
+  8.163                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D (f)
+                                    
+  8.163                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+               +     0.000          Clock source
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV (r)
+               +     0.511          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO_CLK_DIV_OUT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:A (r)
+               +     0.151          cell: ADLIB:ICB_CLKINT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:Y (r)
+               +     0.116          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_NET
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A (r)
+               +     0.144          cell: ADLIB:GB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:Y (r)
+               +     0.357          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:Y (f)
+               +     0.458          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:CLK (r)
+               +     0.140          
+  N/C                          clock reconvergence pessimism
+               -     0.000          Library setup time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.state[2]:D
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+Path 1
+  From: RXD_N[1]
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[0]:EN
+  Delay (ns):              4.385
+  Arrival (ns):            4.385
+  Setup (ns):              0.136
+  External Setup (ns):     2.724
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: RXD_N[1]
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[1]:EN
+  Delay (ns):              4.303
+  Arrival (ns):            4.303
+  Setup (ns):              0.136
+  External Setup (ns):     2.642
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: RXD_N[1]
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_sync_detect:EN
+  Delay (ns):              4.240
+  Arrival (ns):            4.240
+  Setup (ns):              0.136
+  External Setup (ns):     2.579
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: RXD_N[1]
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[2]:EN
+  Delay (ns):              4.225
+  Arrival (ns):            4.225
+  Setup (ns):              0.136
+  External Setup (ns):     2.565
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: RXD_N[0]
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk1.L0_bit_adjust[0]:EN
+  Delay (ns):              4.198
+  Arrival (ns):            4.198
+  Setup (ns):              0.128
+  External Setup (ns):     2.535
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: RXD_N[1]
+  To: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[0]:EN
+  data required time                                    N/C
+  data arrival time                          -        4.385
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        RXD_N[1] (r)
+               +     0.000          net: RXD_N[1]
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_IOD_RX/I_INBUF_DIFF_MIPI_1/U_IOPADN:PAD (r)
+               +     0.658          cell: ADLIB:IOPADN_IN
+  0.658                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_IOD_RX/I_INBUF_DIFF_MIPI_1/U_IOPADN:Y (r)
+               +     0.000          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_IOD_RX/I_INBUF_DIFF_MIPI_1/U2_N2P
+  0.658                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_IOD_RX/I_INBUF_DIFF_MIPI_1/U_ION:YIN (r)
+               +     0.336          cell: ADLIB:IOIN_IB_E
+  0.994                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_IOD_RX/I_INBUF_DIFF_MIPI_1/U_ION:Y (r)
+               +     1.542          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0_L1_LP_DATA_N
+  2.536                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/un1_rstn_IN_POST_INV1_0:B (r)
+               +     0.053          cell: ADLIB:CFG2
+  2.589                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/un1_rstn_IN_POST_INV1_0:Y (r)
+               +     0.459          net: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/un1_rstn_IN_POST_INV1_0_Z
+  3.048                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/genblk2.un1_end_of_pckt_i_i_o2:A (r)
+               +     0.078          cell: ADLIB:CFG2
+  3.126                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/genblk2.un1_end_of_pckt_i_i_o2:Y (r)
+               +     0.142          net: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/N_294
+  3.268                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_2:C (r)
+               +     0.073          cell: ADLIB:CFG4
+  3.341                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_2:Y (f)
+               +     0.208          net: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_2_Z
+  3.549                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_5:D (f)
+               +     0.071          cell: ADLIB:CFG4
+  3.620                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_5:Y (f)
+               +     0.152          net: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_5_Z
+  3.772                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_5_RNISU07O:D (f)
+               +     0.278          cell: ADLIB:CFG4
+  4.050                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk18.U0/dcram/un1_L1_bit_adjust48_0_a2_0_5_RNISU07O:Y (r)
+               +     0.335          net: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/un1_L1_bit_adjust48_i
+  4.385                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[0]:EN (r)
+                                    
+  4.385                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+               +     0.000          Clock source
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV (r)
+               +     0.511          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO_CLK_DIV_OUT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:A (r)
+               +     0.151          cell: ADLIB:ICB_CLKINT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:Y (r)
+               +     0.116          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_NET
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A (r)
+               +     0.144          cell: ADLIB:GB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:Y (r)
+               +     0.357          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:Y (f)
+               +     0.466          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[0]:CLK (r)
+               -     0.136          Library setup time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/embsync_detect_0/genblk2.L1_bit_adjust[0]:EN
+
+
+Operating Conditions : slow_lv_ht
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C0_0/MIPI_TRAINING_LITE_C0_0/genblk1.bit_algn_move_reg:Q to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+No Path 
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C0_0/MIPI_TRAINING_LITE_C0_0/genblk1.bit_algn_move_reg:Q to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.bit_algn_move_reg:Q to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+No Path 
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.bit_algn_move_reg:Q to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/RX_CLK_ALIGN_MOVE:Q to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+No Path 
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/COREBCLKSCLKALIGN_0/PF_IOD_GENERIC_RX_C0_TR_0/genblk1.U_ICB_BCLKSCLKALIGN/RX_CLK_ALIGN_MOVE:Q to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+No Path 
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+----------------------------------------------------
+
+SET CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+No Path 
+
+END SET CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 to CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.lt_flg_cnt[2]:ALn
+  Delay (ns):              2.430
+  Arrival (ns):            4.406
+  Recovery (ns):           0.196
+  Minimum Period (ns):     2.688
+  Skew (ns):               0.062
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.ely_flg_cnt[3]:ALn
+  Delay (ns):              2.430
+  Arrival (ns):            4.406
+  Recovery (ns):           0.196
+  Minimum Period (ns):     2.688
+  Skew (ns):               0.062
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.ely_flg_cnt[0]:ALn
+  Delay (ns):              2.430
+  Arrival (ns):            4.406
+  Recovery (ns):           0.196
+  Minimum Period (ns):     2.688
+  Skew (ns):               0.062
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.ely_flg_cnt[2]:ALn
+  Delay (ns):              2.430
+  Arrival (ns):            4.406
+  Recovery (ns):           0.196
+  Minimum Period (ns):     2.687
+  Skew (ns):               0.061
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.ely_flg_cnt[1]:ALn
+  Delay (ns):              2.429
+  Arrival (ns):            4.405
+  Recovery (ns):           0.196
+  Minimum Period (ns):     2.687
+  Skew (ns):               0.062
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK
+  To: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.lt_flg_cnt[2]:ALn
+  data required time                                    N/C
+  data arrival time                          -        4.406
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+               +     0.000          Clock source
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV (r)
+               +     0.561          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO_CLK_DIV_OUT
+  0.561                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:A (r)
+               +     0.174          cell: ADLIB:ICB_CLKINT
+  0.735                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:Y (r)
+               +     0.127          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_NET
+  0.862                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A (r)
+               +     0.158          cell: ADLIB:GB
+  1.020                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:Y (r)
+               +     0.393          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y
+  1.413                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.471                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:Y (f)
+               +     0.505          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK
+  1.976                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  2.177                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/CORERESET_PF_C2_0/CORERESET_PF_C2_0/dff_15[0]:Q (r)
+               +     2.229          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/dff
+  4.406                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.lt_flg_cnt[2]:ALn (r)
+                                    
+  4.406                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+               +     0.000          Clock source
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV (r)
+               +     0.511          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO_CLK_DIV_OUT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:A (r)
+               +     0.151          cell: ADLIB:ICB_CLKINT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:Y (r)
+               +     0.116          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_NET
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A (r)
+               +     0.144          cell: ADLIB:GB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:Y (r)
+               +     0.357          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:Y (f)
+               +     0.443          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.lt_flg_cnt[2]:CLK (r)
+               +     0.140          
+  N/C                          clock reconvergence pessimism
+               -     0.196          Library recovery time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/MIPI_TRAINING_LITE_C1_0/MIPI_TRAINING_LITE_C1_0/genblk1.lt_flg_cnt[2]:ALn
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+
+SET Register to Register
+
+Path 1
+  From: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[4]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:D
+  Delay (ns):              6.536
+  Arrival (ns):            8.608
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.576
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:D
+  Delay (ns):              6.521
+  Arrival (ns):            8.593
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.561
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[1]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:D
+  Delay (ns):              6.325
+  Arrival (ns):            8.398
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.366
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[4]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_g[7]:D
+  Delay (ns):              6.273
+  Arrival (ns):            8.345
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.313
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_g[7]:D
+  Delay (ns):              6.258
+  Arrival (ns):            8.330
+  Setup (ns):              0.000
+  Minimum Period (ns):     6.298
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[4]:CLK
+  To: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:D
+  data required time                                    N/C
+  data arrival time                          -        8.608
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 (r)
+               +     0.225          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0
+  0.225                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:A (r)
+               +     0.141          cell: ADLIB:ICB_CLKINT
+  0.366                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:Y (r)
+               +     0.631          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_NET
+  0.997                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:A (r)
+               +     0.173          cell: ADLIB:GB
+  1.170                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:Y (r)
+               +     0.392          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y
+  1.562                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.620                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4:Y (f)
+               +     0.452          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4_rgb_net_1
+  2.072                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[4]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  2.273                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/WRITE_LSRAM_INST/V_RES_O[4]:Q (r)
+               +     0.881          net: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/s_v_resolution[4]
+  3.154                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_4:B (r)
+               +     0.094          cell: ADLIB:ARI1_CC
+  3.248                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_4:P (f)
+               +     0.015          net: NET_CC_CONFIG7836
+  3.263                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_0_CC_0:P[4] (f)
+               +     0.385          cell: ADLIB:CC_CONFIG
+  3.648                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_0_CC_0:CC[10] (r)
+               +     0.000          net: NET_CC_CONFIG7863
+  3.648                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_10:CC (r)
+               +     0.063          cell: ADLIB:ARI1_CC
+  3.711                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_10:S (r)
+               +     0.666          net: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/un14_s_boundary_hc_vc_a_4[10]
+  4.377                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_10_RNI37U9S2:B (r)
+               +     0.094          cell: ADLIB:ARI1_CC
+  4.471                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_10_RNI37U9S2:P (f)
+               +     0.016          net: NET_CC_CONFIG1661
+  4.487                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_1_RNI5AU3G_CC_1:P[1] (f)
+               +     0.417          cell: ADLIB:CC_CONFIG
+  4.904                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_cry_1_RNI5AU3G_CC_1:CC[4] (r)
+               +     0.000          net: NET_CC_CONFIG1676
+  4.904                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_s_15_RNICC41G4_FCINST1:CC (r)
+               +     0.063          cell: ADLIB:FCEND_BUFF_CC
+  4.967                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST1/op_eq.un14_s_boundary_hc_vc_a_4_s_15_RNICC41G4_FCINST1:CO (r)
+               +     1.276          net: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/un14_s_boundary_hc_vc
+  6.243                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST2/s_b_17_sn_m3:C (r)
+               +     0.157          cell: ADLIB:CFG3
+  6.400                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST2/s_b_17_sn_m3:Y (f)
+               +     1.119          net: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/s_b_17_sn_N_4
+  7.519                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b_17_2_1[0]:C (f)
+               +     0.234          cell: ADLIB:CFG4
+  7.753                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b_17_2_1[0]:Y (r)
+               +     0.741          net: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/N_1964_1
+  8.494                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b_17[0]:B (r)
+               +     0.090          cell: ADLIB:CFG4
+  8.584                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b_17[0]:Y (r)
+               +     0.024          net: CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b_17_Z[0]
+  8.608                        CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:D (r)
+                                    
+  8.608                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 (r)
+               +     0.205          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:A (r)
+               +     0.122          cell: ADLIB:ICB_CLKINT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:Y (r)
+               +     0.573          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_NET
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:A (r)
+               +     0.157          cell: ADLIB:GB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:Y (r)
+               +     0.357          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4:Y (f)
+               +     0.412          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4_rgb_net_1
+  N/C                          CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:CLK (r)
+               +     0.154          
+  N/C                          clock reconvergence pessimism
+               -     0.000          Library setup time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/DDR_Write_0/Bayer_Interpolation_C2_0/Bayer_Interpolation_C2_0/Bayer_4p_Native_FORMAT.Bayer_4P_Native_INST/bayer_interpolation_4pix.Bayer_Interpolation_4pix_inst/BAYER_INTERPOLATION_INST3/s_b[0]:D
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV to CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+
+Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[11]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[11]:D
+  Delay (ns):              0.478
+  Arrival (ns):            2.327
+  Setup (ns):              0.000
+  Operating Conditions: slow_lv_lt
+
+Path 2
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[5]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[5]:D
+  Delay (ns):              0.475
+  Arrival (ns):            2.323
+  Setup (ns):              0.000
+  Operating Conditions: slow_lv_lt
+
+Path 3
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[1]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[1]:D
+  Delay (ns):              0.467
+  Arrival (ns):            2.317
+  Setup (ns):              0.000
+  Operating Conditions: slow_lv_lt
+
+Path 4
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[6]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[6]:D
+  Delay (ns):              0.453
+  Arrival (ns):            2.314
+  Setup (ns):              0.000
+  Operating Conditions: slow_lv_lt
+
+Path 5
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk2.frame_valid_out_VC3:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/fv_reg_VC3:D
+  Delay (ns):              0.454
+  Arrival (ns):            2.336
+  Setup (ns):              0.000
+  Operating Conditions: slow_lv_lt
+
+
+Expanded Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[11]:CLK
+  To: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[11]:D
+  data required time                                    N/C
+  data arrival time                          -        2.327
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV
+               +     0.000          Clock source
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV (r)
+               +     0.550          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO_CLK_DIV_OUT
+  0.550                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:A (r)
+               +     0.170          cell: ADLIB:ICB_CLKINT
+  0.720                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_1:Y (r)
+               +     0.107          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0_NET
+  0.827                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:A (r)
+               +     0.160          cell: ADLIB:GB
+  0.987                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0:Y (r)
+               +     0.378          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_Y
+  1.365                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:A (r)
+               +     0.060          cell: ADLIB:RGB
+  1.425                        CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/CLKINT_0/U0_RGB1:Y (f)
+               +     0.424          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK
+  1.849                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[11]:CLK (r)
+               +     0.218          cell: ADLIB:SLE
+  2.067                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr[11]:Q (r)
+               +     0.260          net: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_rr_Z[11]
+  2.327                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[11]:D (r)
+                                    
+  2.327                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 (r)
+               +     0.208          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:A (r)
+               +     0.118          cell: ADLIB:ICB_CLKINT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:Y (r)
+               +     0.513          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_NET
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:A (r)
+               +     0.160          cell: ADLIB:GB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:Y (r)
+               +     0.341          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB3:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB3:Y (f)
+               +     0.380          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB3_rgb_net_1
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[11]:CLK (r)
+               -     0.000          Library setup time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/wraddr_sync_r[11]:D
+
+
+Operating Conditions : slow_lv_lt
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD:Y_DIV to CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+
+----------------------------------------------------
+
+SET CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 to CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+
+No Path 
+
+END SET CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 to CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_3/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              2.535
+  Arrival (ns):            4.634
+  Recovery (ns):           0.257
+  Minimum Period (ns):     2.686
+  Skew (ns):              -0.106
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_1/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              2.515
+  Arrival (ns):            4.614
+  Recovery (ns):           0.257
+  Minimum Period (ns):     2.685
+  Skew (ns):              -0.087
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              2.527
+  Arrival (ns):            4.626
+  Recovery (ns):           0.257
+  Minimum Period (ns):     2.685
+  Skew (ns):              -0.099
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_2/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              2.524
+  Arrival (ns):            4.623
+  Recovery (ns):           0.257
+  Minimum Period (ns):     2.684
+  Skew (ns):              -0.097
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/line_smoother_0/line_mem_line_mem_0_1/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              2.518
+  Arrival (ns):            4.617
+  Recovery (ns):           0.257
+  Minimum Period (ns):     2.683
+  Skew (ns):              -0.092
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK
+  To: CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_3/INST_RAM1K20_IP:A_DOUT_ARST_N
+  data required time                                    N/C
+  data arrival time                          -        4.634
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  0.000                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 (r)
+               +     0.225          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0
+  0.225                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:A (r)
+               +     0.141          cell: ADLIB:ICB_CLKINT
+  0.366                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:Y (r)
+               +     0.631          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_NET
+  0.997                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:A (r)
+               +     0.173          cell: ADLIB:GB
+  1.170                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:Y (r)
+               +     0.392          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y
+  1.562                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.620                        CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4:Y (f)
+               +     0.479          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB4_rgb_net_1
+  2.099                        CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  2.300                        CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]:Q (r)
+               +     0.997          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_Z[0]
+  3.297                        CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]:A (r)
+               +     0.141          cell: ADLIB:GB
+  3.438                        CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]:Y (r)
+               +     0.400          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_Y
+  3.838                        CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_RGB1_RGB4:A (r)
+               +     0.058          cell: ADLIB:RGB
+  3.896                        CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_RGB1_RGB4:Y (f)
+               +     0.738          net: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_RGB1_RGB4_rgb_net_1
+  4.634                        CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_3/INST_RAM1K20_IP:A_DOUT_ARST_N (r)
+                                    
+  4.634                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 (r)
+               +     0.205          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0_clkint_0
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:A (r)
+               +     0.122          cell: ADLIB:ICB_CLKINT
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_1:Y (r)
+               +     0.573          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0_NET
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:A (r)
+               +     0.157          cell: ADLIB:GB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0:Y (r)
+               +     0.357          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_Y
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB3:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB3:Y (f)
+               +     0.613          net: CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/clkint_0/U0_RGB1_RGB3_rgb_net_1
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_3/INST_RAM1K20_IP:A_CLK (r)
+               +     0.126          
+  N/C                          clock reconvergence pessimism
+               -     0.257          Library recovery time: ADLIB:RAM1K20_IP
+  N/C                          CAMERA_DDR_1/IMX219_IF_TOP_0/mipicsi2rxdecoderPF_C0_0/mipicsi2rxdecoderPF_C1_0/genblk1.mipicsi2rxdecoderPF_native/mipi_csi2_rxdecoder_0/genblk6.b2p_VC0/byte2pix_fifo/dcram/ram_block_ram_block_0_3/INST_RAM1K20_IP:A_DOUT_ARST_N
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+
+SET Register to Register
+
+Path 1
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0/genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL/genblk1.wready_mc:CLK
+  To:   FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/INST_RAM1K20_IP:A_BLK_EN[0]
+  Delay (ns):              9.592
+  Arrival (ns):           12.925
+  Setup (ns):              0.611
+  Minimum Period (ns):    10.130
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R15C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[3]:D
+  Delay (ns):              9.757
+  Arrival (ns):           13.283
+  Setup (ns):              0.000
+  Minimum Period (ns):    10.057
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R0C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[3]:D
+  Delay (ns):              9.740
+  Arrival (ns):           13.261
+  Setup (ns):              0.000
+  Minimum Period (ns):    10.035
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R4C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[3]:D
+  Delay (ns):              9.723
+  Arrival (ns):           13.230
+  Setup (ns):              0.000
+  Minimum Period (ns):    10.004
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R9C0/INST_RAM1K20_IP:B_CLK
+  To:   FIC_0_PERIPHERALS_0/lcd_controller_top_0/tx_data[3]:D
+  Delay (ns):              9.713
+  Arrival (ns):           13.219
+  Setup (ns):              0.000
+  Minimum Period (ns):     9.993
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0/genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL/genblk1.wready_mc:CLK
+  To: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/INST_RAM1K20_IP:A_BLK_EN[0]
+  data required time                                    N/C
+  data arrival time                          -       12.925
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0 (r)
+               +     1.709          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0
+  1.709                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:A (r)
+               +     0.150          cell: ADLIB:ICB_CLKINT
+  1.859                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:Y (r)
+               +     0.386          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_NET
+  2.245                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0:A (r)
+               +     0.167          cell: ADLIB:GB
+  2.412                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0:Y (r)
+               +     0.405          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_gbs_1
+  2.817                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB6:A (r)
+               +     0.058          cell: ADLIB:RGB
+  2.875                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB6:Y (f)
+               +     0.458          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB6_rgb_net_1
+  3.333                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0/genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL/genblk1.wready_mc:CLK (r)
+               +     0.209          cell: ADLIB:SLE
+  3.542                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0/genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL/genblk1.wready_mc:Q (r)
+               +     0.905          net: FIC_0_PERIPHERALS_0/FIC0_INITIATOR_AXI4mslave2_WREADY
+  4.447                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0/genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL/wen_sc_0_a2:A (r)
+               +     0.053          cell: ADLIB:CFG2
+  4.500                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0/genblk1.genblk1.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL/wen_sc_0_a2:Y (r)
+               +     1.250          net: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/COREAXI4SRAM_0_MEM_WEN
+  5.750                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/MX2_10:C (r)
+               +     0.142          cell: ADLIB:CFG3
+  5.892                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/MX2_10:Y (f)
+               +     1.257          net: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/MX2_10_Y
+  7.149                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/INVBLKX0[0]:A (f)
+               +     0.050          cell: ADLIB:CFG1
+  7.199                        FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/INVBLKX0[0]:Y (r)
+               +     5.490          net: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/Z_BLKX0_0_
+  12.689                       FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/CFG_6:A (r)
+               +     0.078          cell: ADLIB:CFG4_IP_ABCD
+  12.767                       FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/CFG_6:Y (r)
+               +     0.158          net: FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/A_BLK_EN_net[0]
+  12.925                       FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/INST_RAM1K20_IP:A_BLK_EN[0] (r)
+                                    
+  12.925                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0 (r)
+               +     1.555          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:A (r)
+               +     0.130          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:Y (r)
+               +     0.352          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0:A (r)
+               +     0.152          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_GB0:Y (r)
+               +     0.365          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_gbs_1
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB12:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB12:Y (f)
+               +     0.574          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB12_rgb_net_1
+  N/C                          FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/INST_RAM1K20_IP:A_CLK (r)
+               +     0.226          
+  N/C                          clock reconvergence pessimism
+               -     0.611          Library setup time: ADLIB:RAM1K20_IP
+  N/C                          FIC_0_PERIPHERALS_0/PF_SRAM_AHBL_AXI_C0_0/PF_DPSRAM_AHB_AXI_0/PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM_R18C1/INST_RAM1K20_IP:A_BLK_EN[0]
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+Path 1
+  From: FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_wr:CLK
+  To:   lcd_wr
+  Delay (ns):              7.857
+  Arrival (ns):           11.188
+  Clock to Out (ns):      11.188
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_cs:CLK
+  To:   lcd_cs
+  Delay (ns):              7.745
+  Arrival (ns):           11.074
+  Clock to Out (ns):      11.074
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_d[0]:CLK
+  To:   lcd_d[0]
+  Delay (ns):              7.662
+  Arrival (ns):           11.017
+  Clock to Out (ns):      11.017
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_d[1]:CLK
+  To:   lcd_d[1]
+  Delay (ns):              7.518
+  Arrival (ns):           10.874
+  Clock to Out (ns):      10.874
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_d[4]:CLK
+  To:   lcd_d[4]
+  Delay (ns):              7.462
+  Arrival (ns):           10.798
+  Clock to Out (ns):      10.798
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_wr:CLK
+  To: lcd_wr
+  data required time                                    N/C
+  data arrival time                          -       11.188
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0 (r)
+               +     1.709          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0
+  1.709                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:A (r)
+               +     0.150          cell: ADLIB:ICB_CLKINT
+  1.859                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:Y (r)
+               +     0.386          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_NET
+  2.245                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:A (r)
+               +     0.161          cell: ADLIB:GB
+  2.406                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:Y (r)
+               +     0.408          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_Y
+  2.814                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11:A (r)
+               +     0.058          cell: ADLIB:RGB
+  2.872                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11:Y (f)
+               +     0.459          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11_rgb_net_1
+  3.331                        FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_wr:CLK (r)
+               +     0.190          cell: ADLIB:SLE
+  3.521                        FIC_0_PERIPHERALS_0/lcd_controller_top_0/lcd_wr:Q (f)
+               +     4.123          net: lcd_wr_c
+  7.644                        lcd_wr_obuf/U_IOTRI:D (f)
+               +     0.918          cell: ADLIB:IOTRI_OB_EB
+  8.562                        lcd_wr_obuf/U_IOTRI:DOUT (f)
+               +     0.000          net: lcd_wr_obuf/DOUT
+  8.562                        lcd_wr_obuf/U_IOPAD:D (f)
+               +     2.626          cell: ADLIB:IOPAD_TRI
+  11.188                       lcd_wr_obuf/U_IOPAD:PAD (f)
+               +     0.000          net: lcd_wr
+  11.188                       lcd_wr (f)
+                                    
+  11.188                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+                                    
+  N/C                          lcd_wr (f)
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/BYTE_CNT_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              3.362
+  Arrival (ns):            6.701
+  Recovery (ns):           0.281
+  Minimum Period (ns):     3.573
+  Skew (ns):              -0.070
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/DEST_ADDR_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              3.359
+  Arrival (ns):            6.698
+  Recovery (ns):           0.281
+  Minimum Period (ns):     3.572
+  Skew (ns):              -0.068
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_memoryMapDMACache/genblk1.genblk1.UI_ram_wrapper_cache0/ram_cache/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_cache_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              3.347
+  Arrival (ns):            6.686
+  Recovery (ns):           0.281
+  Minimum Period (ns):     3.571
+  Skew (ns):              -0.057
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/NEXT_DSCRPTR_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              3.359
+  Arrival (ns):            6.698
+  Recovery (ns):           0.281
+  Minimum Period (ns):     3.569
+  Skew (ns):              -0.071
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/CONFIG_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  Delay (ns):              3.361
+  Arrival (ns):            6.700
+  Recovery (ns):           0.281
+  Minimum Period (ns):     3.569
+  Skew (ns):              -0.073
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To: FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/BYTE_CNT_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+  data required time                                    N/C
+  data arrival time                          -        6.701
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0 (r)
+               +     1.709          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0
+  1.709                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:A (r)
+               +     0.150          cell: ADLIB:ICB_CLKINT
+  1.859                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:Y (r)
+               +     0.386          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_NET
+  2.245                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:A (r)
+               +     0.161          cell: ADLIB:GB
+  2.406                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:Y (r)
+               +     0.408          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_Y
+  2.814                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11:A (r)
+               +     0.058          cell: ADLIB:RGB
+  2.872                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11:Y (f)
+               +     0.467          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11_rgb_net_1
+  3.339                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  3.540                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:Q (r)
+               +     1.843          net: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_Z[0]
+  5.383                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]:A (r)
+               +     0.141          cell: ADLIB:GB
+  5.524                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]:Y (r)
+               +     0.415          net: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_Y
+  5.939                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_RGB1:A (r)
+               +     0.058          cell: ADLIB:RGB
+  5.997                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_RGB1:Y (f)
+               +     0.704          net: dff_arst_0
+  6.701                        FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/BYTE_CNT_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N (r)
+                                    
+  6.701                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0 (r)
+               +     1.555          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:A (r)
+               +     0.130          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:Y (r)
+               +     0.352          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:Y (r)
+               +     0.375          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1:Y (f)
+               +     0.573          net: CLOCKS_AND_RESETS_0_FIC_0_CLK
+  N/C                          FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/BYTE_CNT_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_CLK (r)
+               +     0.225          
+  N/C                          clock reconvergence pessimism
+               -     0.281          Library recovery time: ADLIB:RAM1K20_IP
+  N/C                          FIC_0_PERIPHERALS_0/DMA_CONTROLLER_inst_0/DMA_CONTROLLER_0/U_bufferDescriptors/BYTE_CNT_RAM/genblk1.genblk1.LI_ram_wrapper_bd/ram_bd/DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd_R0C0/INST_RAM1K20_IP:A_DOUT_ARST_N
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+Path 1
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_14[0]:ALn
+  Delay (ns):             10.016
+  Arrival (ns):           10.016
+  Recovery (ns):           0.196
+  External Recovery (ns):   7.191
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_12[0]:ALn
+  Delay (ns):             10.016
+  Arrival (ns):           10.016
+  Recovery (ns):           0.196
+  External Recovery (ns):   7.191
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]:ALn
+  Delay (ns):             10.015
+  Arrival (ns):           10.015
+  Recovery (ns):           0.196
+  External Recovery (ns):   7.190
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15[0]:ALn
+  Delay (ns):             10.015
+  Arrival (ns):           10.015
+  Recovery (ns):           0.196
+  External Recovery (ns):   7.190
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_13[0]:ALn
+  Delay (ns):             10.015
+  Arrival (ns):           10.015
+  Recovery (ns):           0.196
+  External Recovery (ns):   7.190
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: SWITCH2
+  To: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_14[0]:ALn
+  data required time                                    N/C
+  data arrival time                          -       10.016
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        SWITCH2 (r)
+               +     0.000          net: SWITCH2
+  0.000                        SWITCH2_ibuf/U_IOPAD:PAD (r)
+               +     0.610          cell: ADLIB:IOPAD_IN
+  0.610                        SWITCH2_ibuf/U_IOPAD:Y (r)
+               +     0.000          net: SWITCH2_ibuf/YIN
+  0.610                        SWITCH2_ibuf/U_IOIN:YIN (r)
+               +     0.336          cell: ADLIB:IOIN_IB_E
+  0.946                        SWITCH2_ibuf/U_IOIN:Y (r)
+               +     4.491          net: SWITCH2_c
+  5.437                        CLOCKS_AND_RESETS_0/AND3_0:A (r)
+               +     0.156          cell: ADLIB:CFG3
+  5.593                        CLOCKS_AND_RESETS_0/AND3_0:Y (r)
+               +     1.297          net: CLOCKS_AND_RESETS_0/AND3_0_Y
+  6.890                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/un1_EXT_RST_N_2:C (r)
+               +     0.090          cell: ADLIB:CFG3
+  6.980                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/un1_EXT_RST_N_2:Y (r)
+               +     3.036          net: CLOCKS_AND_RESETS_0/un1_EXT_RST_N_2
+  10.016                       CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_14[0]:ALn (r)
+                                    
+  10.016                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT0 (r)
+               +     1.555          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_0
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:A (r)
+               +     0.130          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_1:Y (r)
+               +     0.352          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0:Y (r)
+               +     0.371          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11:Y (f)
+               +     0.414          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_0/U0_RGB1_RGB11_rgb_net_1
+  N/C                          CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_14[0]:CLK (r)
+               -     0.196          Library recovery time: ADLIB:SLE
+  N/C                          CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_14[0]:ALn
+
+
+Operating Conditions : slow_lv_ht
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+
+SET Register to Register
+
+Path 1
+  From: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[346]:EN
+  Delay (ns):              7.610
+  Arrival (ns):           10.090
+  Setup (ns):              0.136
+  Minimum Period (ns):     7.881
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[474]:EN
+  Delay (ns):              7.609
+  Arrival (ns):           10.089
+  Setup (ns):              0.136
+  Minimum Period (ns):     7.880
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[348]:EN
+  Delay (ns):              7.593
+  Arrival (ns):           10.073
+  Setup (ns):              0.136
+  Minimum Period (ns):     7.865
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[20]:EN
+  Delay (ns):              7.593
+  Arrival (ns):           10.073
+  Setup (ns):              0.136
+  Minimum Period (ns):     7.865
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[476]:EN
+  Delay (ns):              7.593
+  Arrival (ns):           10.073
+  Setup (ns):              0.136
+  Minimum Period (ns):     7.864
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK
+  To: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[346]:EN
+  data required time                                    N/C
+  data arrival time                          -       10.090
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 (r)
+               +     0.982          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_8
+  0.982                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:A (r)
+               +     0.243          cell: ADLIB:ICB_CLKINT
+  1.225                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:Y (r)
+               +     0.138          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_NET
+  1.363                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:A (r)
+               +     0.162          cell: ADLIB:GB
+  1.525                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:Y (r)
+               +     0.411          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y
+  1.936                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB0:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.994                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB0:Y (f)
+               +     0.486          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB0_rgb_net_1
+  2.480                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  2.681                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/caxi4interconnect_DWC_DownConv_Hold_Reg_Wr/DWC_DownConv_hold_data_out[2]:Q (r)
+               +     0.246          net: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/wrCmdFifoRdData[2]
+  2.927                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/sieCntCtrl.sizeCnt28_NE_3_0:A (r)
+               +     0.247          cell: ADLIB:CFG4
+  3.174                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/sieCntCtrl.sizeCnt28_NE_3_0:Y (f)
+               +     0.156          net: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/sizeCnt28_NE_3_0
+  3.330                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/sieCntCtrl.sizeCnt28_NE_3:A (f)
+               +     0.193          cell: ADLIB:CFG2
+  3.523                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/sieCntCtrl.sizeCnt28_NE_3:Y (f)
+               +     0.446          net: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/sizeCnt28_NE_3
+  3.969                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/valid_data_0_sqmuxa_1_RNI9HDIO:A (f)
+               +     0.136          cell: ADLIB:CFG4
+  4.105                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/valid_data_0_sqmuxa_1_RNI9HDIO:Y (r)
+               +     0.394          net: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/valid_data_0_sqmuxa_2
+  4.499                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/master_valid_data_reg_RNI7CDU31:B (r)
+               +     0.247          cell: ADLIB:CFG4
+  4.746                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/master_valid_data_reg_RNI7CDU31:Y (f)
+               +     0.143          net: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/MASTER_b0_1
+  4.889                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/wrCmdFifore_RNI19QJ81:C (f)
+               +     0.136          cell: ADLIB:CFG4
+  5.025                        CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0/COREAXI4INTERCONNECT_C0_0/MstConvertor_loop[0].mstrconv/mstrDWC/genblk1.DownConverter_inst/writeWidthConv/widthConvwr/wrCmdFifore_RNI19QJ81:Y (r)
+               +     1.157          net: CAMERA_DDR_1/FIC2_CAM_INTERCONNECT_0_MASTER0_WREADY
+  6.182                        CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_len_fifo/genblk18.fifo_corefifo_sync_scntr/genblk5.un14_fulli_assert_1.wr_fifo_ren:A (r)
+               +     0.053          cell: ADLIB:CFG2
+  6.235                        CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_len_fifo/genblk18.fifo_corefifo_sync_scntr/genblk5.un14_fulli_assert_1.wr_fifo_ren:Y (r)
+               +     0.779          net: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/wr_fifo_ren
+  7.014                        CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout_0_a2:B (r)
+               +     0.078          cell: ADLIB:CFG4
+  7.092                        CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout_0_a2:Y (r)
+               +     2.998          net: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/update_dout
+  10.090                       CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[346]:EN (r)
+                                    
+  10.090                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 (r)
+               +     0.894          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_8
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:Y (r)
+               +     0.126          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0:A (r)
+               +     0.148          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0:Y (r)
+               +     0.365          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_gbs_1
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB2:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB2:Y (f)
+               +     0.417          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB2_rgb_net_1
+  N/C                          CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[346]:CLK (r)
+               +     0.132          
+  N/C                          clock reconvergence pessimism
+               -     0.136          Library setup time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[346]:EN
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 to CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+
+No Path 
+
+END SET CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0:OUT0 to CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/write_top_0/write_mux_0/data_o_Z[145]:ALn
+  Delay (ns):              2.670
+  Arrival (ns):            5.095
+  Recovery (ns):           0.209
+  Minimum Period (ns):     2.936
+  Skew (ns):               0.057
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/write_top_0/write_mux_0/data_o_Z[143]:ALn
+  Delay (ns):              2.670
+  Arrival (ns):            5.095
+  Recovery (ns):           0.209
+  Minimum Period (ns):     2.936
+  Skew (ns):               0.057
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[280]:ALn
+  Delay (ns):              2.670
+  Arrival (ns):            5.095
+  Recovery (ns):           0.209
+  Minimum Period (ns):     2.935
+  Skew (ns):               0.056
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[158]:ALn
+  Delay (ns):              2.668
+  Arrival (ns):            5.093
+  Recovery (ns):           0.209
+  Minimum Period (ns):     2.935
+  Skew (ns):               0.058
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To:   CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/ddr_rw_arbiter_0/v_wr_data_fifo/genblk19.u_corefifo_fwft/dout[153]:ALn
+  Delay (ns):              2.668
+  Arrival (ns):            5.093
+  Recovery (ns):           0.209
+  Minimum Period (ns):     2.935
+  Skew (ns):               0.058
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK
+  To: CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/write_top_0/write_mux_0/data_o_Z[145]:ALn
+  data required time                                    N/C
+  data arrival time                          -        5.095
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 (r)
+               +     0.982          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_8
+  0.982                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:A (r)
+               +     0.243          cell: ADLIB:ICB_CLKINT
+  1.225                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:Y (r)
+               +     0.138          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_NET
+  1.363                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:A (r)
+               +     0.162          cell: ADLIB:GB
+  1.525                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:Y (r)
+               +     0.391          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y
+  1.916                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB5:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.974                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB5:Y (f)
+               +     0.451          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB5_rgb_net_1
+  2.425                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  2.626                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]:Q (r)
+               +     1.348          net: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_Z[0]
+  3.974                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_GB0:A (r)
+               +     0.139          cell: ADLIB:GB
+  4.113                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_GB0:Y (r)
+               +     0.407          net: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_gbs_1
+  4.520                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_RGB1_RGB1:A (r)
+               +     0.058          cell: ADLIB:RGB
+  4.578                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_RGB1_RGB1:Y (f)
+               +     0.517          net: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_RGB1_RGB1_rgb_net_1
+  5.095                        CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/write_top_0/write_mux_0/data_o_Z[145]:ALn (r)
+                                    
+  5.095                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 (r)
+               +     0.894          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_8
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:Y (r)
+               +     0.126          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0:A (r)
+               +     0.148          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_GB0:Y (r)
+               +     0.365          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_gbs_1
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB2:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB2:Y (f)
+               +     0.440          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB2_rgb_net_1
+  N/C                          CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/write_top_0/write_mux_0/data_o_Z[145]:CLK (r)
+               +     0.132          
+  N/C                          clock reconvergence pessimism
+               -     0.209          Library recovery time: ADLIB:SLE
+  N/C                          CAMERA_DDR_1/DDR_AXI4_ARBITER_PF_C0_0/DDR_AXI4_ARBITER_PF_C0_0/genblk1.DDR_AXI4_ARBITER_PF_0/write_top_0/write_mux_0/data_o_Z[145]:ALn
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+Path 1
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_2[0]:ALn
+  Delay (ns):              8.584
+  Arrival (ns):            8.584
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.587
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_1[0]:ALn
+  Delay (ns):              8.584
+  Arrival (ns):            8.584
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.587
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_11[0]:ALn
+  Delay (ns):              8.584
+  Arrival (ns):            8.584
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.587
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_10[0]:ALn
+  Delay (ns):              8.584
+  Arrival (ns):            8.584
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.587
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_0[0]:ALn
+  Delay (ns):              8.584
+  Arrival (ns):            8.584
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.587
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: SWITCH2
+  To: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_2[0]:ALn
+  data required time                                    N/C
+  data arrival time                          -        8.584
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        SWITCH2 (r)
+               +     0.000          net: SWITCH2
+  0.000                        SWITCH2_ibuf/U_IOPAD:PAD (r)
+               +     0.610          cell: ADLIB:IOPAD_IN
+  0.610                        SWITCH2_ibuf/U_IOPAD:Y (r)
+               +     0.000          net: SWITCH2_ibuf/YIN
+  0.610                        SWITCH2_ibuf/U_IOIN:YIN (r)
+               +     0.336          cell: ADLIB:IOIN_IB_E
+  0.946                        SWITCH2_ibuf/U_IOIN:Y (r)
+               +     4.491          net: SWITCH2_c
+  5.437                        CLOCKS_AND_RESETS_0/AND3_0:A (r)
+               +     0.156          cell: ADLIB:CFG3
+  5.593                        CLOCKS_AND_RESETS_0/AND3_0:Y (r)
+               +     1.297          net: CLOCKS_AND_RESETS_0/AND3_0_Y
+  6.890                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/un1_EXT_RST_N_2:C (r)
+               +     0.090          cell: ADLIB:CFG3
+  6.980                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/un1_EXT_RST_N_2:Y (r)
+               +     1.604          net: CLOCKS_AND_RESETS_0/un1_EXT_RST_N_2
+  8.584                        CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_2[0]:ALn (r)
+                                    
+  8.584                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT2 (r)
+               +     0.894          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_8
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_1:Y (r)
+               +     0.126          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8:Y (r)
+               +     0.355          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB5:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB5:Y (f)
+               +     0.408          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_8/U0_RGB1_RGB5_rgb_net_1
+  N/C                          CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_2[0]:CLK (r)
+               -     0.196          Library recovery time: ADLIB:SLE
+  N/C                          CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_2[0]:ALn
+
+
+Operating Conditions : slow_lv_ht
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+
+SET Register to Register
+
+Path 1
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK
+  To:   FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_ADDR[10]
+  Delay (ns):             12.512
+  Arrival (ns):           15.224
+  Setup (ns):              0.495
+  Minimum Period (ns):    13.226
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK
+  To:   FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_ADDR[9]
+  Delay (ns):             12.475
+  Arrival (ns):           15.187
+  Setup (ns):              0.445
+  Minimum Period (ns):    13.139
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK
+  To:   FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_0/INST_RAM1K20_IP:A_ADDR[10]
+  Delay (ns):             12.325
+  Arrival (ns):           15.037
+  Setup (ns):              0.495
+  Minimum Period (ns):    13.038
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK
+  To:   FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_ADDR[8]
+  Delay (ns):             12.262
+  Arrival (ns):           14.974
+  Setup (ns):              0.460
+  Minimum Period (ns):    12.941
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK
+  To:   FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_0/INST_RAM1K20_IP:A_ADDR[9]
+  Delay (ns):             12.230
+  Arrival (ns):           14.942
+  Setup (ns):              0.445
+  Minimum Period (ns):    12.893
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK
+  To: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_ADDR[10]
+  data required time                                    N/C
+  data arrival time                          -       15.224
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.983          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  0.983                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.243          cell: ADLIB:ICB_CLKINT
+  1.226                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.144          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  1.370                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.162          cell: ADLIB:GB
+  1.532                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.407          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  1.939                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.997                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1:Y (f)
+               +     0.715          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1_rgb_net_1
+  2.712                        MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_PCLK (r)
+               +     1.768          cell: ADLIB:MSS
+  4.480                        MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:FIC_3_APB_M_PADDR[11] (f)
+               +     3.152          net: MSS_WRAPPER_0_FIC_3_APB_INITIATOR_PADDR[11]
+  7.632                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN24_0_a2_0_3:D (f)
+               +     0.091          cell: ADLIB:CFG4
+  7.723                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN24_0_a2_0_3:Y (r)
+               +     0.112          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN24_0_a2_0_3_Z
+  7.835                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN24_0_a2_0:B (r)
+               +     0.053          cell: ADLIB:CFG3
+  7.888                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN24_0_a2_0:Y (r)
+               +     0.846          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/RDATA_sn_N_68_mux
+  8.734                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN36_0_a3_0_a2_1:C (r)
+               +     0.078          cell: ADLIB:CFG3
+  8.812                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN36_0_a3_0_a2_1:Y (r)
+               +     0.672          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/N_326
+  9.484                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN26_0_a3_0_a2:A (r)
+               +     0.053          cell: ADLIB:CFG3
+  9.537                        FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0/H0_TO_H1_WR_EN26_0_a3_0_a2:Y (r)
+               +     1.018          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/addr_mux_0_H0_TO_H1_WR_EN26
+  10.555                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/A_BUF_PTR_m5_0_a2_i_0_o4[4]:A (r)
+               +     0.090          cell: ADLIB:CFG2
+  10.645                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/A_BUF_PTR_m5_0_a2_i_0_o4[4]:Y (r)
+               +     0.920          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/N_535
+  11.565                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/A_BUF_PTR_ss6_i_0_0_0_a2:D (r)
+               +     0.286          cell: ADLIB:CFG4
+  11.851                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/A_BUF_PTR_ss6_i_0_0_0_a2:Y (f)
+               +     0.436          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/N_1153
+  12.287                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/gen_h1_h2.CH_H1_H2/N_2284_i_i_0_a2:D (f)
+               +     0.193          cell: ADLIB:CFG4
+  12.480                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/gen_h1_h2.CH_H1_H2/N_2284_i_i_0_a2:Y (f)
+               +     0.318          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/N_3199
+  12.798                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/gen_h2_h4.CH_H2_H4/N_177_mux_i_i_0:C (f)
+               +     0.085          cell: ADLIB:CFG4
+  12.883                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/gen_h2_h4.CH_H2_H4/N_177_mux_i_i_0:Y (f)
+               +     0.303          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/N_2962
+  13.186                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/un1_ADDR_IN_1[4]:C (f)
+               +     0.071          cell: ADLIB:CFG3
+  13.257                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/un1_ADDR_IN_1[4]:Y (r)
+               +     0.372          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/un1_ADDR_IN_1_Z[4]
+  13.629                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/COMMON_MB_ADDR_OUT_cry_4_0:B (r)
+               +     0.247          cell: ADLIB:ARI1_CC
+  13.876                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/COMMON_MB_ADDR_OUT_cry_4_0:P (f)
+               +     0.015          net: NET_CC_CONFIG2521
+  13.891                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/COMMON_MB_ADDR_OUT_cry_2_0_CC_0:P[8] (f)
+               +     0.322          cell: ADLIB:CC_CONFIG
+  14.213                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/COMMON_MB_ADDR_OUT_cry_2_0_CC_0:CC[10] (r)
+               +     0.000          net: NET_CC_CONFIG2532
+  14.213                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/COMMON_MB_ADDR_OUT_s_6:CC (r)
+               +     0.063          cell: ADLIB:ARI1_CC
+  14.276                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/mb_addr_decoder/COMMON_MB_ADDR_OUT_s_6:S (r)
+               +     0.780          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/COMMON_MB_ADDR_OUT[6]
+  15.056                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/CFG_25:C (r)
+               +     0.012          cell: ADLIB:CFG4_IP_ABCD
+  15.068                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/CFG_25:IPC (f)
+               +     0.156          net: FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/A_ADDR_net[10]
+  15.224                       FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_ADDR[10] (r)
+                                    
+  15.224                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.895          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.132          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.352          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB3:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB3:Y (f)
+               +     0.553          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB3_rgb_net_1
+  N/C                          FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_CLK (r)
+               +     0.151          
+  N/C                          clock reconvergence pessimism
+               -     0.495          Library setup time: ADLIB:RAM1K20_IP
+  N/C                          FIC_3_PERIPHERALS_0/MIV_IHC_C0_0/MIV_IHC_C0_0/miv_ihc_core_0/common_mailbox_ram/mem_mem_0_1/INST_RAM1K20_IP:A_ADDR[10]
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+Path 1
+  From: RPI_I2C_SCL
+  To:   FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[6]:D
+  Delay (ns):              5.706
+  Arrival (ns):            5.706
+  Setup (ns):              0.000
+  External Setup (ns):     3.502
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: RPI_I2C_SCL
+  To:   FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[12]:D
+  Delay (ns):              5.705
+  Arrival (ns):            5.705
+  Setup (ns):              0.000
+  External Setup (ns):     3.501
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: RPI_I2C_SCL
+  To:   FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[7]:D
+  Delay (ns):              5.702
+  Arrival (ns):            5.702
+  Setup (ns):              0.000
+  External Setup (ns):     3.498
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: RPI_I2C_SCL
+  To:   FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[13]:D
+  Delay (ns):              5.690
+  Arrival (ns):            5.690
+  Setup (ns):              0.000
+  External Setup (ns):     3.486
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: RPI_I2C_SCL
+  To:   FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[9]:D
+  Delay (ns):              5.641
+  Arrival (ns):            5.641
+  Setup (ns):              0.000
+  External Setup (ns):     3.433
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: RPI_I2C_SCL
+  To: FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[6]:D
+  data required time                                    N/C
+  data arrival time                          -        5.706
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        RPI_I2C_SCL (f)
+               +     0.751          cell: ADLIB:IOPAD_BI
+  0.751                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0_SCL_BIBUF/U_IOPAD:Y (f)
+               +     0.000          net: FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0_SCL_BIBUF/YIN
+  0.751                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0_SCL_BIBUF/U_IOBI:YIN (f)
+               +     0.338          cell: ADLIB:IOBI_IB_OB_EB
+  1.089                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0_SCL_BIBUF/U_IOBI:Y (f)
+               +     3.990          net: FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0_SCL_BIBUF_Y
+  5.079                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0_4[0]:B (f)
+               +     0.134          cell: ADLIB:CFG2
+  5.213                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0_4[0]:Y (f)
+               +     0.378          net: FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0_4_Z[0]
+  5.591                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0_ns_0[6]:C (f)
+               +     0.091          cell: ADLIB:CFG4
+  5.682                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0_ns_0[6]:Y (r)
+               +     0.024          net: FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0_ns[6]
+  5.706                        FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[6]:D (r)
+                                    
+  5.706                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.895          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.132          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.371          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB0:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB0:Y (f)
+               +     0.396          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB0_rgb_net_1
+  N/C                          FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[6]:CLK (r)
+               -     0.000          Library setup time: ADLIB:SLE
+  N/C                          FIC_3_PERIPHERALS_0/CORE_I2C_C0_0_WRAPPER_1/COREI2C_C0_0/COREI2C_C0_0/I2C_NUM_GENERATION[0].ui2c/SCLI_ff_reg_0[6]:D
+
+
+Operating Conditions : slow_lv_ht
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+Path 1
+  From: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/URF/control1[1]:CLK
+  To:   SPISDO
+  Delay (ns):              8.978
+  Arrival (ns):           11.430
+  Clock to Out (ns):      11.430
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: FIC_3_PERIPHERALS_0/COREGPIO_C0/GPIO_0/xhdl1.GEN_BITS[4].APB_32.GPOUT_reg[4]:CLK
+  To:   LED5
+  Delay (ns):              8.878
+  Arrival (ns):           11.326
+  Clock to Out (ns):      11.326
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_txzeros:CLK
+  To:   SPISDO
+  Delay (ns):              8.476
+  Arrival (ns):           10.931
+  Clock to Out (ns):      10.931
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/URF/cfg_ssel[0]:CLK
+  To:   SPISS
+  Delay (ns):              8.382
+  Arrival (ns):           10.840
+  Clock to Out (ns):      10.840
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/URF/control1[0]:CLK
+  To:   SPISS
+  Delay (ns):              8.306
+  Arrival (ns):           10.758
+  Clock to Out (ns):      10.758
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/URF/control1[1]:CLK
+  To: SPISDO
+  data required time                                    N/C
+  data arrival time                          -       11.430
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.983          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  0.983                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.243          cell: ADLIB:ICB_CLKINT
+  1.226                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.144          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  1.370                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.162          cell: ADLIB:GB
+  1.532                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.407          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  1.939                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.997                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1:Y (f)
+               +     0.455          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1_rgb_net_1
+  2.452                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/URF/control1[1]:CLK (r)
+               +     0.209          cell: ADLIB:SLE
+  2.661                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/URF/control1[1]:Q (r)
+               +     0.735          net: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/SPIMODE
+  3.396                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_u_2_0_RNO:A (r)
+               +     0.073          cell: ADLIB:CFG2
+  3.469                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_u_2_0_RNO:Y (f)
+               +     0.373          net: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_sn_N_3
+  3.842                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_u_2_0:D (f)
+               +     0.236          cell: ADLIB:CFG4
+  4.078                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_u_2_0:Y (f)
+               +     0.318          net: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/SPISDO_c_2
+  4.396                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_u:A (f)
+               +     0.134          cell: ADLIB:CFG3
+  4.530                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/spi_data_out_u:Y (f)
+               +     3.914          net: SPISDO_c
+  8.444                        SPISDO_obuf/U_IOTRI:D (f)
+               +     0.918          cell: ADLIB:IOTRI_OB_EB
+  9.362                        SPISDO_obuf/U_IOTRI:DOUT (f)
+               +     0.000          net: SPISDO_obuf/DOUT
+  9.362                        SPISDO_obuf/U_IOPAD:D (f)
+               +     2.068          cell: ADLIB:IOPAD_TRI
+  11.430                       SPISDO_obuf/U_IOPAD:PAD (f)
+               +     0.000          net: SPISDO
+  11.430                       SPISDO (f)
+                                    
+  11.430                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+                                    
+  N/C                          SPISDO (f)
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+Path 1
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK
+  To:   FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_state:ALn
+  Delay (ns):              3.410
+  Arrival (ns):            5.836
+  Recovery (ns):           0.209
+  Minimum Period (ns):     3.684
+  Skew (ns):               0.065
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK
+  To:   FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_dataerr:ALn
+  Delay (ns):              3.410
+  Arrival (ns):            5.836
+  Recovery (ns):           0.209
+  Minimum Period (ns):     3.684
+  Skew (ns):               0.065
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK
+  To:   FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_bitcnt[0]:ALn
+  Delay (ns):              3.410
+  Arrival (ns):            5.836
+  Recovery (ns):           0.209
+  Minimum Period (ns):     3.684
+  Skew (ns):               0.065
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK
+  To:   FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_txzeros:ALn
+  Delay (ns):              3.410
+  Arrival (ns):            5.836
+  Recovery (ns):           0.209
+  Minimum Period (ns):     3.683
+  Skew (ns):               0.064
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK
+  To:   FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_checkorun:ALn
+  Delay (ns):              3.409
+  Arrival (ns):            5.835
+  Recovery (ns):           0.209
+  Minimum Period (ns):     3.682
+  Skew (ns):               0.064
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK
+  To: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_state:ALn
+  data required time                                    N/C
+  data arrival time                          -        5.836
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  0.000                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.983          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  0.983                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.243          cell: ADLIB:ICB_CLKINT
+  1.226                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.144          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  1.370                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.162          cell: ADLIB:GB
+  1.532                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.388          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  1.920                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB4:A (r)
+               +     0.058          cell: ADLIB:RGB
+  1.978                        CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB4:Y (f)
+               +     0.448          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB4_rgb_net_1
+  2.426                        CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:CLK (r)
+               +     0.201          cell: ADLIB:SLE
+  2.627                        CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_15[0]:Q (r)
+               +     1.933          net: CLOCKS_AND_RESETS_0_RESET_FIC_3_CLK_CORERESET_0_dff
+  4.560                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/un1_resetn_tx:C (r)
+               +     0.078          cell: ADLIB:CFG3
+  4.638                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/un1_resetn_tx:Y (r)
+               +     1.198          net: FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/un1_resetn_tx_i
+  5.836                        FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_state:ALn (r)
+                                    
+  5.836                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.895          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.132          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.368          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1:Y (f)
+               +     0.405          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB1_rgb_net_1
+  N/C                          FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_state:CLK (r)
+               +     0.151          
+  N/C                          clock reconvergence pessimism
+               -     0.209          Library recovery time: ADLIB:SLE
+  N/C                          FIC_3_PERIPHERALS_0/SPI_FOR_7_SEG_0/SPI_FOR_7_SEG_0/USPI/UCC/stxs_state:ALn
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+Path 1
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_6[0]:ALn
+  Delay (ns):              8.330
+  Arrival (ns):            8.330
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.311
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_4[0]:ALn
+  Delay (ns):              8.329
+  Arrival (ns):            8.329
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.311
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_3[0]:ALn
+  Delay (ns):              8.330
+  Arrival (ns):            8.330
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.311
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_2[0]:ALn
+  Delay (ns):              8.329
+  Arrival (ns):            8.329
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.311
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: SWITCH2
+  To:   CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_1[0]:ALn
+  Delay (ns):              8.329
+  Arrival (ns):            8.329
+  Recovery (ns):           0.196
+  External Recovery (ns):   6.311
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: SWITCH2
+  To: CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_6[0]:ALn
+  data required time                                    N/C
+  data arrival time                          -        8.330
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        SWITCH2 (r)
+               +     0.000          net: SWITCH2
+  0.000                        SWITCH2_ibuf/U_IOPAD:PAD (r)
+               +     0.610          cell: ADLIB:IOPAD_IN
+  0.610                        SWITCH2_ibuf/U_IOPAD:Y (r)
+               +     0.000          net: SWITCH2_ibuf/YIN
+  0.610                        SWITCH2_ibuf/U_IOIN:YIN (r)
+               +     0.336          cell: ADLIB:IOIN_IB_E
+  0.946                        SWITCH2_ibuf/U_IOIN:Y (r)
+               +     4.491          net: SWITCH2_c
+  5.437                        CLOCKS_AND_RESETS_0/AND3_0:A (r)
+               +     0.156          cell: ADLIB:CFG3
+  5.593                        CLOCKS_AND_RESETS_0/AND3_0:Y (r)
+               +     1.297          net: CLOCKS_AND_RESETS_0/AND3_0_Y
+  6.890                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/un1_EXT_RST_N_2:C (r)
+               +     0.090          cell: ADLIB:CFG3
+  6.980                        CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/un1_EXT_RST_N_2:Y (r)
+               +     1.350          net: CLOCKS_AND_RESETS_0/un1_EXT_RST_N_2
+  8.330                        CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_6[0]:ALn (r)
+                                    
+  8.330                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3
+               +     0.000          Clock source
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0:OUT3 (r)
+               +     0.895          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0_clkint_12
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:A (r)
+               +     0.211          cell: ADLIB:ICB_CLKINT
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_1:Y (r)
+               +     0.132          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12_NET
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:A (r)
+               +     0.147          cell: ADLIB:GB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12:Y (r)
+               +     0.371          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_Y
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB0:A (r)
+               +     0.052          cell: ADLIB:RGB
+  N/C                          CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB0:Y (f)
+               +     0.407          net: CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/clkint_12/U0_RGB1_RGB0_rgb_net_1
+  N/C                          CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_6[0]:CLK (r)
+               -     0.196          Library recovery time: ADLIB:SLE
+  N/C                          CLOCKS_AND_RESETS_0/RESET_FIC_3_CLK/CORERESET_0/dff_6[0]:ALn
+
+
+Operating Conditions : slow_lv_ht
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain MBUS_SPI_CLK
+
+Info: The maximum frequency of this clock domain is limited by the period of pin MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_F2M
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+Path 1
+  From: MBUS_SPI_MISO
+  To:   MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_DI_F2M
+  Delay (ns):              3.426
+  Arrival (ns):            3.426
+  Setup (ns):              0.803
+  External Setup (ns):     1.402
+  Operating Conditions: slow_lv_lt
+
+
+Expanded Path 1
+  From: MBUS_SPI_MISO
+  To: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_DI_F2M
+  data required time                                    N/C
+  data arrival time                          -        3.426
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        MBUS_SPI_MISO (f)
+               +     0.000          net: MBUS_SPI_MISO
+  0.000                        MBUS_SPI_MISO_ibuf/U_IOPAD:PAD (f)
+               +     1.082          cell: ADLIB:IOPAD_IN
+  1.082                        MBUS_SPI_MISO_ibuf/U_IOPAD:Y (f)
+               +     0.000          net: MBUS_SPI_MISO_ibuf/YIN
+  1.082                        MBUS_SPI_MISO_ibuf/U_IOIN:YIN (f)
+               +     0.267          cell: ADLIB:IOIN_IB_E
+  1.349                        MBUS_SPI_MISO_ibuf/U_IOIN:Y (f)
+               +     2.077          net: MBUS_SPI_MISO_c
+  3.426                        MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_DI_F2M (f)
+                                    
+  3.426                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          MBUS_SPI_CLK
+               +     0.000          Clock source
+  N/C                          MBUS_SPI_CLK (r)
+               +     0.652          cell: ADLIB:IOPAD_BI
+  N/C                          MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOPAD:Y (r)
+               +     0.000          net: MSS_WRAPPER_0/SPI_0_CLK_BIBUF/YIN
+  N/C                          MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOBI:YIN (r)
+               +     0.262          cell: ADLIB:IOBI_IB_OB_EB
+  N/C                          MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOBI:Y (r)
+               +     1.913          net: MSS_WRAPPER_0/SPI_0_CLK_BIBUF_Y
+  N/C                          MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_F2M (r)
+               -     0.803          Library setup time: ADLIB:MSS
+  N/C                          MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_DI_F2M
+
+
+Operating Conditions : slow_lv_lt
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+Path 1
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_F2M
+  To:   MBUS_SPI_MOSI
+  Delay (ns):             10.397
+  Arrival (ns):           14.685
+  Clock to Out (ns):      14.685
+  Operating Conditions: slow_lv_ht
+
+
+Expanded Path 1
+  From: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_F2M
+  To: MBUS_SPI_MOSI
+  data required time                                    N/C
+  data arrival time                          -       14.685
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        MBUS_SPI_CLK
+               +     0.000          Clock source
+  0.000                        MBUS_SPI_CLK (f)
+               +     1.199          cell: ADLIB:IOPAD_BI
+  1.199                        MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOPAD:Y (f)
+               +     0.000          net: MSS_WRAPPER_0/SPI_0_CLK_BIBUF/YIN
+  1.199                        MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOBI:YIN (f)
+               +     0.338          cell: ADLIB:IOBI_IB_OB_EB
+  1.537                        MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOBI:Y (f)
+               +     2.751          net: MSS_WRAPPER_0/SPI_0_CLK_BIBUF_Y
+  4.288                        MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_F2M (f)
+               +     3.145          cell: ADLIB:MSS
+  7.433                        MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_DO_M2F (f)
+               +     3.707          net: MBUS_SPI_MOSI_c
+  11.140                       MBUS_SPI_MOSI_obuf/U_IOTRI:D (f)
+               +     0.918          cell: ADLIB:IOTRI_OB_EB
+  12.058                       MBUS_SPI_MOSI_obuf/U_IOTRI:DOUT (f)
+               +     0.000          net: MBUS_SPI_MOSI_obuf/DOUT
+  12.058                       MBUS_SPI_MOSI_obuf/U_IOPAD:D (f)
+               +     2.627          cell: ADLIB:IOPAD_TRI
+  14.685                       MBUS_SPI_MOSI_obuf/U_IOPAD:PAD (f)
+               +     0.000          net: MBUS_SPI_MOSI
+  14.685                       MBUS_SPI_MOSI (f)
+                                    
+  14.685                       data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          MBUS_SPI_CLK
+                                    
+  N/C                          MBUS_SPI_MOSI (f)
+
+
+Operating Conditions : slow_lv_ht
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+Path 1
+  From: MBUS_SPI_CS
+  To:   MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_SS_F2M
+  Delay (ns):              3.933
+  Arrival (ns):            3.933
+  Recovery (ns):           1.686
+  External Recovery (ns):   2.524
+  Operating Conditions: slow_lv_lt
+
+
+Expanded Path 1
+  From: MBUS_SPI_CS
+  To: MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_SS_F2M
+  data required time                                    N/C
+  data arrival time                          -        3.933
+  slack                                                 N/C
+  ________________________________________________________
+  Data arrival time calculation
+  0.000                        MBUS_SPI_CS (f)
+               +     1.082          cell: ADLIB:IOPAD_BI
+  1.082                        MSS_WRAPPER_0/SPI_0_SS_BIBUF/U_IOPAD:Y (f)
+               +     0.000          net: MSS_WRAPPER_0/SPI_0_SS_BIBUF/YIN
+  1.082                        MSS_WRAPPER_0/SPI_0_SS_BIBUF/U_IOBI:YIN (f)
+               +     0.267          cell: ADLIB:IOBI_IB_OB_EB
+  1.349                        MSS_WRAPPER_0/SPI_0_SS_BIBUF/U_IOBI:Y (f)
+               +     2.584          net: MSS_WRAPPER_0/SPI_0_SS_BIBUF_Y
+  3.933                        MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_SS_F2M (f)
+                                    
+  3.933                        data arrival time
+  ________________________________________________________
+  Data required time calculation
+  N/C                          MBUS_SPI_CLK
+               +     0.000          Clock source
+  N/C                          MBUS_SPI_CLK (f)
+               +     0.943          cell: ADLIB:IOPAD_BI
+  N/C                          MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOPAD:Y (f)
+               +     0.000          net: MSS_WRAPPER_0/SPI_0_CLK_BIBUF/YIN
+  N/C                          MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOBI:YIN (f)
+               +     0.255          cell: ADLIB:IOBI_IB_OB_EB
+  N/C                          MSS_WRAPPER_0/SPI_0_CLK_BIBUF/U_IOBI:Y (f)
+               +     1.897          net: MSS_WRAPPER_0/SPI_0_CLK_BIBUF_Y
+  N/C                          MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_F2M (f)
+               -     1.686          Library recovery time: ADLIB:MSS
+  N/C                          MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_SS_F2M
+
+
+Operating Conditions : slow_lv_lt
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_M2F
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain MSS_WRAPPER_0/MPFS_DISCOVERY_KIT_MSS_0/I_MSS:SPI_0_CLK_M2F
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Clock Domain REF_CLK_50MHz
+
+Info: The maximum frequency of this clock domain is limited by the minimum pulse widths of pin REF_CLK_50MHz_ibuf/U_IOPAD:PAD
+
+SET Register to Register
+
+No Path 
+
+END SET Register to Register
+
+----------------------------------------------------
+
+SET External Setup
+
+No Path 
+
+END SET External Setup
+
+----------------------------------------------------
+
+SET Clock to Output
+
+No Path 
+
+END SET Clock to Output
+
+----------------------------------------------------
+
+SET Register to Asynchronous
+
+No Path 
+
+END SET Register to Asynchronous
+
+----------------------------------------------------
+
+SET External Recovery
+
+No Path 
+
+END SET External Recovery
+
+----------------------------------------------------
+
+SET Asynchronous to Register
+
+No Path 
+
+END SET Asynchronous to Register
+
+----------------------------------------------------
+
+Path set Pin to Pin
+
+SET Input to Output
+
+No Path 
+
+END SET Input to Output
+
+----------------------------------------------------
+

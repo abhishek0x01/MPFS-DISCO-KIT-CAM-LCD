@@ -20,15 +20,15 @@ OR2             7 uses
 OR3             64 uses
 OR4             1600 uses
 PLL             2 uses
-CFG1           150 uses
-CFG2           3179 uses
-CFG3           6391 uses
-CFG4           7213 uses
+CFG1           154 uses
+CFG2           3193 uses
+CFG3           6516 uses
+CFG4           7362 uses
 
 Carry cells:
-ARI1            3788 uses - used for arithmetic functions
-ARI1            1459 uses - used for Wide-Mux implementation
-Total ARI1      5247 uses
+ARI1            3644 uses - used for arithmetic functions
+ARI1            1443 uses - used for Wide-Mux implementation
+Total ARI1      5087 uses
 
 
 Sequential Cells: 
@@ -39,19 +39,19 @@ DSP Blocks:   24 of 292 (8%)
  MACC_PA:         2 MultSubs
  MACC_PA:         8 Mults
 
-I/O ports: 147
-I/O primitives: 136
+I/O ports: 141
+I/O primitives: 130
 BIBUF          34 uses
 BIBUF_DIFF     2 uses
 INBUF          19 uses
 INBUF_DIFF     3 uses
-OUTBUF         76 uses
+OUTBUF         70 uses
 OUTBUF_DIFF    2 uses
 
 
 Global Clock Buffers: 17
 
-Total LUTs:    22180
+Total LUTs:    22312
 
 Extra resources required for RAM and MACC_PA interface logic during P&R:
 
@@ -61,5 +61,5 @@ MACC_PA     Interface Logic : SLEs = 864; LUTs = 864;
 MACC_PA_BC_ROM     Interface Logic : SLEs = 0; LUTs = 0;
 
 Total number of SLEs after P&R:  17441 + 804 + 8352 + 864 = 27461;
-Total number of LUTs after P&R:  22180 + 804 + 8352 + 864 = 32200;
+Total number of LUTs after P&R:  22312 + 804 + 8352 + 864 = 32332;
 

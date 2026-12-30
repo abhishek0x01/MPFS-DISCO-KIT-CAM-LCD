@@ -1,5 +1,5 @@
 ;--------------------------------------------------------------------------------
-; Date:    Tue Dec 29 16:56:16 2026
+; Date:    Wed Dec 30 14:19:03 2026
 ; version: 2025.2 2025.2.0.14
 ; Design:  MPFS_DISCOVERY_KIT
 ; Family:  PolarFireSoC
@@ -28,13 +28,13 @@ Section PA5GENMASK_OVERRIDE.
 Module  ICBMUXINGPC_SW_0                      728  1        858  1    ICBMUXING       .
         BANKCLK_BRIDGING                      "10'h0"                  U. 
         BANKCLK_CCW_SOURCE_SEL                "30'h18C6318C"           D. 
-        BANKCLK_CW_SOURCE_SEL                 "30'h18C63003"           U. 
+        BANKCLK_CW_SOURCE_SEL                 "30'h18363181"           U. 
         BANK_OUT_CCW_SEL                      "6'h3F"                  D. 
         BANK_OUT_CW_SEL                       "6'h3F"                  D. 
-        CLKSTOP_SOURCE_SEL                    "60'h8C0280"             U. 
+        CLKSTOP_SOURCE_SEL                    "60'h10C0100"            U. 
         DYNEN                                 "1'h1"                   D. 
         DYNEN_SOFT_RESET                      "1'h1"                   D. 
-        NMUX_SEL                              "72'hFC114BFFFFFFFFFFC7" U. 
+        NMUX_SEL                              "72'hFC1FCBFFF1FFFFFFC5" U. 
         SOFT_RESET                            "1'h0"                   D. 
         SOFT_RESET_PERIPH                     "1'h0"                   D. 
         STOP_SEL                              "24'hFFFC33"             U. 
@@ -42,14 +42,14 @@ End_Module.
 
 Module  ICBMUXINGPC_SE_0                      1604 1        1665 2    ICBMUXING       .
         BANKCLK_BRIDGING                      "10'h0"                  N. 
-        BANKCLK_CCW_SOURCE_SEL                "30'h18C0318C"           U. 
+        BANKCLK_CCW_SOURCE_SEL                "30'hC6318C"             U. 
         BANKCLK_CW_SOURCE_SEL                 "30'h18C6318C"           D. 
-        BANK_OUT_CCW_SEL                      "6'h1F"                  U. 
+        BANK_OUT_CCW_SEL                      "6'h2F"                  U. 
         BANK_OUT_CW_SEL                       "6'h3F"                  D. 
         CLKSTOP_SOURCE_SEL                    "60'h1000"               U. 
         DYNEN                                 "1'h1"                   D. 
         DYNEN_SOFT_RESET                      "1'h1"                   D. 
-        NMUX_SEL                              "72'hFFFFFF7FFFDFFFFFFF" U. 
+        NMUX_SEL                              "72'hFFFFFF7FF7FFFFFFFF" U. 
         SOFT_RESET                            "1'h0"                   D. 
         SOFT_RESET_PERIPH                     "1'h0"                   D. 
         STOP_SEL                              "24'hFFFFCF"             U. 
@@ -57,7 +57,7 @@ End_Module.
 
 Module  LANECTRL_S_0                          71   3        58   6    LANECTRL        .
         CDR_CLK_DIV                           "3'h4"                   U. 
-        CDR_CLK_SEL                           "12'h0"                  U. 
+        CDR_CLK_SEL                           "12'h4"                  U. 
         CDR_EN                                "2'h1"                   U. 
         DIV_CLK_EN_SRC                        "2'h3"                   U. 
         DIV_CLK_SEL                           "2'h0"                   U. 
@@ -68,7 +68,7 @@ Module  LANECTRL_S_0                          71   3        58   6    LANECTRL  
         FIFO_MODE                             "1'h0"                   U. 
         FIFO_RD_PTR_MODE                      "3'h3"                   U. 
         HS_IO_CLK_PAUSE_EN                    "1'h1"                   U. 
-        HS_IO_CLK_SEL                         "9'h1C8"                 U. 
+        HS_IO_CLK_SEL                         "9'h1C4"                 U. 
         QDR_EN                                "1'h0"                   U. 
         RANK_2_MODE                           "1'h0"                   U. 
         READ_MARGIN_TEST_EN                   "1'h1"                   U. 

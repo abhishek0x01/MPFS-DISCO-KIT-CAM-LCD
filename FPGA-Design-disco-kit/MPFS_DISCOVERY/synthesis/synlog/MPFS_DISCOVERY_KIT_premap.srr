@@ -1,4 +1,4 @@
-# Tue Dec 29 16:26:40 2026
+# Wed Dec 30 12:23:22 2026
 
 
 Copyright (C) 1994-2025 Synopsys, Inc.
@@ -19,7 +19,7 @@ Synopsys Microchip Technology Pre-mapping, Version map202503actsp1, Build 108R, 
 Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 186MB peak: 186MB)
 
 
-Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:01s; Memory used current: 350MB peak: 350MB)
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 351MB peak: 351MB)
 
 Reading constraint file: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\synthesis.fdc
 @L: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT_scck.rpt 
@@ -29,10 +29,10 @@ See clock summary report "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOV
 @N: MF248 |Running in 64-bit mode.
 @N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
 
-Design Input Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 564MB peak: 564MB)
+Design Input Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 565MB peak: 565MB)
 
 
-Mapper Initialization Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 564MB peak: 565MB)
+Mapper Initialization Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 565MB peak: 566MB)
 
 @W: BN108 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances rgsl. Apply syn_hier to module using name v:caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s.
 @W: BN108 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\slaveconvertor.v":21:7:21:38|syn_hier attribute not currently supported on instances slvdwc. Apply syn_hier to module using name v:caxi4interconnect_SlvDataWidthConverter_Z67_layer0.
@@ -79,10 +79,10 @@ Mapper Initialization Complete (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0
 @W: BN108 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrDWC. Apply syn_hier to module using name v:caxi4interconnect_MstrDataWidthConv_Z10_layer0.
 @W: BN108 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\masterconvertor.v":21:7:21:39|syn_hier attribute not currently supported on instances mstrCDC. Apply syn_hier to module using name v:caxi4interconnect_MstrClockDomainCrossing_Z12_layer0.
 
-Start loading timing files (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 576MB peak: 576MB)
+Start loading timing files (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 578MB peak: 578MB)
 
 
-Finished loading timing files (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 576MB peak: 578MB)
+Finished loading timing files (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 578MB peak: 580MB)
 
 NConnInternalConnection caching is on
 
@@ -172,13 +172,13 @@ Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic.
 
 Only the first 100 messages of id 'BN108' are reported. To see all messages use 'report_messages -log C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\synlog\MPFS_DISCOVERY_KIT_premap.srr -id BN108' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {BN108} -count unlimited' in the Tcl shell.
 
-Starting HSTDM IP insertion (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 660MB peak: 660MB)
+Starting HSTDM IP insertion (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 663MB peak: 663MB)
 
 
-Finished HSTDM IP insertion (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 660MB peak: 661MB)
+Finished HSTDM IP insertion (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:05s; Memory used current: 663MB peak: 664MB)
 
 
-Start optimization across hierarchy (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 661MB peak: 661MB)
+Start optimization across hierarchy (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:06s; Memory used current: 664MB peak: 664MB)
 
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_15[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Removing sequential instance dff_14[0] (in view: work.CORERESET_CORERESET_0_CORERESET_PF_1(verilog)) of type view:PrimLib.dffr(prim) because it does not drive other instances.
@@ -407,13 +407,13 @@ Multibit Mux Optimization Enabled.
 @W: MO129 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":913:3:913:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.widthConvwr.fixed_burst_f1 is reduced to a combinational gate by constant propagation.
 @W: MO129 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\coreaxi4interconnect\2.9.100\rtl\vlog\core\axi4convertors\dwc_downconv_widthconvwr.v":905:3:905:8|Sequential instance CAMERA_DDR_1.FIC2_CAM_INTERCONNECT_0.COREAXI4INTERCONNECT_C0_0.MstConvertor_loop[0].mstrconv.mstrDWC.genblk1.DownConverter_inst.writeWidthConv.widthConvwr.fixed_burst_det_reg is reduced to a combinational gate by constant propagation.
 
-Finished optimization across hierarchy (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 663MB peak: 663MB)
+Finished optimization across hierarchy (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:07s; Memory used current: 665MB peak: 665MB)
 
 
-Started DisTri Cleanup (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 663MB peak: 664MB)
+Started DisTri Cleanup (Real Time elapsed 0h:00m:08s; CPU Time elapsed 0h:00m:08s; Memory used current: 665MB peak: 666MB)
 
 
-Finished DisTri Cleanup (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:09s; Memory used current: 663MB peak: 664MB)
+Finished DisTri Cleanup (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:09s; Memory used current: 665MB peak: 666MB)
 
 @N: FP130 |Promoting Net FIC_0_PERIPHERALS_0.FIC0_INITIATOR_inst_0.FIC0_INITIATOR_0.arst_aclk_sync.sysReset_arst on CLKINT  I_2 
 @N: FP130 |Promoting Net CLOCKS_AND_RESETS_0.RESET_FIC_2_CLK.CORERESET_0.dff_arst on CLKINT  I_2 
@@ -436,7 +436,7 @@ Finished DisTri Cleanup (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:0
 @N: FX1185 |Applying syn_allowed_resources blockrams=2 on compile point miv_ihc_core_Z93_layer0 
 @N: FX1184 |Applying syn_allowed_resources blockrams=308,dsps=232 on top level netlist MPFS_DISCOVERY_KIT 
 
-Finished netlist restructuring (Real Time elapsed 0h:00m:19s; CPU Time elapsed 0h:00m:18s; Memory used current: 677MB peak: 677MB)
+Finished netlist restructuring (Real Time elapsed 0h:00m:17s; CPU Time elapsed 0h:00m:17s; Memory used current: 680MB peak: 680MB)
 
 Some data will not be shown as it is part of encrypted module
 
@@ -444,62 +444,42 @@ Some data will not be shown as it is part of encrypted module
 Clock Summary
 ******************
 
-          Start                                                                                Requested     Requested     Clock        Clock                                            Clock
-Level     Clock                                                                                Frequency     Period        Type         Group                                            Load 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-0 -       System                                                                               100.0 MHz     10.000        system       system_clkgroup                                  0    
-                                                                                                                                                                                              
-0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_3, Inferred_clkgroup_0_4       10300
-                                                                                                                                                                                              
-0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_1, Inferred_clkgroup_0_2       5695 
-                                                                                                                                                                                              
-0 -       PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_5, Inferred_clkgroup_0_6       2782 
-                                                                                                                                                                                              
-0 -       PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     100.0 MHz     10.000        inferred     Inferred_clkgroup_6, Inferred_clkgroup_0_7       2014 
-                                                                                                                                                                                              
-0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     100.0 MHz     10.000        inferred     Inferred_clkgroup_0, Inferred_clkgroup_0_1       1206 
-                                                                                                                                                                                              
-0 -       PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          100.0 MHz     10.000        inferred     Inferred_clkgroup_10, Inferred_clkgroup_0_11     9    
-                                                                                                                                                                                              
-0 -       MPFS_DISCOVERY_KIT|REF_CLK_50MHz                                                     100.0 MHz     10.000        inferred     Inferred_clkgroup_4, Inferred_clkgroup_0_5       2    
-                                                                                                                                                                                              
-0 -       PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                      100.0 MHz     10.000        inferred     Inferred_clkgroup_2, Inferred_clkgroup_0_3       1    
-==============================================================================================================================================================================================
+          Start                                                                                                   Requested     Requested     Clock                              Clock                Clock
+Level     Clock                                                                                                   Frequency     Period        Type                               Group                Load 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+0 -       REF_CLK_50MHz                                                                                           50.0 MHz      20.000        declared                           default_clkgroup     2    
+1 .         CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0                                         125.0 MHz     8.000         generated (from REF_CLK_50MHz)     default_clkgroup     10300
+1 .         CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2                                         125.0 MHz     8.000         generated (from REF_CLK_50MHz)     default_clkgroup     5695 
+1 .         CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0                                  120.0 MHz     8.333         generated (from REF_CLK_50MHz)     default_clkgroup     2782 
+1 .         CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3                                         50.0 MHz      20.000        generated (from REF_CLK_50MHz)     default_clkgroup     1206 
+1 .         CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1                                         125.0 MHz     8.000         generated (from REF_CLK_50MHz)     default_clkgroup     1    
+                                                                                                                                                                                                           
+0 -       CAM1_RX_CLK_P                                                                                           456.0 MHz     2.193         declared                           default_clkgroup     9    
+1 .         CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV     114.0 MHz     8.772         generated (from CAM1_RX_CLK_P)     default_clkgroup     2014 
+                                                                                                                                                                                                           
+0 -       System                                                                                                  100.0 MHz     10.000        system                             system_clkgroup      0    
+===========================================================================================================================================================================================================
 
 
 
 Clock Load Summary
 ***********************
 
-                                                                                     Clock     Source                                                                                                                 Clock Pin                                                                                                                                                              Non-clock Pin     Non-clock Pin                                                                                        
-Clock                                                                                Load      Pin                                                                                                                    Seq Example                                                                                                                                                            Seq Example       Comb Example                                                                                         
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-System                                                                               0         -                                                                                                                      -                                                                                                                                                                      -                 -                                                                                                    
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      10300     CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT0(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_0_ACLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_0.I(BUFG)                                       
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock                      5695      CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT2(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_2_ACLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_8.I(BUFG)                                       
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock                      2782      CAMERA_DDR_1.IMX219_IF_TOP_0.PF_CCC_C2_0.PF_CCC_C2_0.pll_inst_0.OUT0(PLL)                                              CAMERA_DDR_1.line_smoother_0.fv_d.C                                                                                                                                    -                 CAMERA_DDR_1.IMX219_IF_TOP_0.PF_CCC_C2_0.PF_CCC_C2_0.clkint_0.I(BUFG)                                
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock     2014      CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_CLK_DIV_FIFO.I_CDD.Y_DIV(ICB_CLKDIVDELAY)     CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1\.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.data_in_reverse_L0[7:0].C     -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLKINT_0.I(BUFG)               
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock                     1206      CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT3(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_3_PCLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_12.I(BUFG)                                      
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock                                          9         CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLK_0.Y(INBUF_DIFF)                              CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0.I_LANECTRL.HS_IO_CLK[1]                                                            -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_CASCADED.A(HS_IO_CLK)
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-MPFS_DISCOVERY_KIT|REF_CLK_50MHz                                                     2         REF_CLK_50MHz(port)                                                                                                    CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.REF_CLK_0                                                                                                     -                 CLOCKS_AND_RESETS_0.CLKINT_REF_CLK_50MHz.I(BUFG)                                                     
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
-PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                      1         CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT1(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_1_ACLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_4.I(BUFG)                                       
-====================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================
-
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock which controls 1206 sequential elements including CLOCKS_AND_RESETS_0.RESET_FIC_3_CLK.CORERESET_0.dff_15[0]. This clock has no specified timing constraint which may adversely impact design performance. 
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\microsemi\solutioncore\ddr_axi4_arbiter_pf\2.1.0\rtl\axi_lbus_corefifo_sync_scntr.v":284:3:284:8|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock which controls 5695 sequential elements including CAMERA_DDR_1.DDR_AXI4_ARBITER_PF_C0_0.DDR_AXI4_ARBITER_PF_C0_0.genblk1\.DDR_AXI4_ARBITER_PF_0.ddr_rw_arbiter_0.v_wr_data_fifo.genblk18\.fifo_corefifo_sync_scntr.sc_r_fwft[9:0]. This clock has no specified timing constraint which may adversely impact design performance. 
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\mpfs_discovery_kit_mss\mpfs_discovery_kit_mss.v":1098:40:1098:44|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock which controls 1 sequential elements including MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS. This clock has no specified timing constraint which may adversely impact design performance. 
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\corereset\corereset_0\core\corereset_pf.v":58:0:58:5|Found inferred clock PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock which controls 10300 sequential elements including CLOCKS_AND_RESETS_0.RESET_FIC_0_CLK.CORERESET_0.dff_15[0]. This clock has no specified timing constraint which may adversely impact design performance. 
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\pf_ccc_c2\pf_ccc_c2_0\pf_ccc_c2_pf_ccc_c2_0_pf_ccc.v":39:12:39:21|Found inferred clock MPFS_DISCOVERY_KIT|REF_CLK_50MHz which controls 2 sequential elements including CAMERA_DDR_1.IMX219_IF_TOP_0.PF_CCC_C2_0.PF_CCC_C2_0.pll_inst_0. This clock has no specified timing constraint which may adversely impact design performance. 
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\corereset_pf_c2\corereset_pf_c2_0\core\corereset_pf.v":58:0:58:5|Found inferred clock PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock which controls 2014 sequential elements including CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.CORERESET_PF_C2_0.CORERESET_PF_C2_0.dff_15[0]. This clock has no specified timing constraint which may adversely impact design performance. 
-@W: MT530 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\pf_iod_generic_rx_c0\pf_clk_div_fifo\pf_iod_generic_rx_c0_pf_clk_div_fifo_pf_clk_div_delay.v":26:60:26:64|Found inferred clock PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock which controls 9 sequential elements including CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_CLK_DIV_FIFO.I_CDD. This clock has no specified timing constraint which may adversely impact design performance. 
+                                                                                                      Clock     Source                                                                                                                 Clock Pin                                                                                                                                                              Non-clock Pin     Non-clock Pin                                                                                        
+Clock                                                                                                 Load      Pin                                                                                                                    Seq Example                                                                                                                                                            Seq Example       Comb Example                                                                                         
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+REF_CLK_50MHz                                                                                         2         REF_CLK_50MHz(port)                                                                                                    CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.REF_CLK_0                                                                                                     -                 CLOCKS_AND_RESETS_0.CLKINT_REF_CLK_50MHz.I(BUFG)                                                     
+CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0                                         10300     CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT0(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_0_ACLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_0.I(BUFG)                                       
+CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2                                         5695      CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT2(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_2_ACLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_8.I(BUFG)                                       
+CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0                                  2782      CAMERA_DDR_1.IMX219_IF_TOP_0.PF_CCC_C2_0.PF_CCC_C2_0.pll_inst_0.OUT0(PLL)                                              CAMERA_DDR_1.line_smoother_0.fv_d.C                                                                                                                                    -                 CAMERA_DDR_1.IMX219_IF_TOP_0.PF_CCC_C2_0.PF_CCC_C2_0.clkint_0.I(BUFG)                                
+CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3                                         1206      CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT3(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_3_PCLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_12.I(BUFG)                                      
+CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1                                         1         CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.pll_inst_0.OUT1(PLL)                                                     MSS_WRAPPER_0.MPFS_DISCOVERY_KIT_MSS_0.I_MSS.FIC_1_ACLK                                                                                                                -                 CLOCKS_AND_RESETS_0.CCC_FIC_x_CLK.PF_CCC_C0_0.clkint_4.I(BUFG)                                       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+CAM1_RX_CLK_P                                                                                         9         CAM1_RX_CLK_P(port)                                                                                                    CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_LANECTRL_0.I_LANECTRL.HS_IO_CLK[1]                                                            -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.HS_IO_CLK_CASCADED.A(HS_IO_CLK)
+CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV     2014      CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.PF_CLK_DIV_FIFO.I_CDD.Y_DIV(ICB_CLKDIVDELAY)     CAMERA_DDR_1.IMX219_IF_TOP_0.mipicsi2rxdecoderPF_C0_0.mipicsi2rxdecoderPF_C1_0.genblk1\.mipicsi2rxdecoderPF_native.mipi_csi2_rxdecoder_0.data_in_reverse_L0[7:0].C     -                 CAMERA_DDR_1.IMX219_IF_TOP_0.CAM_IOD_TIP_TOP_0.PF_IOD_GENERIC_RX_C0_0.CLKINT_0.I(BUFG)               
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+System                                                                                                0         -                                                                                                                      -                                                                                                                                                                      -                 -                                                                                                    
+=====================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================
 
 @N: MF670 |Compile point name of library lib:work is being changed from DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAController_Z31_layer0 to DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle
 @N: MF670 |Compile point name of library lib:work is being changed from caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s to caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_
@@ -507,7 +487,7 @@ PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock                 
 Finished Pre Mapping Phase.
 @N: BN225 |Writing default property annotation file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT.sap.
 
-Starting constraint checker (Real Time elapsed 0h:00m:25s; CPU Time elapsed 0h:00m:25s; Memory used current: 624MB peak: 678MB)
+Starting constraint checker (Real Time elapsed 0h:00m:23s; CPU Time elapsed 0h:00m:23s; Memory used current: 624MB peak: 681MB)
 
 Encoding state machine local_wbus_state[3:0] (in view: work.ddr_rw_arbiter_Z7_layer0(verilog))
 original code -> new code
@@ -1214,17 +1194,18 @@ original code -> new code
    101 -> 0100000
    110 -> 1000000
 
-Finished constraint checker preprocessing (Real Time elapsed 0h:00m:26s; CPU Time elapsed 0h:00m:25s; Memory used current: 634MB peak: 678MB)
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:24s; CPU Time elapsed 0h:00m:24s; Memory used current: 633MB peak: 681MB)
 
 Some data will not be shown as it is part of encrypted module
+@W: MF511 |Found issues with constraints. Please check constraint checker report "C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\MPFS_DISCOVERY_KIT_cck.rpt" .
 
-Finished constraint checker (Real Time elapsed 0h:00m:27s; CPU Time elapsed 0h:00m:27s; Memory used current: 648MB peak: 678MB)
+Finished constraint checker (Real Time elapsed 0h:00m:26s; CPU Time elapsed 0h:00m:26s; Memory used current: 660MB peak: 681MB)
 
 Pre-mapping successful!
 
-At Mapper Exit (Real Time elapsed 0h:00m:28s; CPU Time elapsed 0h:00m:27s; Memory used current: 434MB peak: 678MB)
+At Mapper Exit (Real Time elapsed 0h:00m:26s; CPU Time elapsed 0h:00m:26s; Memory used current: 441MB peak: 681MB)
 
-Process took 0h:00m:28s realtime, 0h:00m:27s cputime
-# Tue Dec 29 16:27:08 2026
+Process took 0h:00m:26s realtime, 0h:00m:26s cputime
+# Wed Dec 30 12:23:49 2026
 
 ###########################################################]

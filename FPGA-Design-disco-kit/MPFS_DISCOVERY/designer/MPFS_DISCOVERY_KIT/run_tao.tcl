@@ -263,5 +263,6 @@ read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MP
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.v}
 set_top_level {MPFS_DISCOVERY_KIT}
 map_netlist
+read_sdc {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc}
 check_constraints {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\synthesis_sdc_errors.log}
 write_fdc {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\synthesis.fdc}

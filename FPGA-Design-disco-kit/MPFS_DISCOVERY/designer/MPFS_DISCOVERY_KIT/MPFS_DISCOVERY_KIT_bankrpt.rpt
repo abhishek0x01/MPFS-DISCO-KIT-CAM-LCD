@@ -1,5 +1,5 @@
 ********************************************************************
-I/O Bank Report - Date: Tue Dec 29 16:52:07 2026
+I/O Bank Report - Date: Wed Dec 30 13:31:32 2026
 Product: Designer
 Release: 2025.2
 Version: 2025.2.0.14
@@ -15,7 +15,7 @@ I/O Function:
     Type                                  | w/o register  | w/ register  | w/ DDR register
     --------------------------------------|---------------|--------------|----------------
     Input I/O                             | 15            | 0            | 0
-    Output I/O                            | 38            | 0            | 0
+    Output I/O                            | 32            | 0            | 0
     Bidirectional I/O                     | 11            | 0            | 0
     Differential Input I/O Pairs          | 3             | 0            | 0
     Differential Output I/O Pairs         | 0             | 0            | 0
@@ -26,8 +26,8 @@ I/O Technology:
     --------------------------------|-------|-------|-------|--------|--------------
     I/O Standard(s)                 | Vddi  | Vref  | Input | Output | Bidirectional
     --------------------------------|-------|-------|-------|--------|--------------
-    LVCMOS18                        | 1.80v | N/A   | 12    | 12     | 6            
-    LVCMOS33                        | 3.30v | N/A   | 3     | 26     | 5            
+    LVCMOS18                        | 1.80v | N/A   | 12    | 11     | 6            
+    LVCMOS33                        | 3.30v | N/A   | 3     | 21     | 5            
     MIPI25                          | 2.50v | N/A   | 6     | 0      | 0            
 
 I/O Bank Resource Usage:
@@ -36,8 +36,8 @@ I/O Bank Resource Usage:
           |-------|-------|------|-------|-------|--------|------|-------|----------|---------
           | Vddi  | Vref  | Used | Total | Used  | Total  | Used | Total | Vref Pins|         
     ------|-------|-------|------|-------|-------|--------|------|-------|----------|---------
-    Bank0 | 1.80v | N/A   | 30   | 32    | 0     | 16     | N/A  | N/A   | N/A      | HSIO    
-    Bank1 | 3.30v | N/A   | 34   | 48    | 3     | 24     | N/A  | N/A   | N/A      | GPIO    
+    Bank0 | 1.80v | N/A   | 29   | 32    | 0     | 16     | N/A  | N/A   | N/A      | HSIO    
+    Bank1 | 3.30v | N/A   | 29   | 48    | 3     | 24     | N/A  | N/A   | N/A      | GPIO    
     Bank2 | 3.30v | N/A   | 0    | 24    | 0     | 0      | N/A  | N/A   | N/A      | MSS_IO  
     Bank3 | 3.30v | N/A   | 0    | 0     | 0     | 0      | N/A  | N/A   | N/A      | JTAG    
     Bank4 | 1.80v | N/A   | 0    | 14    | 0     | 0      | N/A  | N/A   | N/A      | MSS_IO  
@@ -55,9 +55,9 @@ I/O Voltage Usage:
      Vddi  | Vref  | Used | Total 
     -------|-------|------|-------
      1.20v | N/A   | 0    | 54    
-     1.80v | N/A   | 30   | 46    
+     1.80v | N/A   | 29   | 46    
      2.50v | N/A   | 6*   | 0     
-     3.30v | N/A   | 34   | 82    
+     3.30v | N/A   | 29   | 82    
      1.20v | 0.60v | 0    | 54    
 
 

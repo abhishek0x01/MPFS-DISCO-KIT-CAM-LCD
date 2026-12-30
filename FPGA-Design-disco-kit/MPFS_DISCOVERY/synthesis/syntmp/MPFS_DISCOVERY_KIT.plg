@@ -1,53 +1,53 @@
-@P:  Worst Slack : -0.964
-@P:  MPFS_DISCOVERY_KIT|REF_CLK_50MHz - Estimated Frequency : NA
-@P:  MPFS_DISCOVERY_KIT|REF_CLK_50MHz - Requested Frequency : 100.0 MHz
-@P:  MPFS_DISCOVERY_KIT|REF_CLK_50MHz - Estimated Period : NA
-@P:  MPFS_DISCOVERY_KIT|REF_CLK_50MHz - Requested Period : 10.000
-@P:  MPFS_DISCOVERY_KIT|REF_CLK_50MHz - Slack : NA
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Estimated Frequency : 113.8 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Estimated Period : 8.791
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Requested Period : 10.000
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Slack : 1.209
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock - Estimated Frequency : NA
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock - Estimated Period : NA
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock - Requested Period : 10.000
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_4_inferred_clock - Slack : NA
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock - Estimated Frequency : 169.1 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock - Estimated Period : 5.912
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock - Requested Period : 10.000
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_8_inferred_clock - Slack : 4.088
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock - Estimated Frequency : 91.2 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock - Estimated Period : 10.964
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock - Requested Period : 10.000
-@P:  PF_CCC_C0_PF_CCC_C0_0_PF_CCC|pll_inst_0_clkint_12_inferred_clock - Slack : -0.964
-@P:  PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Estimated Frequency : 173.4 MHz
-@P:  PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Estimated Period : 5.769
-@P:  PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Requested Period : 10.000
-@P:  PF_CCC_C2_PF_CCC_C2_0_PF_CCC|pll_inst_0_clkint_0_inferred_clock - Slack : 4.231
-@P:  PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock - Estimated Frequency : 196.9 MHz
-@P:  PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock - Estimated Period : 5.078
-@P:  PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock - Requested Period : 10.000
-@P:  PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY|CLK_DIV_OUT_inferred_clock - Slack : 4.664
-@P:  PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock - Estimated Frequency : NA
-@P:  PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock - Requested Frequency : 100.0 MHz
-@P:  PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock - Estimated Period : NA
-@P:  PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock - Requested Period : 10.000
-@P:  PF_IOD_GENERIC_RX_C0|CLK_0_Y_inferred_clock - Slack : NA
-@P:  System - Estimated Frequency : 325.7 MHz
+@P:  Worst Slack : -2.780
+@P:  CAM1_RX_CLK_P - Estimated Frequency : NA
+@P:  CAM1_RX_CLK_P - Requested Frequency : 456.0 MHz
+@P:  CAM1_RX_CLK_P - Estimated Period : NA
+@P:  CAM1_RX_CLK_P - Requested Period : 2.193
+@P:  CAM1_RX_CLK_P - Slack : NA
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV - Estimated Frequency : 1.6 MHz
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV - Requested Frequency : 114.0 MHz
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV - Estimated Period : 629.692
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV - Requested Period : 8.772
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/CAM_IOD_TIP_TOP_0/PF_IOD_GENERIC_RX_C0_0/PF_CLK_DIV_FIFO/I_CDD/Y_DIV - Slack : -2.154
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0 - Estimated Frequency : 12.8 MHz
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0 - Requested Frequency : 120.0 MHz
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0 - Estimated Period : 77.845
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0 - Requested Period : 8.333
+@P:  CAMERA_DDR_1/IMX219_IF_TOP_0/PF_CCC_C2_0/PF_CCC_C2_0/pll_inst_0/OUT0 - Slack : -2.780
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0 - Estimated Frequency : 113.8 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0 - Requested Frequency : 125.0 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0 - Estimated Period : 8.791
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0 - Requested Period : 8.000
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT0 - Slack : -0.791
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1 - Estimated Frequency : NA
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1 - Requested Frequency : 125.0 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1 - Estimated Period : NA
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1 - Requested Period : 8.000
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT1 - Slack : NA
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2 - Estimated Frequency : 1.7 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2 - Requested Frequency : 125.0 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2 - Estimated Period : 574.281
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2 - Requested Period : 8.000
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT2 - Slack : -2.371
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3 - Estimated Frequency : 91.2 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3 - Requested Frequency : 50.0 MHz
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3 - Estimated Period : 10.964
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3 - Requested Period : 20.000
+@P:  CLOCKS_AND_RESETS_0/CCC_FIC_x_CLK/PF_CCC_C0_0/pll_inst_0/OUT3 - Slack : 9.036
+@P:  REF_CLK_50MHz - Estimated Frequency : NA
+@P:  REF_CLK_50MHz - Requested Frequency : 50.0 MHz
+@P:  REF_CLK_50MHz - Estimated Period : NA
+@P:  REF_CLK_50MHz - Requested Period : 20.000
+@P:  REF_CLK_50MHz - Slack : NA
+@P:  System - Estimated Frequency : 99.6 MHz
 @P:  System - Requested Frequency : 100.0 MHz
-@P:  System - Estimated Period : 3.071
+@P:  System - Estimated Period : 10.039
 @P:  System - Requested Period : 10.000
-@P:  System - Slack : 6.929
+@P:  System - Slack : -0.039
 @P: MPFS_DISCOVERY_KIT Part : mpfs095tfcvg784-1
 @P: MPFS_DISCOVERY_KIT Register bits  : 17441 
 @P: MPFS_DISCOVERY_KIT DSP Blocks  : 24
-@P: MPFS_DISCOVERY_KIT I/O primitives : 136
+@P: MPFS_DISCOVERY_KIT I/O primitives : 130
 @P: MPFS_DISCOVERY_KIT RAM1K20 :  232
 @P: MPFS_DISCOVERY_KIT RAM64x12 :  67
-@P:  CPU Time : 0h:00m:33s
+@P:  CPU Time : 0h:00m:45s

@@ -1,15 +1,22 @@
-Info: No timing constraint has been associated to the 'Place and Route' tool. 'Place and Route' will be run in non Timing Driven mode.
+INFO: Reading User SDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool.
+2 warnings found.
+Check logfile C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\placer_sdc_errors.log for details.
+
+Warning: SDC0028: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc:93: Invalid multicycle constraint: No existing path.
+Warning: SDC0028: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc:95: Invalid multicycle constraint: No existing path.
 INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 ***** Place and Route Configurations *****
-Timing-driven            : OFF
+Timing-driven            : ON
 Power-driven             : OFF
 I/O Register Combining   : OFF
-Global Pins Demotion     : OFF
+Global Pins Demotion     : ON
 Driver Replication       : OFF
-High-effort              : OFF
+High-effort              : ON
 Repair min-delay         : OFF
 Incremental              : OFF
+Inter-clock optimization : ON
 
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
@@ -20,8 +27,22 @@ INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISC
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
+ Running Timing based Global Demotion. 
+        Moved 7 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]'.
+        Moved 486 async pins from global to its source 'CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]'.
+        Moved 657 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]'.
+=== Registers Duplicated ===
+1  - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0] duplicated 
+   - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]_GB_DEMOTE
+2  - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+3  - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+
+ Timing based Global Demotion completed successfully. 
+
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 62 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
@@ -31,55 +52,49 @@ Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:30:12 2026
+Design: MPFS_DISCOVERY_KIT              Started: Wed Dec 30 12:29:04 2026
 
-Initializing Normal-Effort Standard Placement ...
+Initializing High-Effort Timing-Driven Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
-
-CDC Report:
-    Total number of CDC synchronizer driver/sink pairs     :  50
-    Maximum distance between CDC synchronizer driver & sink:   0 cluster(s)
-    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
-
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 8 seconds
-Placement                : 13 seconds
-Improvement              : 33 seconds
+Clustering (1 pass)      : 28 seconds
+Placement                : 64 seconds
+Improvement              : 167 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Tue Dec 29 16:31:30 2026
-Total CPU Time:     00:01:37            Total Elapsed Time: 00:01:18
-Total Memory Usage: 1247.7 Mbytes
+Finished: Wed Dec 30 12:34:12 2026
+Total CPU Time:     00:06:32            Total Elapsed Time: 00:05:08
+Total Memory Usage: 1459.0 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:31:53 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Wed Dec 30 12:34:49 2026
 
 
 Router completed successfully.
 
 Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Tue Dec 29 16:32:18 2026
-Total CPU Time:     00:00:27            Total Elapsed Time: 00:00:25
-Total Memory Usage: 1853.1 Mbytes
+Finished: Wed Dec 30 12:35:24 2026
+Total CPU Time:     00:00:37            Total Elapsed Time: 00:00:35
+Total Memory Usage: 1855.7 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 33976 | 93516 | 36.33      |
-| DFF                       | 27464 | 93516 | 29.37      |
-| Logic Element             | 38410 | 93516 | 41.07      |
+| 4LUT                      | 34106 | 93516 | 36.47      |
+| DFF                       | 27467 | 93516 | 29.37      |
+| Logic Element             | 38705 | 93516 | 41.39      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -91,24 +106,24 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  65   | 92.86%     |
-| Placed |  5    | 7.14%      |
+| Locked |  59   | 92.19%     |
+| Placed |  5    | 7.81%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 Completed writing pin report files.
-Info: No timing constraint has been associated to the 'Place and Route' tool. 'Place and Route' will be run in non Timing Driven mode.
 INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 ***** Place and Route Configurations *****
-Timing-driven            : OFF
+Timing-driven            : ON
 Power-driven             : OFF
 I/O Register Combining   : OFF
-Global Pins Demotion     : OFF
+Global Pins Demotion     : ON
 Driver Replication       : OFF
-High-effort              : OFF
+High-effort              : ON
 Repair min-delay         : OFF
 Incremental              : OFF
+Inter-clock optimization : ON
 
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
@@ -119,66 +134,74 @@ INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISC
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
+ Running Timing based Global Demotion. 
+        Moved 7 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]'.
+        Moved 486 async pins from global to its source 'CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]'.
+        Moved 657 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]'.
+=== Registers Duplicated ===
+1  - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0] duplicated 
+   - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]_GB_DEMOTE
+2  - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+3  - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+
+ Timing based Global Demotion completed successfully. 
+
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 62 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
 
 I/O Bank and Globals Assigner completed successfully.
-Total time spent in I/O Bank and Globals Assigner: 3 seconds
+Total time spent in I/O Bank and Globals Assigner: 6 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:35:18 2026
+Design: MPFS_DISCOVERY_KIT              Started: Wed Dec 30 12:40:50 2026
 
-Initializing Normal-Effort Standard Placement ...
+Initializing High-Effort Timing-Driven Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
-
-CDC Report:
-    Total number of CDC synchronizer driver/sink pairs     :  50
-    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
-    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
-
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 8 seconds
-Placement                : 13 seconds
-Improvement              : 32 seconds
+Clustering (1 pass)      : 46 seconds
+Placement                : 86 seconds
+Improvement              : 193 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Tue Dec 29 16:36:33 2026
-Total CPU Time:     00:01:34            Total Elapsed Time: 00:01:15
-Total Memory Usage: 1247.4 Mbytes
+Finished: Wed Dec 30 12:47:35 2026
+Total CPU Time:     00:08:53            Total Elapsed Time: 00:06:45
+Total Memory Usage: 1461.8 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:36:57 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Wed Dec 30 12:48:14 2026
 
 
 Router completed successfully.
 
 Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Tue Dec 29 16:37:20 2026
-Total CPU Time:     00:00:25            Total Elapsed Time: 00:00:23
-Total Memory Usage: 1852.2 Mbytes
+Finished: Wed Dec 30 12:48:48 2026
+Total CPU Time:     00:00:39            Total Elapsed Time: 00:00:34
+Total Memory Usage: 1855.0 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 33976 | 93516 | 36.33      |
-| DFF                       | 27464 | 93516 | 29.37      |
-| Logic Element             | 38367 | 93516 | 41.03      |
+| 4LUT                      | 34106 | 93516 | 36.47      |
+| DFF                       | 27467 | 93516 | 29.37      |
+| Logic Element             | 38753 | 93516 | 41.44      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -190,24 +213,24 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  65   | 92.86%     |
-| Placed |  5    | 7.14%      |
+| Locked |  59   | 92.19%     |
+| Placed |  5    | 7.81%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 Completed writing pin report files.
-Info: No timing constraint has been associated to the 'Place and Route' tool. 'Place and Route' will be run in non Timing Driven mode.
 INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 ***** Place and Route Configurations *****
-Timing-driven            : OFF
+Timing-driven            : ON
 Power-driven             : OFF
 I/O Register Combining   : OFF
-Global Pins Demotion     : OFF
+Global Pins Demotion     : ON
 Driver Replication       : OFF
-High-effort              : OFF
+High-effort              : ON
 Repair min-delay         : OFF
 Incremental              : OFF
+Inter-clock optimization : ON
 
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
@@ -218,8 +241,22 @@ INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISC
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
+ Running Timing based Global Demotion. 
+        Moved 7 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]'.
+        Moved 486 async pins from global to its source 'CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]'.
+        Moved 657 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]'.
+=== Registers Duplicated ===
+1  - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0] duplicated 
+   - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]_GB_DEMOTE
+2  - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+3  - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+
+ Timing based Global Demotion completed successfully. 
+
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 62 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
@@ -229,55 +266,50 @@ Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:39:57 2026
+Design: MPFS_DISCOVERY_KIT              Started: Wed Dec 30 12:52:15 2026
 
-Initializing Normal-Effort Standard Placement ...
+Initializing High-Effort Timing-Driven Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
-
-CDC Report:
-    Total number of CDC synchronizer driver/sink pairs     :  50
-    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
-    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
-
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 8 seconds
-Placement                : 13 seconds
-Improvement              : 33 seconds
+Clustering (1 pass)      : 23 seconds
+Placement                : 57 seconds
+Improvement              : 136 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Tue Dec 29 16:41:13 2026
-Total CPU Time:     00:01:37            Total Elapsed Time: 00:01:16
-Total Memory Usage: 1247.8 Mbytes
+Finished: Wed Dec 30 12:56:50 2026
+Total CPU Time:     00:05:43            Total Elapsed Time: 00:04:35
+Total Memory Usage: 1461.8 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:41:37 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Wed Dec 30 12:57:17 2026
 
+Info: :, in file: , line: 0
 
 Router completed successfully.
 
 Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Tue Dec 29 16:42:00 2026
-Total CPU Time:     00:00:25            Total Elapsed Time: 00:00:23
-Total Memory Usage: 1853.1 Mbytes
+Finished: Wed Dec 30 12:57:45 2026
+Total CPU Time:     00:00:31            Total Elapsed Time: 00:00:28
+Total Memory Usage: 1855.5 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 33976 | 93516 | 36.33      |
-| DFF                       | 27464 | 93516 | 29.37      |
-| Logic Element             | 38364 | 93516 | 41.02      |
+| 4LUT                      | 34106 | 93516 | 36.47      |
+| DFF                       | 27467 | 93516 | 29.37      |
+| Logic Element             | 38650 | 93516 | 41.33      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -289,24 +321,24 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  65   | 92.86%     |
-| Placed |  5    | 7.14%      |
+| Locked |  59   | 92.19%     |
+| Placed |  5    | 7.81%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 Completed writing pin report files.
-Info: No timing constraint has been associated to the 'Place and Route' tool. 'Place and Route' will be run in non Timing Driven mode.
 INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 ***** Place and Route Configurations *****
-Timing-driven            : OFF
+Timing-driven            : ON
 Power-driven             : OFF
 I/O Register Combining   : OFF
-Global Pins Demotion     : OFF
+Global Pins Demotion     : ON
 Driver Replication       : OFF
-High-effort              : OFF
+High-effort              : ON
 Repair min-delay         : OFF
 Incremental              : OFF
+Inter-clock optimization : ON
 
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
@@ -317,8 +349,22 @@ INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISC
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
+ Running Timing based Global Demotion. 
+        Moved 7 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]'.
+        Moved 486 async pins from global to its source 'CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]'.
+        Moved 657 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]'.
+=== Registers Duplicated ===
+1  - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0] duplicated 
+   - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]_GB_DEMOTE
+2  - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+3  - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+
+ Timing based Global Demotion completed successfully. 
+
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 62 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
@@ -328,55 +374,49 @@ Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:44:38 2026
+Design: MPFS_DISCOVERY_KIT              Started: Wed Dec 30 13:00:42 2026
 
-Initializing Normal-Effort Standard Placement ...
+Initializing High-Effort Timing-Driven Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
-
-CDC Report:
-    Total number of CDC synchronizer driver/sink pairs     :  50
-    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
-    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
-
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 8 seconds
-Placement                : 13 seconds
-Improvement              : 37 seconds
+Clustering (1 pass)      : 29 seconds
+Placement                : 60 seconds
+Improvement              : 141 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Tue Dec 29 16:45:57 2026
-Total CPU Time:     00:01:39            Total Elapsed Time: 00:01:19
-Total Memory Usage: 1244.1 Mbytes
+Finished: Wed Dec 30 13:05:19 2026
+Total CPU Time:     00:06:05            Total Elapsed Time: 00:04:37
+Total Memory Usage: 1464.0 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:46:21 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Wed Dec 30 13:05:45 2026
 
 
 Router completed successfully.
 
 Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Tue Dec 29 16:46:43 2026
-Total CPU Time:     00:00:24            Total Elapsed Time: 00:00:22
-Total Memory Usage: 1853.6 Mbytes
+Finished: Wed Dec 30 13:06:12 2026
+Total CPU Time:     00:00:31            Total Elapsed Time: 00:00:27
+Total Memory Usage: 1855.7 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 33976 | 93516 | 36.33      |
-| DFF                       | 27464 | 93516 | 29.37      |
-| Logic Element             | 38388 | 93516 | 41.05      |
+| 4LUT                      | 34106 | 93516 | 36.47      |
+| DFF                       | 27467 | 93516 | 29.37      |
+| Logic Element             | 38700 | 93516 | 41.38      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -388,24 +428,24 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  65   | 92.86%     |
-| Placed |  5    | 7.14%      |
+| Locked |  59   | 92.19%     |
+| Placed |  5    | 7.81%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 Completed writing pin report files.
-Info: No timing constraint has been associated to the 'Place and Route' tool. 'Place and Route' will be run in non Timing Driven mode.
 INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 ***** Place and Route Configurations *****
-Timing-driven            : OFF
+Timing-driven            : ON
 Power-driven             : OFF
 I/O Register Combining   : OFF
-Global Pins Demotion     : OFF
+Global Pins Demotion     : ON
 Driver Replication       : OFF
-High-effort              : OFF
+High-effort              : ON
 Repair min-delay         : OFF
 Incremental              : OFF
+Inter-clock optimization : ON
 
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc. 0 error(s) and 0 warning(s)
@@ -416,8 +456,22 @@ INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISC
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\io\MPFS_CAMERA.pdc. 0 error(s) and 0 warning(s)
 INFO: Reading User PDC file C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\constraint\fp\SW_PLL.pdc. 0 error(s) and 0 warning(s)
 
+ Running Timing based Global Demotion. 
+        Moved 7 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]'.
+        Moved 486 async pins from global to its source 'CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]'.
+        Moved 657 async pins from global to its source 'CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]'.
+=== Registers Duplicated ===
+1  - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0] duplicated 
+   - CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep[0]_GB_DEMOTE
+2  - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+3  - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0] duplicated 
+   - CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep[0]_GB_DEMOTE
+
+ Timing based Global Demotion completed successfully. 
+
 Running the I/O Bank and Globals Assigner.
-Info:  I/O Bank and Globals Assigner identified 68 fixed I/O macros, 5 unfixed I/O macros
+Info:  I/O Bank and Globals Assigner identified 62 fixed I/O macros, 5 unfixed I/O macros
 Info:  I/O Bank and Globals Assigner identified bank 'Bank0' as being fixed at VCCI:1.80V VCCR:n/a
 Info:  I/O Bank and Globals Assigner identified bank 'Bank1' as being fixed at VCCI:3.30V VCCR:n/a
 Info:  I/O Bank and Globals Assigner detected (2) out of (5) I/O Bank(s) with locked I/O technologies.
@@ -427,55 +481,49 @@ Total time spent in I/O Bank and Globals Assigner: 3 seconds
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Placer V5.0 - 2025.2.0 
-Design: MPFS_DISCOVERY_KIT              Started: Tue Dec 29 16:49:29 2026
+Design: MPFS_DISCOVERY_KIT              Started: Wed Dec 30 13:09:06 2026
 
-Initializing Normal-Effort Standard Placement ...
+Initializing High-Effort Timing-Driven Placement ...
 Clustering ...
 Placing ...
 Improving placement ...
-
-CDC Report:
-    Total number of CDC synchronizer driver/sink pairs     :  50
-    Maximum distance between CDC synchronizer driver & sink:   1 cluster(s)
-    Generated the list of CDC synchronizer pairs in cdc_synchronizer.csv. 
-
 End of placement.
 
 Placer Runtime Summary   :
-Clustering (1 pass)      : 10 seconds
-Placement                : 15 seconds
-Improvement              : 39 seconds
+Clustering (1 pass)      : 29 seconds
+Placement                : 59 seconds
+Improvement              : 129 seconds
 
 Placer completed successfully.
 
 Design: MPFS_DISCOVERY_KIT              
-Finished: Tue Dec 29 16:50:58 2026
-Total CPU Time:     00:01:53            Total Elapsed Time: 00:01:29
-Total Memory Usage: 1248.3 Mbytes
+Finished: Wed Dec 30 13:13:29 2026
+Total CPU Time:     00:05:47            Total Elapsed Time: 00:04:23
+Total Memory Usage: 1465.5 Mbytes
                         o - o - o - o - o - o
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
 
 Router 
-Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Tue Dec 29 16:51:24 2026
+Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KITStarted: Wed Dec 30 13:13:56 2026
 
 
 Router completed successfully.
 
 Design: C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT
-Finished: Tue Dec 29 16:51:51 2026
-Total CPU Time:     00:00:30            Total Elapsed Time: 00:00:27
-Total Memory Usage: 1853.3 Mbytes
+Finished: Wed Dec 30 13:14:21 2026
+Total CPU Time:     00:00:30            Total Elapsed Time: 00:00:25
+Total Memory Usage: 1855.6 Mbytes
                         o - o - o - o - o - o
 
 Resource Usage
 +---------------------------+-------+-------+------------+
 | Type                      | Used  | Total | Percentage |
 +---------------------------+-------+-------+------------+
-| 4LUT                      | 33976 | 93516 | 36.33      |
-| DFF                       | 27464 | 93516 | 29.37      |
-| Logic Element             | 38484 | 93516 | 41.15      |
+| 4LUT                      | 34106 | 93516 | 36.47      |
+| DFF                       | 27467 | 93516 | 29.37      |
+| Logic Element             | 38778 | 93516 | 41.47      |
 | I/Os using I/O Registers  | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops   | 0     | 240   | 0.00       |
 | -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
@@ -487,8 +535,67 @@ I/O Placement
 +--------+-------+------------+
 | Type   | Count | Percentage |
 +--------+-------+------------+
-| Locked |  65   | 92.86%     |
-| Placed |  5    | 7.14%      |
+| Locked |  59   | 92.19%     |
+| Placed |  5    | 7.81%      |
++--------+-------+------------+
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Completed writing pin report files.
+INFO: The option "Abort flow if errors are found in PDC" is turned ON in Project Settings> Design flow page. The Place & Route tool will fail if errors are found in associated PDC files. Please uncheck the option to ignore the errors and continue running the tool
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+***** Place and Route Configurations *****
+Timing-driven            : ON
+Power-driven             : OFF
+I/O Register Combining   : OFF
+Global Pins Demotion     : ON
+Driver Replication       : OFF
+High-effort              : ON
+Repair min-delay         : ON
+Incremental              : ON
+Inter-clock optimization : ON
+
+INFO: Skipping Placer...
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: Iteration 1:
+  Worst minimum delay slack: -7.74 ns
+  Total violating paths eligible for improvement: 843
+  Total violating paths improved: 359
+Info: Iteration 2:
+  Worst minimum delay slack: -5.666 ns
+  Total violating paths eligible for improvement: 787
+  Total violating paths improved: 258
+Info: Iteration 3:
+  Worst minimum delay slack: -4.737 ns
+  Total violating paths eligible for improvement: 787
+  Total violating paths improved: 131
+Info: Iteration 4:
+  Worst minimum delay slack: -4.422 ns
+  Total violating paths eligible for improvement: 787
+  Total violating paths improved: 170
+Info: Iteration 5:
+  Worst minimum delay slack: -4.157 ns
+  Total violating paths eligible for improvement: 787
+  Total violating paths improved: 2
+Resource Usage
++---------------------------+-------+-------+------------+
+| Type                      | Used  | Total | Percentage |
++---------------------------+-------+-------+------------+
+| 4LUT                      | 34574 | 93516 | 36.97      |
+| DFF                       | 27467 | 93516 | 29.37      |
+| Logic Element             | 39023 | 93516 | 41.73      |
+| I/Os using I/O Registers  | 0     | 80    | 0.00       |
+| I/O Register Flip-Flops   | 0     | 240   | 0.00       |
+| -- Input  I/O Flip-Flops  | 0     | 80    | 0.00       |
+| -- Output I/O Flip-Flops  | 0     | 80    | 0.00       |
+| -- Enable I/O Flip-Flops  | 0     | 80    | 0.00       |
++---------------------------+-------+-------+------------+
+
+I/O Placement
++--------+-------+------------+
+| Type   | Count | Percentage |
++--------+-------+------------+
+| Locked |  59   | 92.19%     |
+| Placed |  5    | 7.81%      |
 +--------+-------+------------+
 
 TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize

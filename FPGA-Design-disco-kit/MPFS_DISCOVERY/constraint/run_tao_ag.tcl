@@ -133,6 +133,7 @@ read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MP
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v}
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\mipicsi2rxdecoderPF_C1\mipicsi2rxdecoderPF_C1.v}
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\IMX219_IF_TOP\IMX219_IF_TOP.v}
+read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\line_smoother.v}
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CAMERA_DDR\CAMERA_DDR.v}
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CORERESET\CORERESET_0\core\corereset_pf.v}
 read_verilog -mode system_verilog {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CORERESET\CORERESET.v}

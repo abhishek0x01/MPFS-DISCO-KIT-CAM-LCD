@@ -3,7 +3,7 @@
 <doc>
 <title>Compile Report</title>
 <text>Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)</text>
-<text>Date: Tue Dec 29 16:29:36 2026
+<text>Date: Wed Dec 30 12:27:06 2026
 </text>
 <section><name>Device Selection</name></section>
 <table>
@@ -74,9 +74,9 @@
 </header>
 <row>
  <cell>4LUT</cell>
- <cell>33976</cell>
+ <cell>34106</cell>
  <cell>93516</cell>
- <cell>36.33</cell>
+ <cell>36.47</cell>
 </row>
 <row>
  <cell>DFF</cell>
@@ -86,15 +86,15 @@
 </row>
 <row>
  <cell>User I/O</cell>
- <cell>70</cell>
- <cell>80</cell>
- <cell>87.50</cell>
-</row>
-<row>
- <cell>-- Single-ended I/O</cell>
  <cell>64</cell>
  <cell>80</cell>
  <cell>80.00</cell>
+</row>
+<row>
+ <cell>-- Single-ended I/O</cell>
+ <cell>58</cell>
+ <cell>80</cell>
+ <cell>72.50</cell>
 </row>
 <row>
  <cell>-- Differential I/O Pairs</cell>
@@ -232,7 +232,7 @@
 </header>
 <row>
  <cell>Fabric Logic</cell>
- <cell>23956</cell>
+ <cell>24086</cell>
  <cell>17444</cell>
 </row>
 <row>
@@ -252,7 +252,7 @@
 </row>
 <row>
  <cell>Total Used</cell>
- <cell>33976</cell>
+ <cell>34106</cell>
  <cell>27464</cell>
 </row>
 </table>
@@ -266,7 +266,7 @@
 </row>
 <row>
  <cell>2</cell>
- <cell>3</cell>
+ <cell>2</cell>
 </row>
 <row>
  <cell>3</cell>
@@ -274,23 +274,23 @@
 </row>
 <row>
  <cell>5</cell>
- <cell>2</cell>
+ <cell>1</cell>
 </row>
 <row>
  <cell>6</cell>
- <cell>20</cell>
+ <cell>22</cell>
 </row>
 <row>
  <cell>7</cell>
- <cell>23</cell>
+ <cell>19</cell>
 </row>
 <row>
  <cell>8</cell>
- <cell>55</cell>
+ <cell>42</cell>
 </row>
 <row>
  <cell>9</cell>
- <cell>87</cell>
+ <cell>83</cell>
 </row>
 <row>
  <cell>10</cell>
@@ -298,7 +298,7 @@
 </row>
 <row>
  <cell>11</cell>
- <cell>20</cell>
+ <cell>19</cell>
 </row>
 <row>
  <cell>12</cell>
@@ -310,7 +310,7 @@
 </row>
 <row>
  <cell>14</cell>
- <cell>18</cell>
+ <cell>20</cell>
 </row>
 <row>
  <cell>16</cell>
@@ -354,7 +354,7 @@
 </row>
 <row>
  <cell>Total</cell>
- <cell>338</cell>
+ <cell>318</cell>
 </row>
 </table>
 <section><name>Detailed 4LUT Groups Resource Usage</name></section>
@@ -367,7 +367,7 @@
 </row>
 <row>
  <cell>2</cell>
- <cell>196</cell>
+ <cell>188</cell>
 </row>
 <row>
  <cell>5</cell>
@@ -387,7 +387,7 @@
 </row>
 <row>
  <cell>Total</cell>
- <cell>273</cell>
+ <cell>265</cell>
 </row>
 </table>
 <section><name>Detailed Math Chains Resource Usage</name></section>
@@ -427,7 +427,7 @@
 </row>
 <row>
  <cell>Output I/O</cell>
- <cell>38</cell>
+ <cell>32</cell>
  <cell>0</cell>
  <cell>0</cell>
 </row>
@@ -503,7 +503,7 @@
  <cell>Source: NETLIST</cell>
 </row>
 <row>
- <cell>2872</cell>
+ <cell>2870</cell>
  <cell>INT_NET</cell>
  <cell>Net   : dff_arst_1</cell>
 </row>
@@ -518,7 +518,7 @@
  <cell>Source: NETLIST</cell>
 </row>
 <row>
- <cell>2762</cell>
+ <cell>2758</cell>
  <cell>INT_NET</cell>
  <cell>Net   : dff_arst_0</cell>
 </row>
@@ -533,7 +533,7 @@
  <cell>Source: NETLIST</cell>
 </row>
 <row>
- <cell>1976</cell>
+ <cell>1923</cell>
  <cell>INT_NET</cell>
  <cell>Net   : CAMERA_DDR_1/dff_arst</cell>
 </row>

@@ -112,7 +112,7 @@ Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_f
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":163:4:163:9|Pruning unused register re_p_d. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":149:3:149:8|Pruning unused register fifo_empty_r. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":149:3:149:8|Pruning unused register update_dout_r. Make sure that there are no unused intermediate registers.
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z3_layer0 (CPU Time 0h:00m:00s, Memory Used current: 247MB peak: 248MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z3_layer0 (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 248MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_LSRAM_top.v":14:7:14:53|Synthesizing module ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top in library work.
 
 	RWIDTH=32'b00000000000000000000001000000000
@@ -176,7 +176,7 @@ Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":379:3:379:8|Pruning unused register DVLD_scntr_ecc. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":367:3:367:8|Pruning unused register AEMPTY1_r. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":367:3:367:8|Pruning unused register AEMPTY1_r1. Make sure that there are no unused intermediate registers.
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0 (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 249MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0 (CPU Time 0h:00m:00s, Memory Used current: 249MB peak: 249MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":15:7:15:58|Synthesizing module ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo in library work.
 
 	FAMILY=32'b00000000000000000000000000011010
@@ -255,7 +255,7 @@ Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_s
 @W: CL207 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_sync_scntr.v":365:4:365:9|All reachable assignments to underflow_r assign 0, register removed by optimization.
 @W: CL207 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_sync_scntr.v":365:4:365:9|All reachable assignments to dvld_r assign 0, register removed by optimization.
 @W: CL207 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_sync_scntr.v":203:3:203:8|All reachable assignments to wrcnt[3:0] assign 0, register removed by optimization.
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z5_layer0 (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 249MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z5_layer0 (CPU Time 0h:00m:00s, Memory Used current: 249MB peak: 249MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":16:7:16:57|Synthesizing module ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft in library work.
 
 	RDEPTH=32'b00000000000000000000000000000011
@@ -278,7 +278,7 @@ Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_f
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":163:4:163:9|Pruning unused register re_p_d. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":149:3:149:8|Pruning unused register fifo_empty_r. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_corefifo_fwft.v":149:3:149:8|Pruning unused register update_dout_r. Make sure that there are no unused intermediate registers.
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z6_layer0 (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 249MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z6_layer0 (CPU Time 0h:00m:00s, Memory Used current: 249MB peak: 249MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_LSRAM_top.v":14:7:14:53|Synthesizing module ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top in library work.
 
 	RWIDTH=32'b00000000000000000000000000001000
@@ -289,7 +289,7 @@ Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_
    Generated name = ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s
 Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s .......
 @N: CL134 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_LSRAM_top.v":50:0:50:5|Found RAM pf_ram, depth=8, width=8
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 249MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s (CPU Time 0h:00m:00s, Memory Used current: 249MB peak: 249MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_ram_wrapper.v":17:7:17:55|Synthesizing module ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper in library work.
 
 	RWIDTH=32'b00000000000000000000000000001000
@@ -305,7 +305,7 @@ Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrappe
 @W: CL318 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_ram_wrapper.v":58:26:58:37|*Output B_SB_CORRECT has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
 @W: CL318 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_ram_wrapper.v":59:26:59:36|*Output A_DB_DETECT has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
 @W: CL318 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\axi_lbus_ram_wrapper.v":60:26:60:36|*Output B_DB_DETECT has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_8s_8s_3_3_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 249MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_8s_8s_3_3_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 249MB peak: 249MB)
 @W: CG133 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":226:36:226:44|Object reg_valid is declared but not assigned. Either assign a value or remove the declaration.
 @W: CG133 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":240:36:240:41|Object reg_RD is declared but not assigned. Either assign a value or remove the declaration.
 Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0 .......
@@ -329,7 +329,7 @@ Running optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":379:3:379:8|Pruning unused register DVLD_scntr_ecc. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":367:3:367:8|Pruning unused register AEMPTY1_r. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\video_axi_fifo.v":367:3:367:8|Pruning unused register AEMPTY1_r1. Make sure that there are no unused intermediate registers.
-Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0 (CPU Time 0h:00m:00s, Memory Used current: 248MB peak: 249MB)
+Finished optimization stage 1 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0 (CPU Time 0h:00m:00s, Memory Used current: 249MB peak: 249MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\ddr_rw_arbiter.v":22:7:22:20|Synthesizing module ddr_rw_arbiter in library work.
 
 	AXI_ID_WIDTH=32'b00000000000000000000000000000100
@@ -568,10 +568,10 @@ Running optimization stage 1 on DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s ....
 Finished optimization stage 1 on DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 251MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DDR_AXI4_ARBITER_PF_C0\DDR_AXI4_ARBITER_PF_C0.v":28:7:28:28|Synthesizing module DDR_AXI4_ARBITER_PF_C0 in library work.
 Running optimization stage 1 on DDR_AXI4_ARBITER_PF_C0 .......
-Finished optimization stage 1 on DDR_AXI4_ARBITER_PF_C0 (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 251MB)
+Finished optimization stage 1 on DDR_AXI4_ARBITER_PF_C0 (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 252MB)
 @N: CG364 :"C:\Microchip\Libero_SoC_2025.2\Libero_SoC\Synplify_Pro\lib\generic\acg5.v":151:7:151:10|Synthesizing module AND3 in library work.
 Running optimization stage 1 on AND3 .......
-Finished optimization stage 1 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 251MB)
+Finished optimization stage 1 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 252MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DDR_Write\DDR_Write.v":9:7:9:15|Synthesizing module DDR_Write in library work.
 @N: CG794 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DDR_Write\DDR_Write.v":174:23:174:46|Using module Bayer_Interpolation_C2 from library work
 @N: CG794 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DDR_Write\DDR_Write.v":191:12:191:24|Using module data_packer from library work
@@ -581,7 +581,7 @@ Finished optimization stage 1 on AND3 (CPU Time 0h:00m:00s, Memory Used current:
 @N: CG794 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DDR_Write\DDR_Write.v":256:14:256:27|Using module RGBtoYCbCr_C0 from library work
 @N: CG794 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DDR_Write\DDR_Write.v":324:0:324:11|Using module video_fifo from library work
 Running optimization stage 1 on DDR_Write .......
-Finished optimization stage 1 on DDR_Write (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 251MB)
+Finished optimization stage 1 on DDR_Write (CPU Time 0h:00m:00s, Memory Used current: 251MB peak: 252MB)
 @W: CG1283 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\COREAXI4INTERCONNECT_C0\COREAXI4INTERCONNECT_C0.v":4559:0:4559:24|Ignoring localparam ADDR_WIDTH_INT on the instance and using locally defined value
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\ResetSycnc.v":21:7:21:34|Synthesizing module caxi4interconnect_ResetSycnc in library work.
 Running optimization stage 1 on caxi4interconnect_ResetSycnc .......
@@ -2698,7 +2698,7 @@ Finished optimization stage 1 on caxi4interconnect_RegSliceFull_67s_0_1_3_2 (CPU
 	TWO_DAT=2'b10
    Generated name = caxi4interconnect_RegSliceFull_72s_0_1_3_2
 Running optimization stage 1 on caxi4interconnect_RegSliceFull_72s_0_1_3_2 .......
-Finished optimization stage 1 on caxi4interconnect_RegSliceFull_72s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 259MB)
+Finished optimization stage 1 on caxi4interconnect_RegSliceFull_72s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 260MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\RegSliceFull.v":21:7:21:36|Synthesizing module caxi4interconnect_RegSliceFull in library work.
 
 	CHAN_WIDTH=32'b00000000000000000000000001001110
@@ -2708,7 +2708,7 @@ Finished optimization stage 1 on caxi4interconnect_RegSliceFull_72s_0_1_3_2 (CPU
 	TWO_DAT=2'b10
    Generated name = caxi4interconnect_RegSliceFull_78s_0_1_3_2
 Running optimization stage 1 on caxi4interconnect_RegSliceFull_78s_0_1_3_2 .......
-Finished optimization stage 1 on caxi4interconnect_RegSliceFull_78s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 259MB)
+Finished optimization stage 1 on caxi4interconnect_RegSliceFull_78s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 260MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\RegSliceFull.v":21:7:21:36|Synthesizing module caxi4interconnect_RegSliceFull in library work.
 
 	CHAN_WIDTH=32'b00000000000000000000000000000111
@@ -2718,9 +2718,9 @@ Finished optimization stage 1 on caxi4interconnect_RegSliceFull_78s_0_1_3_2 (CPU
 	TWO_DAT=2'b10
    Generated name = caxi4interconnect_RegSliceFull_7s_0_1_3_2
 Running optimization stage 1 on caxi4interconnect_RegSliceFull_7s_0_1_3_2 .......
-Finished optimization stage 1 on caxi4interconnect_RegSliceFull_7s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 259MB)
+Finished optimization stage 1 on caxi4interconnect_RegSliceFull_7s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 260MB)
 Running optimization stage 1 on caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s .......
-Finished optimization stage 1 on caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 259MB)
+Finished optimization stage 1 on caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 259MB peak: 260MB)
 @N: CG364 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\MstrDataWidthConv.v":22:7:22:41|Synthesizing module caxi4interconnect_MstrDataWidthConv in library work.
 
 	MASTER_TYPE=2'b00
@@ -3844,7 +3844,7 @@ Running optimization stage 1 on mipi_csi2_rx_cdcfifo_18446744073709551612s_20s_1
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":6568:2:6568:7|Pruning unused register wraddr_sync_rr_bin[11:0]. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":6475:2:6475:7|Pruning unused register wraddr_rr_bin[11:0]. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":6475:2:6475:7|Pruning unused register rdaddr_sync_rr_bin[11:0]. Make sure that there are no unused intermediate registers.
-Finished optimization stage 1 on mipi_csi2_rx_cdcfifo_18446744073709551612s_20s_1_3 (CPU Time 0h:00m:00s, Memory Used current: 310MB peak: 310MB)
+Finished optimization stage 1 on mipi_csi2_rx_cdcfifo_18446744073709551612s_20s_1_3 (CPU Time 0h:00m:00s, Memory Used current: 309MB peak: 310MB)
 
 	g_DATAWIDTH=32'b00000000000000000000000000001010
 	g_LANE_WIDTH=32'b00000000000000000000000000000010
@@ -3910,7 +3910,7 @@ Running optimization stage 1 on mipi_csi2_rx_byte2pixel_conversion_Z22_layer0 ..
 @W: CL190 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":8149:10:8149:15|Optimizing register bit genblk7.pixel_data_o[38] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
 @W: CL190 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":8149:10:8149:15|Optimizing register bit genblk7.pixel_data_o[39] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
 @W: CL279 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":8149:10:8149:15|Pruning register bits 39 to 10 of genblk7.pixel_data_o[39:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 1 on mipi_csi2_rx_byte2pixel_conversion_Z22_layer0 (CPU Time 0h:00m:00s, Memory Used current: 310MB peak: 311MB)
+Finished optimization stage 1 on mipi_csi2_rx_byte2pixel_conversion_Z22_layer0 (CPU Time 0h:00m:00s, Memory Used current: 310MB peak: 310MB)
 Running optimization stage 1 on mipi_csi2_rxdecoder_Z21_layer0 .......
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":4870:8:4870:13|Pruning unused register genblk2.pixel_valid_out_VC1. Make sure that there are no unused intermediate registers.
 @W: CL169 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microchip\SolutionCore\mipicsi2rxdecoderPF\4.7.0\RTL_Combined\mipicsi2rxdecoderPF.v":4870:8:4870:13|Pruning unused register genblk2.pixel_valid_out_VC2. Make sure that there are no unused intermediate registers.
@@ -4010,7 +4010,7 @@ Running optimization stage 1 on line_smoother .......
 @W: CL190 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\line_smoother.v":88:4:88:9|Optimizing register bit bank_len[1][9] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
 @W: CL260 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\line_smoother.v":88:4:88:9|Pruning register bit 9 of bank_len[0][9:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
 @W: CL260 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\line_smoother.v":88:4:88:9|Pruning register bit 9 of bank_len[1][9:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
-Finished optimization stage 1 on line_smoother (CPU Time 0h:00m:00s, Memory Used current: 311MB peak: 311MB)
+Finished optimization stage 1 on line_smoother (CPU Time 0h:00m:00s, Memory Used current: 310MB peak: 311MB)
 Running optimization stage 1 on CAMERA_DDR .......
 Finished optimization stage 1 on CAMERA_DDR (CPU Time 0h:00m:00s, Memory Used current: 311MB peak: 311MB)
 Running optimization stage 1 on AND4 .......
@@ -4316,7 +4316,7 @@ Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMACont
    Generated name = DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1
 Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1 .......
 @W: CL207 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller_trans_ack.v":518:0:518:5|All reachable assignments to strDscrptrReg assign 0, register removed by optimization.
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1 (CPU Time 0h:00m:00s, Memory Used current: 316MB peak: 317MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1 (CPU Time 0h:00m:00s, Memory Used current: 315MB peak: 317MB)
 
 	NUM_INT_BDS=32'b00000000000000000000000000000100
 	NUM_INT_BDS_WIDTH=32'b00000000000000000000000000000010
@@ -4324,7 +4324,7 @@ Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMACont
 	MAX_TRAN_SIZE_WIDTH=32'b00000000000000000000000000011000
    Generated name = DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranQueue_4s_2s_1s_24s
 Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranQueue_4s_2s_1s_24s .......
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranQueue_4s_2s_1s_24s (CPU Time 0h:00m:00s, Memory Used current: 316MB peak: 317MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranQueue_4s_2s_1s_24s (CPU Time 0h:00m:00s, Memory Used current: 315MB peak: 317MB)
 
 	NUM_PRI_LVLS=32'b00000000000000000000000000000001
 	MAX_TRAN_SIZE_WIDTH=32'b00000000000000000000000000011000
@@ -4512,7 +4512,7 @@ Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAContr
 @W: CL260 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller_axi4_initiator_ctrl.v":1636:0:1636:5|Pruning register bit 0 of AWSIZEReg[2:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
 @W: CL260 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller_axi4_initiator_ctrl.v":2548:0:2548:5|Pruning register bit 2 of ARSIZEReg[2:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
 @W: CL260 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller_axi4_initiator_ctrl.v":2548:0:2548:5|Pruning register bit 0 of ARSIZEReg[2:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0 (CPU Time 0h:00m:00s, Memory Used current: 296MB peak: 318MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0 (CPU Time 0h:00m:00s, Memory Used current: 297MB peak: 318MB)
 
 	CACHE_WIDTH=32'b00000000000000000000000000000100
 	CACHE_DEPTH=32'b00000000000000000000000100000000
@@ -4524,15 +4524,15 @@ Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMACont
 	CACHE_DEPTH_WIDTH=32'b00000000000000000000000000001000
    Generated name = DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_Cache_4s_256s_27s_0s_1024s_3s_11s_8s
 Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_cache .......
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_cache (CPU Time 0h:00m:00s, Memory Used current: 296MB peak: 318MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_cache (CPU Time 0h:00m:00s, Memory Used current: 297MB peak: 318MB)
 
 	WIDTH=32'b00000000000000000000000000100000
 	DEPTH=32'b00000000000000000000000000001000
    Generated name = DMA_CONTROLLER_DMA_CONTROLLER_0_ram_cache_32s_8s
 Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_ram_cache_32s_8s .......
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_ram_cache_32s_8s (CPU Time 0h:00m:00s, Memory Used current: 296MB peak: 318MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_ram_cache_32s_8s (CPU Time 0h:00m:00s, Memory Used current: 297MB peak: 318MB)
 Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_Cache_4s_256s_27s_0s_1024s_3s_11s_8s .......
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_Cache_4s_256s_27s_0s_1024s_3s_11s_8s (CPU Time 0h:00m:00s, Memory Used current: 296MB peak: 318MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_Cache_4s_256s_27s_0s_1024s_3s_11s_8s (CPU Time 0h:00m:00s, Memory Used current: 297MB peak: 318MB)
 
 	AXI4_STREAM_IF=32'b00000000000000000000000000000000
 	AXI_DMA_DWIDTH=32'b00000000000000000000000000100000
@@ -4648,9 +4648,9 @@ Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMACont
 @W: CG184 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller.v":434:12:434:34|Removing wire error_flag_sb_cache_str, as it has the load but no drivers.
 @W: CG184 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller.v":435:12:435:34|Removing wire error_flag_db_cache_str, as it has the load but no drivers.
 Running optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 .......
-Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 (CPU Time 0h:00m:00s, Memory Used current: 296MB peak: 318MB)
+Finished optimization stage 1 on DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 (CPU Time 0h:00m:00s, Memory Used current: 297MB peak: 318MB)
 Running optimization stage 1 on DMA_CONTROLLER .......
-Finished optimization stage 1 on DMA_CONTROLLER (CPU Time 0h:00m:00s, Memory Used current: 296MB peak: 318MB)
+Finished optimization stage 1 on DMA_CONTROLLER (CPU Time 0h:00m:00s, Memory Used current: 297MB peak: 318MB)
 @W: CG1283 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_INITIATOR\DMA_INITIATOR.v":4559:0:4559:14|Ignoring localparam ADDR_WIDTH_INT on the instance and using locally defined value
 
 	FAMILY=32'b00000000000000000000000000010011
@@ -9805,7 +9805,7 @@ Finished optimization stage 1 on caxi4interconnect_Axi4CrossBar_Z46_layer0 (CPU 
 	NUM_THREADS=32'b00000000000000000000000000000100
    Generated name = caxi4interconnect_MstrDataWidthConv_Z64_layer0
 Running optimization stage 1 on caxi4interconnect_MstrDataWidthConv_Z64_layer0 .......
-Finished optimization stage 1 on caxi4interconnect_MstrDataWidthConv_Z64_layer0 (CPU Time 0h:00m:00s, Memory Used current: 314MB peak: 318MB)
+Finished optimization stage 1 on caxi4interconnect_MstrDataWidthConv_Z64_layer0 (CPU Time 0h:00m:00s, Memory Used current: 315MB peak: 318MB)
 
 	ADDR_WIDTH=32'b00000000000000000000000000100000
 	ID_WIDTH=32'b00000000000000000000000000001000
@@ -10134,7 +10134,7 @@ Finished optimization stage 1 on caxi4interconnect_FifoDualPort_0_2s_8s_17s_1 (C
    Generated name = caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s
 Running optimization stage 1 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s .......
 @N: CL134 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\DualPort_Ram_SyncWr_SyncRd.v":94:0:94:5|Found RAM mem, depth=512, width=37
-Finished optimization stage 1 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 319MB peak: 323MB)
+Finished optimization stage 1 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 318MB peak: 323MB)
 Running optimization stage 1 on caxi4interconnect_FifoDualPort_0_2s_9s_37s_1 .......
 Finished optimization stage 1 on caxi4interconnect_FifoDualPort_0_2s_9s_37s_1 (CPU Time 0h:00m:00s, Memory Used current: 319MB peak: 323MB)
 
@@ -10183,7 +10183,7 @@ Running optimization stage 1 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_
 @N: CL134 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\DualPort_Ram_SyncWr_SyncRd.v":94:0:94:5|Found RAM mem, depth=512, width=43
 Finished optimization stage 1 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_43s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 320MB peak: 325MB)
 Running optimization stage 1 on caxi4interconnect_FifoDualPort_0_2s_9s_43s_1 .......
-Finished optimization stage 1 on caxi4interconnect_FifoDualPort_0_2s_9s_43s_1 (CPU Time 0h:00m:00s, Memory Used current: 321MB peak: 325MB)
+Finished optimization stage 1 on caxi4interconnect_FifoDualPort_0_2s_9s_43s_1 (CPU Time 0h:00m:00s, Memory Used current: 320MB peak: 325MB)
 
 	SLAVE_NUMBER=32'b00000000000000000000000000000000
 	SLAVE_TYPE=2'b01
@@ -10483,17 +10483,17 @@ Finished optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s
 	HIGH_PERF=1'b1
    Generated name = MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0
 Running optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0 .......
-Finished optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0 (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0 (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 Running optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0 .......
-Finished optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0 (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0 (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 Running optimization stage 1 on OR4 .......
-Finished optimization stage 1 on OR4 (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on OR4 (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 Running optimization stage 1 on CFG1 .......
-Finished optimization stage 1 on CFG1 (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on CFG1 (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 Running optimization stage 1 on MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM .......
-Finished optimization stage 1 on MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 Running optimization stage 1 on MSS_LSRAM .......
-Finished optimization stage 1 on MSS_LSRAM (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on MSS_LSRAM (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 
 	AXI4_DWIDTH=32'b00000000000000000000000000100000
 	AXI4_AWIDTH=32'b00000000000000000000000000100000
@@ -10506,7 +10506,7 @@ Finished optimization stage 1 on MSS_LSRAM (CPU Time 0h:00m:00s, Memory Used cur
 	SYNC_RESET=32'b00000000000000000000000000000000
    Generated name = PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s
 Running optimization stage 1 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s .......
-Finished optimization stage 1 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s (CPU Time 0h:00m:00s, Memory Used current: 325MB peak: 326MB)
+Finished optimization stage 1 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s (CPU Time 0h:00m:00s, Memory Used current: 324MB peak: 326MB)
 
 	AXI4_DWIDTH=32'b00000000000000000000000000100000
 	AXI4_AWIDTH=32'b00000000000000000000000000100000
@@ -10556,9 +10556,9 @@ Finished optimization stage 1 on CFG3 (CPU Time 0h:00m:00s, Memory Used current:
 Running optimization stage 1 on PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM .......
 Finished optimization stage 1 on PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM (CPU Time 0h:00m:00s, Memory Used current: 344MB peak: 344MB)
 Running optimization stage 1 on PF_SRAM_AHBL_AXI_C0 .......
-Finished optimization stage 1 on PF_SRAM_AHBL_AXI_C0 (CPU Time 0h:00m:00s, Memory Used current: 344MB peak: 345MB)
+Finished optimization stage 1 on PF_SRAM_AHBL_AXI_C0 (CPU Time 0h:00m:00s, Memory Used current: 344MB peak: 344MB)
 Running optimization stage 1 on FIC_0_PERIPHERALS .......
-Finished optimization stage 1 on FIC_0_PERIPHERALS (CPU Time 0h:00m:00s, Memory Used current: 344MB peak: 345MB)
+Finished optimization stage 1 on FIC_0_PERIPHERALS (CPU Time 0h:00m:00s, Memory Used current: 344MB peak: 344MB)
 
 	OPERATING_MODE=32'b00000000000000000000000000000000
 	BAUD_RATE_FIXED=32'b00000000000000000000000000000000
@@ -10867,13 +10867,13 @@ Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5 (CP
 	FIFO_WIDTH=32'b00000000000000000000000000001000
    Generated name = CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s
 Running optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s .......
-Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 346MB)
+Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s (CPU Time 0h:00m:00s, Memory Used current: 345MB peak: 346MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	LEVEL=7'b0000000
    Generated name = CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s
 Running optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s .......
-Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 346MB)
+Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 345MB peak: 346MB)
 Running optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s .......
 Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 346MB)
 
@@ -10890,14 +10890,14 @@ Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_
 	SYNC_RESET=32'b00000000000000000000000000000000
    Generated name = CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0
 Running optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0 .......
-Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0 (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 347MB)
+Finished optimization stage 1 on CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0 (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 346MB)
 Running optimization stage 1 on CoreUARTapb_C0 .......
-Finished optimization stage 1 on CoreUARTapb_C0 (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 347MB)
+Finished optimization stage 1 on CoreUARTapb_C0 (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 346MB)
 
 	select_bit=32'b00000000000000000000000000011100
    Generated name = APB_ARBITER_28s
 Running optimization stage 1 on APB_ARBITER_28s .......
-Finished optimization stage 1 on APB_ARBITER_28s (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 347MB)
+Finished optimization stage 1 on APB_ARBITER_28s (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 346MB)
 Running optimization stage 1 on APB_PASS_THROUGH .......
 Finished optimization stage 1 on APB_PASS_THROUGH (CPU Time 0h:00m:00s, Memory Used current: 346MB peak: 347MB)
 @N: CG775 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":31:7:31:14|Component CoreAPB3 not found in library "work" or "__hyper__lib__", but found in library COREAPB3_LIB
@@ -11189,7 +11189,7 @@ Finished optimization stage 1 on miv_ihc_ram_singleport_addreg_128s_7s_32s (CPU 
 	MESSAGE_BASE_ADDR_OUT=8'b10010000
    Generated name = miv_ihc_mailbox_address_decoder_Z92_layer0
 Running optimization stage 1 on miv_ihc_mailbox_address_decoder_Z92_layer0 .......
-Finished optimization stage 1 on miv_ihc_mailbox_address_decoder_Z92_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_mailbox_address_decoder_Z92_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	IP_VERSION=32'b00000010000000000000000001100100
@@ -11297,7 +11297,7 @@ Finished optimization stage 1 on miv_ihc_mailbox_address_decoder_Z92_layer0 (CPU
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z94_layer0
 Running optimization stage 1 on miv_ihc_channel_Z94_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z94_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z94_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11314,7 +11314,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z94_layer0 (CPU Time 0h:00m:00s
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z95_layer0
 Running optimization stage 1 on miv_ihc_channel_Z95_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z95_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z95_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11331,7 +11331,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z95_layer0 (CPU Time 0h:00m:00s
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z96_layer0
 Running optimization stage 1 on miv_ihc_channel_Z96_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z96_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z96_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11348,7 +11348,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z96_layer0 (CPU Time 0h:00m:00s
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z97_layer0
 Running optimization stage 1 on miv_ihc_channel_Z97_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z97_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z97_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11365,7 +11365,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z97_layer0 (CPU Time 0h:00m:00s
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z98_layer0
 Running optimization stage 1 on miv_ihc_channel_Z98_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z98_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z98_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11382,7 +11382,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z98_layer0 (CPU Time 0h:00m:00s
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z99_layer0
 Running optimization stage 1 on miv_ihc_channel_Z99_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z99_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z99_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11399,7 +11399,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z99_layer0 (CPU Time 0h:00m:00s
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z100_layer0
 Running optimization stage 1 on miv_ihc_channel_Z100_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z100_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z100_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11416,7 +11416,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z100_layer0 (CPU Time 0h:00m:00
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z101_layer0
 Running optimization stage 1 on miv_ihc_channel_Z101_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z101_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z101_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11433,7 +11433,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z101_layer0 (CPU Time 0h:00m:00
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z102_layer0
 Running optimization stage 1 on miv_ihc_channel_Z102_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z102_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z102_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	DATA_WIDTH=32'b00000000000000000000000000100000
@@ -11450,7 +11450,7 @@ Finished optimization stage 1 on miv_ihc_channel_Z102_layer0 (CPU Time 0h:00m:00
 	MESSAGE_BASE_ADDR_IN=8'b00100000
    Generated name = miv_ihc_channel_Z103_layer0
 Running optimization stage 1 on miv_ihc_channel_Z103_layer0 .......
-Finished optimization stage 1 on miv_ihc_channel_Z103_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_channel_Z103_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	SYNC_RESET=32'b00000000000000000000000000000000
 	ADDR_WIDTH=32'b00000000000000000000000000001000
@@ -11460,9 +11460,9 @@ Finished optimization stage 1 on miv_ihc_channel_Z103_layer0 (CPU Time 0h:00m:00
    Generated name = miv_ihc_interrupt_module_0s_8s_32s_0_8
 Running optimization stage 1 on miv_ihc_interrupt_module_0s_8s_32s_0_8 .......
 @W: CL279 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1857:0:1857:5|Pruning register bits 31 to 12 of RDATA[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 1 on miv_ihc_interrupt_module_0s_8s_32s_0_8 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_interrupt_module_0s_8s_32s_0_8 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 Running optimization stage 1 on miv_ihc_core_Z93_layer0 .......
-Finished optimization stage 1 on miv_ihc_core_Z93_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_core_Z93_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	FAMILY=32'b00000000000000000000000000011011
 	H0_MONITOR_EN=32'b00000000000000000000000000000000
@@ -11576,11 +11576,11 @@ Finished optimization stage 1 on miv_ihc_core_Z93_layer0 (CPU Time 0h:00m:00s, M
 	H5_ACCESS=32'b00000000000000000000000000000000
    Generated name = miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s
 Running optimization stage 1 on miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s .......
-Finished optimization stage 1 on miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 Running optimization stage 1 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 .......
-Finished optimization stage 1 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 Running optimization stage 1 on MIV_IHC_C0 .......
-Finished optimization stage 1 on MIV_IHC_C0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 350MB)
+Finished optimization stage 1 on MIV_IHC_C0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	FAMILY=32'b00000000000000000000000000011011
 	CONFIG_MODE=32'b00000000000000000000000000000000
@@ -11747,7 +11747,7 @@ Finished optimization stage 1 on MIV_IHC_C0 (CPU Time 0h:00m:00s, Memory Used cu
    Generated name = corepwm_reg_if_Z106_layer0
 Running optimization stage 1 on corepwm_reg_if_Z106_layer0 .......
 @W: CL271 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\corepwm\4.5.100\rtl\vlog\core\reg_if.v":93:0:93:5|Pruning unused bits 8 to 2 of psh_enable_reg1[8:1]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 1 on corepwm_reg_if_Z106_layer0 (CPU Time 0h:00m:00s, Memory Used current: 350MB peak: 351MB)
+Finished optimization stage 1 on corepwm_reg_if_Z106_layer0 (CPU Time 0h:00m:00s, Memory Used current: 349MB peak: 350MB)
 
 	APB_DWIDTH=32'b00000000000000000000000000100000
 	SYNC_RESET=32'b00000000000000000000000000000000
@@ -11793,9 +11793,9 @@ Finished optimization stage 1 on spi_control_16s (CPU Time 0h:00m:00s, Memory Us
 	PTR_WIDTH=32'b00000000000000000000000000000000
    Generated name = spi_fifo_16s_1s_0
 Running optimization stage 1 on spi_fifo_16s_1s_0 .......
-Finished optimization stage 1 on spi_fifo_16s_1s_0 (CPU Time 0h:00m:00s, Memory Used current: 352MB peak: 353MB)
+Finished optimization stage 1 on spi_fifo_16s_1s_0 (CPU Time 0h:00m:00s, Memory Used current: 352MB peak: 352MB)
 Running optimization stage 1 on spi_clockmux .......
-Finished optimization stage 1 on spi_clockmux (CPU Time 0h:00m:00s, Memory Used current: 352MB peak: 353MB)
+Finished optimization stage 1 on spi_clockmux (CPU Time 0h:00m:00s, Memory Used current: 352MB peak: 352MB)
 
 	SPH=1'b0
 	SPO=1'b0
@@ -11874,35 +11874,35 @@ Finished optimization stage 1 on MSS (CPU Time 0h:00m:00s, Memory Used current: 
 Running optimization stage 1 on MPFS_DISCOVERY_KIT_MSS .......
 Finished optimization stage 1 on MPFS_DISCOVERY_KIT_MSS (CPU Time 0h:00m:00s, Memory Used current: 355MB peak: 356MB)
 Running optimization stage 1 on MSS_WRAPPER .......
-Finished optimization stage 1 on MSS_WRAPPER (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
+Finished optimization stage 1 on MSS_WRAPPER (CPU Time 0h:00m:00s, Memory Used current: 355MB peak: 356MB)
 Running optimization stage 1 on OR2 .......
-Finished optimization stage 1 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
+Finished optimization stage 1 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 355MB peak: 356MB)
 Running optimization stage 1 on MPFS_DISCOVERY_KIT .......
-Finished optimization stage 1 on MPFS_DISCOVERY_KIT (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
+Finished optimization stage 1 on MPFS_DISCOVERY_KIT (CPU Time 0h:00m:00s, Memory Used current: 355MB peak: 356MB)
 Running optimization stage 2 on MPFS_DISCOVERY_KIT .......
-Finished optimization stage 2 on MPFS_DISCOVERY_KIT (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on MPFS_DISCOVERY_KIT (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on OR2 .......
-Finished optimization stage 2 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on OR2 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on MSS_WRAPPER .......
-Finished optimization stage 2 on MSS_WRAPPER (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on MSS_WRAPPER (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on MPFS_DISCOVERY_KIT_MSS .......
-Finished optimization stage 2 on MPFS_DISCOVERY_KIT_MSS (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on MPFS_DISCOVERY_KIT_MSS (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on MSS .......
-Finished optimization stage 2 on MSS (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on MSS (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on BIBUF_DIFF .......
-Finished optimization stage 2 on BIBUF_DIFF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on BIBUF_DIFF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on OUTBUF_DIFF .......
-Finished optimization stage 2 on OUTBUF_DIFF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on OUTBUF_DIFF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on INBUF .......
-Finished optimization stage 2 on INBUF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on INBUF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on OUTBUF .......
-Finished optimization stage 2 on OUTBUF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on OUTBUF (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on FIC_3_PERIPHERALS .......
-Finished optimization stage 2 on FIC_3_PERIPHERALS (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on FIC_3_PERIPHERALS (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on SPI_FOR_7_SEG .......
-Finished optimization stage 2 on SPI_FOR_7_SEG (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on SPI_FOR_7_SEG (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on CORESPI_Z108_layer0 .......
-Finished optimization stage 2 on CORESPI_Z108_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
+Finished optimization stage 2 on CORESPI_Z108_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 356MB)
 Running optimization stage 2 on spi_32s_16s_1s_3s_0_0_0_0s .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\CORESPI\5.2.104\rtl\vlog\core\spi.v":70:12:70:16|Input port bits 1 to 0 of PADDR[6:0] are unused. Assign logic for all port bits or change the input port size.
 Finished optimization stage 2 on spi_32s_16s_1s_3s_0_0_0_0s (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 357MB)
@@ -11956,21 +11956,21 @@ Finished optimization stage 2 on corepwm_pwm_gen_1s_32s_0_0s (CPU Time 0h:00m:00
 Running optimization stage 2 on corepwm_timebase_32s_0s .......
 Finished optimization stage 2 on corepwm_timebase_32s_0s (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on corepwm_reg_if_Z106_layer0 .......
-Finished optimization stage 2 on corepwm_reg_if_Z106_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on corepwm_reg_if_Z106_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on corepwm_Z105_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\corepwm\4.5.100\rtl\vlog\core\corepwm.v":175:13:175:17|Input port bits 1 to 0 of PADDR[7:0] are unused. Assign logic for all port bits or change the input port size.
 @A: CL153 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\corepwm\4.5.100\rtl\vlog\core\corepwm.v":200:19:200:29|*Unassigned bits of PWM_STRETCH[0] are referenced and tied to 0 -- simulation mismatch possible.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\corepwm\4.5.100\rtl\vlog\core\corepwm.v":181:21:181:26|Input TACHIN is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\corepwm\4.5.100\rtl\vlog\core\corepwm.v":184:6:184:12|Input PWM_CLK is unused.
-Finished optimization stage 2 on corepwm_Z105_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on corepwm_Z105_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on MIV_IHC_C0 .......
-Finished optimization stage 2 on MIV_IHC_C0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on MIV_IHC_C0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":7377:4:7377:11|Input dest_clk is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":7378:4:7378:13|Input dest_rst_n is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":7384:4:7384:10|Input src_clk is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":7385:4:7385:12|Input src_rst_n is unused.
-Finished optimization stage 2 on miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_apb_target_top_0s_0s_0s_0s_0s_0s_0s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":309:14:309:23|Input AXI_0_ACLK is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":310:14:310:25|Input AXI_0_ARADDR is unused.
@@ -12025,59 +12025,59 @@ Running optimization stage 2 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 ....
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":359:14:359:24|Input AXI_2_WDATA is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":360:14:360:24|Input AXI_2_WSTRB is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":361:14:361:25|Input AXI_2_WVALID is unused.
-Finished optimization stage 2 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_interrupt_module_0s_8s_32s_0_8 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1786:65:1786:69|Input port bits 31 to 12 of WDATA[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_interrupt_module_0s_8s_32s_0_8 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_interrupt_module_0s_8s_32s_0_8 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z103_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z103_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z103_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z102_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z102_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z102_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z101_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z101_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z101_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z100_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z100_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z100_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z99_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z99_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z99_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z98_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z98_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z98_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z97_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z97_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z97_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z96_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z96_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z96_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z95_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z95_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z95_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_channel_Z94_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1394:59:1394:68|Input port bits 31 to 6 of WDATA_CH_A[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1395:59:1395:68|Input port bits 31 to 6 of WDATA_CH_B[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_channel_Z94_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_channel_Z94_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_core_Z93_layer0 .......
-Finished optimization stage 2 on miv_ihc_core_Z93_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_core_Z93_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_mailbox_address_decoder_Z92_layer0 .......
-Finished optimization stage 2 on miv_ihc_mailbox_address_decoder_Z92_layer0 (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_mailbox_address_decoder_Z92_layer0 (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_ram_singleport_addreg_128s_7s_32s .......
-Finished optimization stage 2 on miv_ihc_ram_singleport_addreg_128s_7s_32s (CPU Time 0h:00m:00s, Memory Used current: 357MB peak: 361MB)
+Finished optimization stage 2 on miv_ihc_ram_singleport_addreg_128s_7s_32s (CPU Time 0h:00m:00s, Memory Used current: 356MB peak: 361MB)
 Running optimization stage 2 on miv_ihc_address_controller_Z91_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":1940:32:1940:35|Input port bits 31 to 20 of ADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on miv_ihc_address_controller_Z91_layer0 (CPU Time 0h:00m:01s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on miv_ihc_address_controller_Z91_layer0 (CPU Time 0h:00m:01s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on miv_ihc_apb_target_0s_32s_32s .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":3403:0:3403:5|Trying to extract state machine for register fsm.
 Extracted state machine for register fsm
@@ -12087,7 +12087,7 @@ State machine has 4 reachable states with original encodings of:
    10
    11
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":3351:4:3351:10|Input PENABLE is unused.
-Finished optimization stage 2 on miv_ihc_apb_target_0s_32s_32s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on miv_ihc_apb_target_0s_32s_32s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on miv_ihc_apb_arbiter_top_0s_1_0_0 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":5393:1:5393:8|Input APB_PCLK is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":5394:1:5394:11|Input APB_PRESETN is unused.
@@ -12101,11 +12101,11 @@ Running optimization stage 2 on miv_ihc_apb_arbiter_top_0s_1_0_0 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":5410:1:5410:22|Input APB_INITIATOR_1_PWDATA is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":5411:1:5411:21|Input APB_INITIATOR_2_PADDR is unused.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MIV_IHC_C0\MIV_IHC_C0_0\rtl\core\core_merged\miv_ihc_core_merged.v":5412:1:5412:22|Input APB_INITIATOR_2_PWDATA is unused.
-Finished optimization stage 2 on miv_ihc_apb_arbiter_top_0s_1_0_0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on miv_ihc_apb_arbiter_top_0s_1_0_0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on FIC_3_ADDRESS_GENERATION .......
-Finished optimization stage 2 on FIC_3_ADDRESS_GENERATION (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on FIC_3_ADDRESS_GENERATION (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on FIC_3_0x4000_0xxx .......
-Finished optimization stage 2 on FIC_3_0x4000_0xxx (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on FIC_3_0x4000_0xxx (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreAPB3_Z90_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":75:18:75:22|Input port bits 27 to 12 of PADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":72:36:72:40|Input IADDR is unused.
@@ -12124,31 +12124,31 @@ Running optimization stage 2 on CoreAPB3_Z90_layer0 .......
 @N: CL159 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\CoreAPB3\4.2.100\rtl\vlog\core\coreapb3.v":119:18:119:26|Input PRDATAS15 is unused.
 
 Only the first 100 messages of id 'CL159' are reported. To see all messages use 'report_messages -log C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\synthesis\synlog\MPFS_DISCOVERY_KIT_compiler.srr -id CL159' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {CL159} -count unlimited' in the Tcl shell.
-Finished optimization stage 2 on CoreAPB3_Z90_layer0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreAPB3_Z90_layer0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on FIC_3_0x4xxx_xxxx .......
-Finished optimization stage 2 on FIC_3_0x4xxx_xxxx (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on FIC_3_0x4xxx_xxxx (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreAPB3_Z89_layer0 .......
-Finished optimization stage 2 on CoreAPB3_Z89_layer0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreAPB3_Z89_layer0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on COREAPB3_MUXPTOB3 .......
-Finished optimization stage 2 on COREAPB3_MUXPTOB3 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on COREAPB3_MUXPTOB3 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on APB_PASS_THROUGH .......
-Finished optimization stage 2 on APB_PASS_THROUGH (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on APB_PASS_THROUGH (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on APB_ARBITER_28s .......
-Finished optimization stage 2 on APB_ARBITER_28s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on APB_ARBITER_28s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0 .......
-Finished optimization stage 2 on CoreUARTapb_C0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreUARTapb_C0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\rtl\vlog\core\CoreUARTapb.v":104:20:104:24|Input port bits 1 to 0 of PADDR[4:0] are unused. Assign logic for all port bits or change the input port size.
 @A: CL153 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\rtl\vlog\core\CoreUARTapb.v":158:20:158:30|*Unassigned bits of controlReg3[2:0] are referenced and tied to 0 -- simulation mismatch possible.
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s .......
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s .......
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5 .......
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on INV .......
-Finished optimization stage 2 on INV (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on INV (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\rtl\vlog\core\CoreUART.v":293:0:293:5|Trying to extract state machine for register rx_state.
 Extracted state machine for register rx_state
@@ -12157,7 +12157,7 @@ State machine has 4 reachable states with original encodings of:
    01
    10
    11
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 372MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Rx_async_0s_1s_0s_1s_2s_3s .......
 @N: CL162 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\rtl\vlog\core\Rx_async.v":124:0:124:5|Found a potential sequential shift samples with address depth of 3 words and data bit width of 1.
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\rtl\vlog\core\Rx_async.v":286:0:286:5|Trying to extract state machine for register rx_state.
@@ -12167,7 +12167,7 @@ State machine has 4 reachable states with original encodings of:
    01
    10
    11
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Rx_async_0s_1s_0s_1s_2s_3s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Rx_async_0s_1s_0s_1s_2s_3s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Tx_async_0s_1s_0s_1s_2s_3s_4s_5s_6s .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\CoreUARTapb_C0\CoreUARTapb_C0_0\rtl\vlog\core\Tx_async.v":119:0:119:5|Trying to extract state machine for register xmit_state.
 Extracted state machine for register xmit_state
@@ -12179,21 +12179,21 @@ State machine has 7 reachable states with original encodings of:
    00000000000000000000000000000100
    00000000000000000000000000000101
    00000000000000000000000000000110
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Tx_async_0s_1s_0s_1s_2s_3s_4s_5s_6s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Tx_async_0s_1s_0s_1s_2s_3s_4s_5s_6s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Clock_gen_0s_0s .......
-Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Clock_gen_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on CoreUARTapb_C0_CoreUARTapb_C0_0_Clock_gen_0s_0s (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on GPIO .......
-Finished optimization stage 2 on GPIO (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on GPIO (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on GPIO_GPIO_0_CoreGPIO_Z87_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\GPIO\GPIO_0\rtl\vlog\core\coregpio.v":182:26:182:31|Input port bits 31 to 8 of PWDATA[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\GPIO\GPIO_0\rtl\vlog\core\coregpio.v":186:26:186:32|Input port bits 3 to 0 of GPIO_IN[6:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on GPIO_GPIO_0_CoreGPIO_Z87_layer0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on GPIO_GPIO_0_CoreGPIO_Z87_layer0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on CORE_I2C_C0_0_WRAPPER .......
-Finished optimization stage 2 on CORE_I2C_C0_0_WRAPPER (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on CORE_I2C_C0_0_WRAPPER (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on BIBUF .......
-Finished optimization stage 2 on BIBUF (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on BIBUF (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on COREI2C_C0 .......
-Finished optimization stage 2 on COREI2C_C0 (CPU Time 0h:00m:00s, Memory Used current: 372MB peak: 373MB)
+Finished optimization stage 2 on COREI2C_C0 (CPU Time 0h:00m:00s, Memory Used current: 371MB peak: 372MB)
 Running optimization stage 2 on COREI2C_COREI2CREAL_Z86_layer0 .......
 @N: CL162 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREI2C\7.2.101\rtl\vlog\core\corei2creal.v":1109:3:1109:8|Found a potential sequential shift SCLI_ff_reg with address depth of 3 words and data bit width of 1.
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREI2C\7.2.101\rtl\vlog\core\corei2creal.v":1109:3:1109:8|Trying to extract state machine for register SCLI_ff_reg_0.
@@ -12234,45 +12234,45 @@ State machine has 8 reachable states with original encodings of:
    101
    110
    111
-Finished optimization stage 2 on COREI2C_COREI2CREAL_Z86_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on COREI2C_COREI2CREAL_Z86_layer0 (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on COREI2C_C0_COREI2C_C0_0_COREI2C_Z85_layer0 .......
-Finished optimization stage 2 on COREI2C_C0_COREI2C_C0_0_COREI2C_Z85_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on COREI2C_C0_COREI2C_C0_0_COREI2C_Z85_layer0 (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on FIC_0_PERIPHERALS .......
-Finished optimization stage 2 on FIC_0_PERIPHERALS (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on FIC_0_PERIPHERALS (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on PF_SRAM_AHBL_AXI_C0 .......
-Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0 (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM .......
-Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on CFG3 .......
-Finished optimization stage 2 on CFG3 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on CFG3 (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on OR3 .......
-Finished optimization stage 2 on OR3 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on OR3 (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on CFG2 .......
-Finished optimization stage 2 on CFG2 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 378MB)
+Finished optimization stage 2 on CFG2 (CPU Time 0h:00m:00s, Memory Used current: 374MB peak: 378MB)
 Running optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z84_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\PF_SRAM_AHBL_AXI_C0\COREAXI4SRAM_0\rtl\vlog\core\CoreAXI4SRAM_MAINCTRL.v":137:31:137:36|Input port bits 31 to 19 of AWADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\PF_SRAM_AHBL_AXI_C0\COREAXI4SRAM_0\rtl\vlog\core\CoreAXI4SRAM_MAINCTRL.v":149:31:149:36|Input port bits 31 to 19 of ARADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z84_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z84_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0 .......
-Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s .......
-Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on MSS_LSRAM .......
-Finished optimization stage 2 on MSS_LSRAM (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on MSS_LSRAM (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM .......
-Finished optimization stage 2 on MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on CFG1 .......
-Finished optimization stage 2 on CFG1 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on CFG1 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on OR4 .......
-Finished optimization stage 2 on OR4 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on OR4 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MSS_LSRAM\COREAXI4SRAM_0\rtl\vlog\core\CoreAXI4SRAM_MAINCTRL.v":137:31:137:36|Input port bits 31 to 14 of AWADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\MSS_LSRAM\COREAXI4SRAM_0\rtl\vlog\core\CoreAXI4SRAM_MAINCTRL.v":149:31:149:36|Input port bits 31 to 14 of ARADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0 .......
-Finished optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s .......
-Finished optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on lcd_controller_top .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\hdl\lcd_controller.v":117:4:117:9|Trying to extract state machine for register seq_step.
 Extracted state machine for register seq_step
@@ -12316,63 +12316,63 @@ State machine has 8 reachable states with original encodings of:
    101
    110
    111
-Finished optimization stage 2 on lcd_controller_top (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on lcd_controller_top (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on FIC0_INITIATOR .......
-Finished optimization stage 2 on FIC0_INITIATOR (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on FIC0_INITIATOR (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlaveConvertor_Z80_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z80_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z80_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z79_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z79_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z79_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvAXI4ID_0_9s_8s_0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvAXI4ID_0_9s_8s_0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvAXI4ID_0_9s_8s_0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z78_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z78_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z78_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z77_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z77_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z77_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlaveConvertor_Z76_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z76_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z76_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z75_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z75_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z75_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z74_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z74_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z74_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlaveConvertor_Z73_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z73_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z73_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z72_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z72_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z72_layer0 (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvAxi4ProtocolConv_0s_1_32s_32s_1s_9s_8s_9s_8s_1s .......
-Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtocolConv_0s_1_32s_32s_1s_9s_8s_9s_8s_1s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtocolConv_0s_1_32s_32s_1s_9s_8s_9s_8s_1s (CPU Time 0h:00m:00s, Memory Used current: 375MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\SlvAxi4ProtConvRead.v":343:1:343:6|Trying to extract state machine for register currStateARd.
 Extracted state machine for register currStateARd
 State machine has 2 reachable states with original encodings of:
    00
    01
-Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvRead_Z71_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_43s_0s_512s .......
-Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_43s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_43s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_9s_43s_1 .......
-Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_9s_43s_1 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_9s_43s_1 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\SlvAxi4ProtConvWrite.v":426:1:426:6|Trying to extract state machine for register currStateAWr.
 Extracted state machine for register currStateAWr
 State machine has 2 reachable states with original encodings of:
    00
    01
-Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0 (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvWrite_Z70_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s .......
-Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_9s_37s_1 .......
-Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_9s_37s_1 (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_9s_37s_1 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_8s_17s_0s_256s .......
-Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_8s_17s_0s_256s (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_8s_17s_0s_256s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_8s_17s_1 .......
-Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_8s_17s_1 (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_8s_17s_1 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z69_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z69_layer0 (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z69_layer0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_DownConverter_16s_64s_32s_32s_9s_1s_8s_4s_0 .......
-Finished optimization stage 2 on caxi4interconnect_DownConverter_16s_64s_32s_32s_9s_1s_8s_4s_0 (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_DownConverter_16s_64s_32s_32s_9s_1s_8s_4s_0 (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_byte2bit_32s_64s .......
-Finished optimization stage 2 on caxi4interconnect_byte2bit_32s_64s (CPU Time 0h:00m:00s, Memory Used current: 377MB peak: 386MB)
+Finished optimization stage 2 on caxi4interconnect_byte2bit_32s_64s (CPU Time 0h:00m:00s, Memory Used current: 376MB peak: 385MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvrd_46s_1s_9s_32s_64s_1s .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvrd.v":84:41:84:57|Input port bits 44 to 30 of rdCmdFifoReadData[45:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvrd.v":84:41:84:57|Input port bits 22 to 8 of rdCmdFifoReadData[45:0] are unused. Assign logic for all port bits or change the input port size.
@@ -12387,18 +12387,18 @@ Running optimization stage 2 on caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrC
 Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_0_3s_7s_1s (CPU Time 0h:00m:00s, Memory Used current: 381MB peak: 389MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_CmdFifoWriteCtrl.v":88:32:88:43|Input port bits 31 to 6 of MASTER_AADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1 (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_1s_0_1 (CPU Time 0h:00m:00s, Memory Used current: 387MB peak: 392MB)
 Running optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_10s_0s .......
-Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_10s_0s (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
+Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_10s_0s (CPU Time 0h:00m:00s, Memory Used current: 387MB peak: 392MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_16s_10s_10s_15s_128s_16s_4s_128s_15s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_16s_10s_10s_15s_128s_16s_4s_128s_15s (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_16s_10s_10s_15s_128s_16s_4s_128s_15s (CPU Time 0h:00m:00s, Memory Used current: 387MB peak: 392MB)
 Running optimization stage 2 on caxi4interconnect_DWC_brespCtrl_1s_9s .......
-Finished optimization stage 2 on caxi4interconnect_DWC_brespCtrl_1s_9s (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_brespCtrl_1s_9s (CPU Time 0h:00m:00s, Memory Used current: 387MB peak: 392MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_writeWidthConv_Z68_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_writeWidthConv_Z68_layer0 (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_writeWidthConv_Z68_layer0 (CPU Time 0h:00m:00s, Memory Used current: 387MB peak: 392MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s .......
 @W: CL279 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_preCalcCmdFifoWrCtrl.v":125:2:125:7|Pruning register bits 5 to 3 of mask_addr_pre[5:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_32s_64s_32s_1s_9s_1_3s_7s_1s (CPU Time 0h:00m:00s, Memory Used current: 387MB peak: 392MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_CmdFifoWriteCtrl.v":88:32:88:43|Input port bits 31 to 6 of MASTER_AADDR[31:0] are unused. Assign logic for all port bits or change the input port size.
 Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_9s_1s_64s_32s_46s_0_512s_0_1 (CPU Time 0h:00m:00s, Memory Used current: 388MB peak: 393MB)
@@ -12408,27 +12408,27 @@ Running optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvwr_64s_3
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvwr.v":72:41:72:55|Input port bits 10 to 8 of wrCmdFifoRdData[45:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvwr.v":78:20:78:37|Input port bits 5 to 3 of master_ADDR_masked[5:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvwr.v":80:20:80:35|Input port bits 5 to 3 of second_Beat_Addr[5:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s (CPU Time 0h:00m:01s, Memory Used current: 400MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvwr_64s_32s_1s_46s_8s_4s_9s (CPU Time 0h:00m:01s, Memory Used current: 401MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_Hold_Reg_Wr_46s_9s .......
-Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_Hold_Reg_Wr_46s_9s (CPU Time 0h:00m:00s, Memory Used current: 400MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_Hold_Reg_Wr_46s_9s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_46s_0s .......
-Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_46s_0s (CPU Time 0h:00m:00s, Memory Used current: 400MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_46s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_16s_46s_46s_15s_128s_16s_4s_128s_15s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_16s_46s_46s_15s_128s_16s_4s_128s_15s (CPU Time 0h:00m:00s, Memory Used current: 400MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_16s_46s_46s_15s_128s_16s_4s_128s_15s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z67_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z67_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z67_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MstrProtocolConverter_4s_0s_32s_64s_0_1s_8s .......
-Finished optimization stage 2 on caxi4interconnect_MstrProtocolConverter_4s_0s_32s_64s_0_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MstrProtocolConverter_4s_0s_32s_64s_0_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterConvertor_Z66_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterConvertor_Z66_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterConvertor_Z66_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MstrClockDomainCrossing_Z65_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MstrClockDomainCrossing_Z65_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MstrClockDomainCrossing_Z65_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MstrDataWidthConv_Z64_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MstrDataWidthConv_Z64_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MstrDataWidthConv_Z64_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on COREAXI4INTERCONNECT_Z63_layer0 .......
-Finished optimization stage 2 on COREAXI4INTERCONNECT_Z63_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on COREAXI4INTERCONNECT_Z63_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DERR_Slave_Z62_layer0 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\DERR_Slave.v":222:0:222:5|Trying to extract state machine for register currState.
 Extracted state machine for register currState
@@ -12441,80 +12441,80 @@ State machine has 8 reachable states with original encodings of:
    101
    110
    111
-Finished optimization stage 2 on caxi4interconnect_DERR_Slave_Z62_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DERR_Slave_Z62_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_revision .......
-Finished optimization stage 2 on caxi4interconnect_revision (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_revision (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RespController_Z61_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_RespController_Z61_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RespController_Z61_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlaveDataMuxController_Z60_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlaveDataMuxController_Z60_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlaveDataMuxController_Z60_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RoundRobinArb_4s_2s_0s_0 .......
-Finished optimization stage 2 on caxi4interconnect_RoundRobinArb_4s_2s_0s_0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RoundRobinArb_4s_2s_0s_0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_WriteDataMux_Z59_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_WriteDataMux_Z59_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_WriteDataMux_Z59_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_5s_3s_0s_32s .......
-Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_5s_3s_0s_32s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_5s_3s_0s_32s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_5s_3s_1 .......
-Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_5s_3s_1 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FifoDualPort_0_2s_5s_3s_1 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_WDataController_Z58_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\WDataController.v":71:53:71:59|Input port bits 7 to 0 of srcPort[8:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_WDataController_Z58_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_WDataController_Z58_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterControl_Z57_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterControl_Z57_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterControl_Z57_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s .......
-Finished optimization stage 2 on caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_AddressController_Z56_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\AddressController.v":107:22:107:30|Input port bits 32 to 4 of stopTrans[32:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_AddressController_Z56_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_AddressController_Z56_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DualPort_FF_SyncWr_SyncRd_1s_5s_2s_32s .......
-Finished optimization stage 2 on caxi4interconnect_DualPort_FF_SyncWr_SyncRd_1s_5s_2s_32s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DualPort_FF_SyncWr_SyncRd_1s_5s_2s_32s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RdFifoDualPort_1s_2_5s_2s_4s_2 .......
-Finished optimization stage 2 on caxi4interconnect_RdFifoDualPort_1s_2_5s_2s_4s_2 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RdFifoDualPort_1s_2_5s_2s_4s_2 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RequestQual_4s_1s_8s_0s_9s .......
-Finished optimization stage 2 on caxi4interconnect_RequestQual_4s_1s_8s_0s_9s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RequestQual_4s_1s_8s_0s_9s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_ReadDataController_Z55_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_ReadDataController_Z55_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_ReadDataController_Z55_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_ReadDataMux_1s_4s_2s_8s_64s_0s_1s_15_9s_11s .......
-Finished optimization stage 2 on caxi4interconnect_ReadDataMux_1s_4s_2s_8s_64s_0s_1s_15_9s_11s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_ReadDataMux_1s_4s_2s_8s_64s_0s_1s_15_9s_11s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RDataController_Z54_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_RDataController_Z54_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RDataController_Z54_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterControl_Z53_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterControl_Z53_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterControl_Z53_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s .......
-Finished optimization stage 2 on caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_BitScan0_4s .......
-Finished optimization stage 2 on caxi4interconnect_BitScan0_4s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_BitScan0_4s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_2s_32s_32s_0s_2_1611137024_1611661311_7_52_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_2s_32s_32s_0s_2_1611137024_1611661311_7_52_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_2s_32s_32s_0s_2_1611137024_1611661311_7_52_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_1s_32s_32s_0s_1_1610612736_1610616831_7_51_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_1s_32s_32s_0s_1_1610612736_1610616831_7_51_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_1s_32s_32s_0s_1_1610612736_1610616831_7_51_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_0s_32s_32s_0s_0_1610678272_1610743807_7_50_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_0s_32s_32s_0s_0_1610678272_1610743807_7_50_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterAddressDecoder_2s_3s_0s_32s_32s_0s_0_1610678272_1610743807_7_50_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DependenceChecker_Z49_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_DependenceChecker_Z49_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DependenceChecker_Z49_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_AddressController_Z48_layer0 .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\AddressController.v":107:22:107:30|Input port bits 32 to 1 of stopTrans[32:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_AddressController_Z48_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_AddressController_Z48_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_TargetMuxController_Z47_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_TargetMuxController_Z47_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_TargetMuxController_Z47_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_Axi4CrossBar_Z46_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_Axi4CrossBar_Z46_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_Axi4CrossBar_Z46_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on DMA_INITIATOR .......
-Finished optimization stage 2 on DMA_INITIATOR (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on DMA_INITIATOR (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlaveConvertor_Z45_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z45_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlaveConvertor_Z45_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z44_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z44_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlvClockDomainCrossing_Z44_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RAM_BLOCK_256s_8s_9s_0s .......
-Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_256s_8s_9s_0s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_256s_8s_9s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z43_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z43_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlvProtocolConverter_Z43_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z42_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z42_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_SlvDataWidthConverter_Z42_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RegSliceFull_12s_0_1_3_2 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\RegSliceFull.v":183:1:183:6|Trying to extract state machine for register currState.
 Extracted state machine for register currState
@@ -12523,7 +12523,7 @@ State machine has 4 reachable states with original encodings of:
    01
    10
    11
-Finished optimization stage 2 on caxi4interconnect_RegSliceFull_12s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RegSliceFull_12s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RegSliceFull_83s_0_1_3_2 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\RegSliceFull.v":183:1:183:6|Trying to extract state machine for register currState.
 Extracted state machine for register currState
@@ -12532,7 +12532,7 @@ State machine has 4 reachable states with original encodings of:
    01
    10
    11
-Finished optimization stage 2 on caxi4interconnect_RegSliceFull_83s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RegSliceFull_83s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RegSliceFull_77s_0_1_3_2 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\RegSliceFull.v":183:1:183:6|Trying to extract state machine for register currState.
 Extracted state machine for register currState
@@ -12541,48 +12541,48 @@ State machine has 4 reachable states with original encodings of:
    01
    10
    11
-Finished optimization stage 2 on caxi4interconnect_RegSliceFull_77s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RegSliceFull_77s_0_1_3_2 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s .......
-Finished optimization stage 2 on caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RegisterSlice_1_1_1_1_1_9s_32s_64s_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MstrProtocolConverter_4s_0s_32s_32s_0_1s_8s .......
-Finished optimization stage 2 on caxi4interconnect_MstrProtocolConverter_4s_0s_32s_32s_0_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MstrProtocolConverter_4s_0s_32s_32s_0_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MasterConvertor_Z41_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MasterConvertor_Z41_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MasterConvertor_Z41_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_MstrClockDomainCrossing_Z40_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_MstrClockDomainCrossing_Z40_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_MstrClockDomainCrossing_Z40_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_UpConverter_Z39_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_UpConverter_Z39_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_UpConverter_Z39_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_preCalcRChan_Ctrl_64s_32s_1s_8s .......
 @W: CL279 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_UpConv_preCalcRChan_Ctrl.v":88:2:88:7|Pruning register bits 9 to 4 of rd_src_shift_pre[9:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
-Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_preCalcRChan_Ctrl_64s_32s_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_preCalcRChan_Ctrl_64s_32s_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_RChan_Ctrl_64s_32s_8s .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_UpConv_RChan_Ctrl.v":74:20:74:23|Input port bits 9 to 6 of addr[9:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_UpConv_RChan_Ctrl.v":90:20:90:27|Input port bits 9 to 6 of mask_pre[9:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_RChan_Ctrl_64s_32s_8s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_RChan_Ctrl_64s_32s_8s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_downsizing_16s_64s_32s_3s_15s_1s_16s_4s_1s_15s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_downsizing_16s_64s_32s_3s_15s_1s_16s_4s_1s_15s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_downsizing_16s_64s_32s_3s_15s_1s_16s_4s_1s_15s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_CTRL_16s_15s_1s_4s_16s_0s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_CTRL_16s_15s_1s_4s_16s_0s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_CTRL_16s_15s_1s_4s_16s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_67s_0s .......
-Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_67s_0s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_16s_4s_67s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RAM_BLOCK_4s_2s_33s_0s .......
-Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_4s_2s_33s_0s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_4s_2s_33s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_4s_33s_33s_3s_1s_4s_2s_1s_3s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_4s_33s_33s_3s_1s_4s_2s_1s_3s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_4s_33s_33s_3s_1s_4s_2s_1s_3s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s .......
-Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_brespCtrl_1s_8s .......
-Finished optimization stage 2 on caxi4interconnect_DWC_brespCtrl_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_brespCtrl_1s_8s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_RAM_BLOCK_4s_2s_9s_0s .......
-Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_4s_2s_9s_0s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_RAM_BLOCK_4s_2s_9s_0s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_FIFO_4s_9s_9s_3s_0s_4s_2s_0s_3s .......
-Finished optimization stage 2 on caxi4interconnect_FIFO_4s_9s_9s_3s_0s_4s_2s_0s_3s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_FIFO_4s_9s_9s_3s_0s_4s_2s_0s_3s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_BChannel_8s_1s_4s_0_1s .......
-Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_BChannel_8s_1s_4s_0_1s (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_BChannel_8s_1s_4s_0_1s (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_WChannel_Z38_layer0 .......
-Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_WChannel_Z38_layer0 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_WChannel_Z38_layer0 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_WChan_ReadDataFifoCtrl_3s_2s_0_1 .......
-Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_WChan_ReadDataFifoCtrl_3s_2s_0_1 (CPU Time 0h:00m:00s, Memory Used current: 398MB peak: 430MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_UpConv_WChan_ReadDataFifoCtrl_3s_2s_0_1 (CPU Time 0h:00m:00s, Memory Used current: 399MB peak: 430MB)
 Running optimization stage 2 on caxi4interconnect_DWC_UpConv_Wchan_WriteDataFifoCtrl_32s_1s_64s_8s_4s_2s_8s_3s .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_UpConv_Wchan_WriteDataFifoCtrl.v":41:20:41:23|Input port bits 5 to 3 of addr[5:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_UpConv_Wchan_WriteDataFifoCtrl.v":45:27:45:49|Input port bits 11 to 3 of master_beat_cnt_shifted[11:0] are unused. Assign logic for all port bits or change the input port size.
@@ -12711,7 +12711,7 @@ State machine has 11 reachable states with original encodings of:
    0010000000000
 @W: CL247 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\work\DMA_CONTROLLER\DMA_CONTROLLER_0\rtl\vlog\core\coreaxi4dmacontroller_axi4_initiator_ctrl.v":198:40:198:44|Input port bit 0 of RRESP[1:0] is unused
 
-Finished optimization stage 2 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0 (CPU Time 0h:00m:01s, Memory Used current: 419MB peak: 430MB)
+Finished optimization stage 2 on DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0 (CPU Time 0h:00m:00s, Memory Used current: 419MB peak: 430MB)
 Running optimization stage 2 on DMA_CONTROLLER_DMA_CONTROLLER_0_ram_fifo_0_50s_2s .......
 Finished optimization stage 2 on DMA_CONTROLLER_DMA_CONTROLLER_0_ram_fifo_0_50s_2s (CPU Time 0h:00m:00s, Memory Used current: 419MB peak: 430MB)
 Running optimization stage 2 on DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_fifo_0 .......
@@ -13267,7 +13267,7 @@ Finished optimization stage 2 on caxi4interconnect_byte2bit_64s_512s (CPU Time 0
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvrd_41s_1s_4s_64s_512s_1s .......
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvrd.v":84:41:84:57|Input port bits 39 to 30 of rdCmdFifoReadData[40:0] are unused. Assign logic for all port bits or change the input port size.
 @W: CL246 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4Convertors\DWC_DownConv_widthConvrd.v":84:41:84:57|Input port bits 22 to 8 of rdCmdFifoReadData[40:0] are unused. Assign logic for all port bits or change the input port size.
-Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvrd_41s_1s_4s_64s_512s_1s (CPU Time 0h:00m:01s, Memory Used current: 428MB peak: 507MB)
+Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_widthConvrd_41s_1s_4s_64s_512s_1s (CPU Time 0h:00m:00s, Memory Used current: 428MB peak: 507MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_Hold_Reg_Rd_41s_4s .......
 Finished optimization stage 2 on caxi4interconnect_DWC_DownConv_Hold_Reg_Rd_41s_4s (CPU Time 0h:00m:00s, Memory Used current: 428MB peak: 507MB)
 Running optimization stage 2 on caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_4s_1s_0_1s .......
@@ -13347,27 +13347,27 @@ Finished optimization stage 2 on caxi4interconnect_RegSliceFull_67s_0_1_3_2 (CPU
 Running optimization stage 2 on caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s .......
 Finished optimization stage 2 on caxi4interconnect_RegisterSlice_1_1_1_1_1_4s_32s_64s_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 471MB peak: 515MB)
 Running optimization stage 2 on COREAXI4INTERCONNECT_Z9_layer0 .......
-Finished optimization stage 2 on COREAXI4INTERCONNECT_Z9_layer0 (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on COREAXI4INTERCONNECT_Z9_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on caxi4interconnect_Axi4CrossBar_Z8_layer0 .......
 @W: CL247 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\Axi4CrossBar.v":163:61:163:69|Input port bit 4 of SLAVE_BID[4:0] is unused
 
 @W: CL247 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Actel\DirectCore\COREAXI4INTERCONNECT\2.9.100\rtl\vlog\core\Axi4CrossBar\Axi4CrossBar.v":185:63:185:71|Input port bit 4 of SLAVE_RID[4:0] is unused
 
-Finished optimization stage 2 on caxi4interconnect_Axi4CrossBar_Z8_layer0 (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on caxi4interconnect_Axi4CrossBar_Z8_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on caxi4interconnect_ResetSycnc .......
-Finished optimization stage 2 on caxi4interconnect_ResetSycnc (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on caxi4interconnect_ResetSycnc (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on DDR_Write .......
-Finished optimization stage 2 on DDR_Write (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on DDR_Write (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on AND3 .......
-Finished optimization stage 2 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on AND3 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on DDR_AXI4_ARBITER_PF_C0 .......
-Finished optimization stage 2 on DDR_AXI4_ARBITER_PF_C0 (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on DDR_AXI4_ARBITER_PF_C0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on DDR_AXI4_ARBITER_PF_Native_4s_32s_512s_1s_1s_2s .......
-Finished optimization stage 2 on DDR_AXI4_ARBITER_PF_Native_4s_32s_512s_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on DDR_AXI4_ARBITER_PF_Native_4s_32s_512s_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on write_top_32s_512s .......
-Finished optimization stage 2 on write_top_32s_512s (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on write_top_32s_512s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on read_top_32s .......
-Finished optimization stage 2 on read_top_32s (CPU Time 0h:00m:00s, Memory Used current: 473MB peak: 515MB)
+Finished optimization stage 2 on read_top_32s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_Z7_layer0 .......
 @N: CL201 :"C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\component\Microsemi\SolutionCore\DDR_AXI4_ARBITER_PF\2.1.0\RTL\ddr_rw_arbiter.v":449:1:449:6|Trying to extract state machine for register video_bus_state.
 Extracted state machine for register video_bus_state
@@ -13384,29 +13384,29 @@ State machine has 4 reachable states with original encodings of:
    01
    10
    11
-Finished optimization stage 2 on ddr_rw_arbiter_Z7_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_Z7_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_8s_8s_3_3_1s_1s_2s .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_8s_8s_3_3_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_8s_8s_3_3_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_8s_8s_3_3_8s (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z6_layer0 .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z6_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z6_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z5_layer0 .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z5_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z5_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0 .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z4_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_512s_512s_9_9_1s_1s_2s .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_512s_512s_9_9_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_ram_wrapper_512s_512s_9_9_1s_1s_2s (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_512s_512s_9_9_512s .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_512s_512s_9_9_512s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_LSRAM_top_512s_512s_9_9_512s (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z3_layer0 .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z3_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_fwft_Z3_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z2_layer0 .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z2_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_corefifo_sync_scntr_Z2_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0 .......
-Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0 (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on ddr_rw_arbiter_C0_ddr_rw_arbiter_C0_0_video_axi_fifo_Z1_layer0 (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 Running optimization stage 2 on DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s .......
-Finished optimization stage 2 on DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s (CPU Time 0h:00m:00s, Memory Used current: 474MB peak: 515MB)
+Finished optimization stage 2 on DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s (CPU Time 0h:00m:00s, Memory Used current: 475MB peak: 515MB)
 
 For a summary of runtime per design unit, please see file:
 ==========================================================

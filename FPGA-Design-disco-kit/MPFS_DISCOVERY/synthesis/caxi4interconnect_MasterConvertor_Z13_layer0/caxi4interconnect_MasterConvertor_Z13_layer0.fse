@@ -1,27 +1,15 @@
 
-fsm_encoding {93356135651} sequential
+fsm_encoding {93356135652} sequential
 
-fsm_state_encoding {93356135651} 00 {00}
+fsm_state_encoding {93356135652} 00 {00}
 
-fsm_state_encoding {93356135651} 01 {01}
+fsm_state_encoding {93356135652} 01 {01}
 
-fsm_state_encoding {93356135651} 10 {10}
+fsm_state_encoding {93356135652} 10 {10}
 
-fsm_state_encoding {93356135651} 11 {11}
+fsm_state_encoding {93356135652} 11 {11}
 
-fsm_registers {93356135651} {local_wbus_state[1]}  {local_wbus_state[0]} 
-
-fsm_encoding {68183118346} sequential
-
-fsm_state_encoding {68183118346} IDLE {00}
-
-fsm_state_encoding {68183118346} NO_DAT {01}
-
-fsm_state_encoding {68183118346} TWO_DAT {10}
-
-fsm_state_encoding {68183118346} ONE_DAT {11}
-
-fsm_registers {68183118346} {currState[1]}  {currState[0]} 
+fsm_registers {93356135652} {local_wbus_state[1]}  {local_wbus_state[0]} 
 
 fsm_encoding {68183118347} sequential
 
@@ -59,14 +47,26 @@ fsm_state_encoding {68183118349} ONE_DAT {11}
 
 fsm_registers {68183118349} {currState[1]}  {currState[0]} 
 
-fsm_encoding {68183118349} sequential
+fsm_encoding {68183118350} sequential
 
-fsm_state_encoding {68183118349} IDLE {00}
+fsm_state_encoding {68183118350} IDLE {00}
 
-fsm_state_encoding {68183118349} NO_DAT {01}
+fsm_state_encoding {68183118350} NO_DAT {01}
 
-fsm_state_encoding {68183118349} TWO_DAT {10}
+fsm_state_encoding {68183118350} TWO_DAT {10}
 
-fsm_state_encoding {68183118349} ONE_DAT {11}
+fsm_state_encoding {68183118350} ONE_DAT {11}
 
-fsm_registers {68183118349} {currState[1]}  {currState[0]} 
+fsm_registers {68183118350} {currState[1]}  {currState[0]} 
+
+fsm_encoding {68183118350} sequential
+
+fsm_state_encoding {68183118350} IDLE {00}
+
+fsm_state_encoding {68183118350} NO_DAT {01}
+
+fsm_state_encoding {68183118350} TWO_DAT {10}
+
+fsm_state_encoding {68183118350} ONE_DAT {11}
+
+fsm_registers {68183118350} {currState[1]}  {currState[0]} 

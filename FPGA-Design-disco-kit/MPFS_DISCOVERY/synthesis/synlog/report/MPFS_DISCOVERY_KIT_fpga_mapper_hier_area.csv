@@ -1,29 +1,29 @@
 
 . Module name, SLE, CFG, ARI1, BUFFER, MACC_PA, RAM1K20, RAM64X12, GLOBAL, IO
-. MPFS_DISCOVERY_KIT, 17304, 16915, 5039, 0, 0, 232, 67, 17, 136
-.	. CAMERA_DDR, 7750, 4945, 2398, 0, 0, 59, 7, 7, 1
-.	.	. COREAXI4INTERCONNECT_C0, 1678, 968, 1027, 0, 0, 0, 6, 1, 0
-.	.	.	. COREAXI4INTERCONNECT_Z9_layer0, 1678, 968, 1027, 0, 0, 0, 6, 1, 0
-.	.	.	.	. caxi4interconnect_MasterConvertor_Z13_layer0, 1290, 712, 927, 0, 0, 0, 6, 0, 0
-.	.	.	.	.	. caxi4interconnect_MstrDataWidthConv_Z10_layer0, 976, 542, 927, 0, 0, 0, 6, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_DownConverter_64s_512s_64s_32s_4s_1s_64s_8s_0, 976, 542, 927, 0, 0, 0, 6, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_, 158, 224, 115, 0, 0, 0, 2, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_4s_1s_512s_64s_41s_0_1s_0_1, 69, 88, 70, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_Hold_Reg_Rd_41s_4s, 50, 47, 6, 0, 0, 0, 0, 0, 0
+. MPFS_DISCOVERY_KIT, 17304, 17207, 4879, 0, 0, 232, 67, 17, 130
+.	. CAMERA_DDR, 7750, 5092, 2360, 0, 0, 59, 7, 7, 1
+.	.	. COREAXI4INTERCONNECT_C0, 1678, 1071, 1000, 0, 0, 0, 6, 1, 0
+.	.	.	. COREAXI4INTERCONNECT_Z9_layer0, 1678, 1071, 1000, 0, 0, 0, 6, 1, 0
+.	.	.	.	. caxi4interconnect_MasterConvertor_Z13_layer0, 1290, 787, 932, 0, 0, 0, 6, 0, 0
+.	.	.	.	.	. caxi4interconnect_MstrDataWidthConv_Z10_layer0, 976, 617, 932, 0, 0, 0, 6, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_DownConverter_64s_512s_64s_32s_4s_1s_64s_8s_0, 976, 617, 932, 0, 0, 0, 6, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_, 158, 267, 129, 0, 0, 0, 2, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_4s_1s_512s_64s_41s_0_1s_0_1, 69, 130, 85, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_Hold_Reg_Rd_41s_4s, 50, 46, 6, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_Hold_Reg_Ctrl_7_caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_, 1, 2, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_64s_512s_32s_1s_4s_0_6s_63s_7s, 2, 2, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_Hold_Reg_Ctrl_7_caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s__0, 1, 2, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_widthConvrd_41s_1s_4s_64s_512s_1s, 15, 46, 13, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_widthConvrd_41s_1s_4s_64s_512s_1s, 15, 48, 12, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_64s_41s_41s_63s_128s_64s_6s_128s_63s_1, 22, 41, 26, 0, 0, 0, 2, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_64s_63s_128s_6s_64s_0s_caxi4interconnect_DWC_DownConv_readWidthConv_64s_64s_41s_512s_32s_, 22, 40, 26, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_RAM_BLOCK_64s_6s_41s_0s_1, 0, 1, 0, 0, 0, 0, 2, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_writeWidthConv_Z11_layer0, 818, 318, 812, 0, 0, 0, 4, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_4s_1s_512s_64s_41s_0_16s_0_1, 79, 141, 72, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_writeWidthConv_Z11_layer0, 818, 350, 803, 0, 0, 0, 4, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_CmdFifoWriteCtrl_32s_4s_1s_512s_64s_41s_0_16s_0_1, 79, 165, 64, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_Hold_Reg_Wr_41s_4s, 50, 19, 14, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_Hold_Reg_Ctrl_7_caxi4interconnect_MasterConvertor_Z13_layer0, 1, 3, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_preCalcCmdFifoWrCtrl_64s_512s_32s_1s_4s_1_6s_63s_7s, 27, 3, 8, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_Hold_Reg_Ctrl_7_caxi4interconnect_MasterConvertor_Z13_layer0_0, 1, 2, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_widthConvwr_512s_64s_1s_41s_64s_8s_4s, 616, 61, 672, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_DownConv_widthConvwr_512s_64s_1s_41s_64s_8s_4s, 616, 69, 671, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_brespCtrl_1s_4s, 2, 7, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_64s_41s_41s_63s_128s_64s_6s_128s_63s_0, 22, 47, 20, 0, 0, 0, 3, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_64s_63s_128s_6s_64s_0s_caxi4interconnect_MasterConvertor_Z13_layer0_1, 22, 46, 20, 0, 0, 0, 0, 0, 0
@@ -38,20 +38,20 @@
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_78s_0_1_3_2, 134, 70, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_7s_0_1_3_2, 2, 2, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	. caxi4interconnect_ResetSycnc_0, 2, 0, 0, 0, 0, 0, 0, 1, 0
-.	.	.	.	. caxi4interconnect_SlaveConvertor_Z17_layer0, 386, 256, 100, 0, 0, 0, 0, 0, 0
+.	.	.	.	. caxi4interconnect_SlaveConvertor_Z17_layer0, 386, 284, 68, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. caxi4interconnect_RegisterSlice_1_1_1_1_1_5s_32s_64s_0s_1s, 330, 178, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_68s_0_1_3_0, 88, 47, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_68s_0_1_3_2, 88, 47, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_73s_0_1_3_2, 4, 5, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_79s_0_1_3_2, 148, 77, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_8s_0_1_3_2, 2, 2, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. caxi4interconnect_SlvProtocolConverter_Z15_layer0, 56, 78, 100, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_5s_8s_0_0, 28, 39, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_5s_5s_255s_0s_256s_8s_0s_255s_0, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_1_1_0, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_5s_8s_0_1, 28, 39, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_5s_5s_255s_0s_256s_8s_0s_255s, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_1_1, 28, 34, 50, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. caxi4interconnect_SlvProtocolConverter_Z15_layer0, 56, 106, 68, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_5s_8s_0_0, 28, 53, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_5s_5s_255s_0s_256s_8s_0s_255s_0, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_CAMERA_DDR_0, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_5s_8s_0_1, 28, 53, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_5s_5s_255s_0s_256s_8s_0s_255s, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_CAMERA_DDR, 28, 48, 34, 0, 0, 0, 0, 0, 0
 .	.	. DDR_AXI4_ARBITER_PF_C0, 2746, 1696, 63, 0, 0, 13, 1, 0, 0
 .	.	.	. DDR_AXI4_ARBITER_PF_4s_32s_512s_1s_1s_2s_0s, 2746, 1696, 63, 0, 0, 13, 1, 0, 0
 .	.	.	.	. DDR_AXI4_ARBITER_PF_Native_4s_32s_512s_1s_1s_2s, 2746, 1696, 63, 0, 0, 13, 1, 0, 0
@@ -70,21 +70,21 @@
 .	.	.	.	.	.	. request_scheduler_1, 24, 34, 5, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. work_write_mux_write_mux_512_32_8_1_g_DATA_WIDTHg_ADDR_WIDTH, 536, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. write_demux, 0, 2, 0, 0, 0, 0, 0, 0, 0
-.	.	. DDR_Write, 1235, 1144, 664, 0, 0, 38, 0, 0, 0
-.	.	.	. Bayer_Interpolation_C2, 486, 616, 556, 0, 0, 12, 0, 0, 0
-.	.	.	.	. Bayer_Interpolation_4_8_2048_0_0, 486, 616, 556, 0, 0, 12, 0, 0, 0
-.	.	.	.	.	. Bayer_Native_4_8_2048, 486, 616, 556, 0, 0, 12, 0, 0, 0
-.	.	.	.	.	.	. Bayer_Interpolation_4k_work_bayer_interpolation_c2_rtl_0layer1, 486, 616, 556, 0, 0, 12, 0, 0, 0
-.	.	.	.	.	.	.	. BAYER_FILTER_4k_8_0, 25, 128, 102, 0, 0, 0, 0, 0, 0
+.	.	. DDR_Write, 1235, 1150, 664, 0, 0, 38, 0, 0, 0
+.	.	.	. Bayer_Interpolation_C2, 486, 610, 556, 0, 0, 12, 0, 0, 0
+.	.	.	.	. Bayer_Interpolation_4_8_2048_0_0, 486, 610, 556, 0, 0, 12, 0, 0, 0
+.	.	.	.	.	. Bayer_Native_4_8_2048, 486, 610, 556, 0, 0, 12, 0, 0, 0
+.	.	.	.	.	.	. Bayer_Interpolation_4k_work_bayer_interpolation_c2_rtl_0layer1, 486, 610, 556, 0, 0, 12, 0, 0, 0
+.	.	.	.	.	.	.	. BAYER_FILTER_4k_8_0, 25, 127, 102, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. BAYER_FILTER_4k_8_1, 24, 49, 62, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. BAYER_FILTER_4k_8_2, 24, 48, 78, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. BAYER_FILTER_4k_8_3, 24, 104, 86, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. READ_LSRAM_4k_8_16, 300, 270, 130, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. BAYER_FILTER_4k_8_3, 24, 62, 86, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. READ_LSRAM_4k_8_16, 300, 307, 130, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. WRITE_LSRAM_4k_16, 89, 3, 98, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. ramDualPort_bayer_4k_32_16_2048, 0, 6, 0, 0, 0, 4, 0, 0, 0
 .	.	.	.	.	.	.	. ramDualPort_bayer_4k_32_16_2048_0, 0, 4, 0, 0, 0, 4, 0, 0, 0
 .	.	.	.	.	.	.	. ramDualPort_bayer_4k_32_16_2048_1, 0, 4, 0, 0, 0, 4, 0, 0, 0
-.	.	.	. DDR_write_controller, 52, 15, 54, 0, 0, 0, 0, 0, 0
+.	.	.	. DDR_write_controller, 52, 27, 54, 0, 0, 0, 0, 0, 0
 .	.	.	. RGBtoYCbCr_C0, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	. RGBtoYCbCr_C0_0, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	. RGBtoYCbCr_C0_1, 0, 0, 0, 0, 0, 0, 0, 0, 0
@@ -94,41 +94,41 @@
 .	.	.	. work_register_config_register_config_1_1_G_REGISTER_WIDTH, 1, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	. work_video_fifo_video_fifo_10_512_800_1_g_VIDEO_FIFO_AWIDTHg_INPUT_VIDEO_DATA_BIT_WIDTHg_HALF_EMPTY_THRESHOLD, 88, 40, 24, 0, 0, 26, 0, 0, 0
 .	.	.	.	. ram2port_10_512, 0, 0, 0, 0, 0, 26, 0, 0, 0
-.	.	. IMX219_IF_TOP, 1989, 1056, 597, 0, 0, 6, 0, 6, 1
-.	.	.	. CAM_IOD_TIP_TOP, 1208, 537, 520, 0, 0, 0, 0, 4, 1
+.	.	. IMX219_IF_TOP, 1989, 1074, 594, 0, 0, 6, 0, 6, 1
+.	.	.	. CAM_IOD_TIP_TOP, 1208, 553, 517, 0, 0, 0, 0, 4, 1
 .	.	.	.	. CORERESET_PF_C2, 16, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. CORERESET_PF_C2_CORERESET_PF_C2_0_CORERESET_PF, 16, 0, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	. MIPI_TRAINING_LITE_C0, 268, 150, 35, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. MIPI_TRAINING_LITE_1s_0s_1s_2s_3s_4s_5s_6s_7s_1_0, 268, 150, 35, 0, 0, 0, 0, 0, 0
-.	.	.	.	. MIPI_TRAINING_LITE_C1, 267, 146, 35, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. MIPI_TRAINING_LITE_1s_0s_1s_2s_3s_4s_5s_6s_7s_1, 267, 146, 35, 0, 0, 0, 0, 0, 0
-.	.	.	.	. PF_IOD_GENERIC_RX_C0, 657, 241, 450, 0, 0, 0, 0, 4, 1
+.	.	.	.	. MIPI_TRAINING_LITE_C0, 268, 155, 35, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. MIPI_TRAINING_LITE_1s_0s_1s_2s_3s_4s_5s_6s_7s_1_0, 268, 155, 35, 0, 0, 0, 0, 0, 0
+.	.	.	.	. MIPI_TRAINING_LITE_C1, 267, 147, 35, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. MIPI_TRAINING_LITE_1s_0s_1s_2s_3s_4s_5s_6s_7s_1, 267, 147, 35, 0, 0, 0, 0, 0, 0
+.	.	.	.	. PF_IOD_GENERIC_RX_C0, 657, 251, 447, 0, 0, 0, 0, 4, 1
 .	.	.	.	.	. PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_FIFO_PF_CLK_DIV_DELAY, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. PF_IOD_GENERIC_RX_C0_PF_CLK_DIV_RXCLK_PF_CLK_DIV_DELAY, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. PF_IOD_GENERIC_RX_C0_PF_IOD_CLK_TRAINING_PF_IOD, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. PF_IOD_GENERIC_RX_C0_PF_IOD_RX_PF_IOD, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. PF_IOD_GENERIC_RX_C0_PF_LANECTRL_0_PF_LANECTRL, 2, 2, 0, 0, 0, 0, 0, 1, 0
 .	.	.	.	.	.	. PF_IOD_GENERIC_RX_C0_PF_LANECTRL_0_PF_LANECTRL_PAUSE_SYNC_3, 2, 1, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. PF_IOD_GENERIC_RX_C0_TR, 655, 239, 450, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. PF_IOD_GENERIC_RX_C0_TR_PF_IOD_GENERIC_RX_C0_TR_0_COREBCLKSCLKALIGN_Z18_layer0, 655, 239, 450, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. ICB_BCLKSCLKALIGN_Z19_layer0, 655, 239, 450, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. PF_IOD_GENERIC_RX_C0_TR, 655, 249, 447, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. PF_IOD_GENERIC_RX_C0_TR_PF_IOD_GENERIC_RX_C0_TR_0_COREBCLKSCLKALIGN_Z18_layer0, 655, 249, 447, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. ICB_BCLKSCLKALIGN_Z19_layer0, 655, 249, 447, 0, 0, 0, 0, 0, 0
 .	.	.	. CORERESET_PF_C3, 17, 1, 0, 0, 0, 0, 0, 1, 0
 .	.	.	.	. CORERESET_PF_C3_CORERESET_PF_C3_0_0_CORERESET_PF, 17, 1, 0, 0, 0, 0, 0, 1, 0
 .	.	.	. PF_CCC_C2, 0, 0, 0, 0, 0, 0, 0, 1, 0
 .	.	.	.	. PF_CCC_C2_PF_CCC_C2_0_PF_CCC, 0, 0, 0, 0, 0, 0, 0, 1, 0
-.	.	.	. mipicsi2rxdecoderPF_C1, 764, 518, 77, 0, 0, 6, 0, 0, 0
-.	.	.	.	. mipicsi2rxdecoderPF_10s_2s_4s_0s_12s_1s_0s, 764, 518, 77, 0, 0, 6, 0, 0, 0
-.	.	.	.	.	. mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s, 764, 518, 77, 0, 0, 6, 0, 0, 0
-.	.	.	.	.	.	. mipi_csi2_rx_embsync_detect_Z20_layer0, 419, 357, 32, 0, 0, 2, 0, 0, 0
-.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfifo_18446744073709551608s_8s_1_3_0, 73, 36, 0, 0, 0, 1, 0, 0, 0
+.	.	.	. mipicsi2rxdecoderPF_C1, 764, 520, 77, 0, 0, 6, 0, 0, 0
+.	.	.	.	. mipicsi2rxdecoderPF_10s_2s_4s_0s_12s_1s_0s, 764, 520, 77, 0, 0, 6, 0, 0, 0
+.	.	.	.	.	. mipicsi2rxdecoderPF_native_10s_2s_4s_0s_12s_1s, 764, 520, 77, 0, 0, 6, 0, 0, 0
+.	.	.	.	.	.	. mipi_csi2_rx_embsync_detect_Z20_layer0, 419, 358, 32, 0, 0, 2, 0, 0, 0
+.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfifo_18446744073709551608s_8s_1_3_0, 73, 37, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfiforam_8_8, 17, 0, 0, 0, 0, 1, 0, 0, 0
-.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfifo_18446744073709551608s_8s_1_3_1, 73, 274, 0, 0, 0, 1, 0, 0, 0
-.	.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfiforam_8_8_0, 17, 238, 0, 0, 0, 1, 0, 0, 0
-.	.	.	.	.	.	. mipi_csi2_rxdecoder_Z21_layer0, 345, 150, 45, 0, 0, 4, 0, 0, 0
-.	.	.	.	.	.	.	. mipi_csi2_rx_byte2pixel_conversion_Z22_layer0, 201, 101, 13, 0, 0, 4, 0, 0, 0
-.	.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfifo_18446744073709551612s_20s_1_3, 113, 63, 6, 0, 0, 4, 0, 0, 0
+.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfifo_18446744073709551608s_8s_1_3_1, 73, 278, 0, 0, 0, 1, 0, 0, 0
+.	.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfiforam_8_8_0, 17, 241, 0, 0, 0, 1, 0, 0, 0
+.	.	.	.	.	.	. mipi_csi2_rxdecoder_Z21_layer0, 345, 151, 45, 0, 0, 4, 0, 0, 0
+.	.	.	.	.	.	.	. mipi_csi2_rx_byte2pixel_conversion_Z22_layer0, 201, 102, 13, 0, 0, 4, 0, 0, 0
+.	.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfifo_18446744073709551612s_20s_1_3, 113, 64, 6, 0, 0, 4, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. mipi_csi2_rx_cdcfiforam_12_20, 29, 0, 0, 0, 0, 4, 0, 0, 0
-.	.	. line_smoother, 102, 81, 47, 0, 0, 2, 0, 0, 0
+.	.	. line_smoother, 102, 100, 37, 0, 0, 2, 0, 0, 0
 .	. CLOCKS_AND_RESETS, 51, 1, 0, 0, 0, 0, 0, 8, 0
 .	.	. CORERESET_0, 17, 0, 0, 0, 0, 0, 0, 1, 0
 .	.	.	. CORERESET_CORERESET_0_CORERESET_PF_3, 17, 0, 0, 0, 0, 0, 0, 1, 0
@@ -140,20 +140,20 @@
 .	.	.	. INIT_MONITOR_INIT_MONITOR_0_PFSOC_INIT_MONITOR, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	. PF_CCC_C0, 0, 0, 0, 0, 0, 0, 0, 4, 0
 .	.	.	. PF_CCC_C0_PF_CCC_C0_0_PF_CCC, 0, 0, 0, 0, 0, 0, 0, 4, 0
-.	. FIC_0_PERIPHERALS, 8392, 9978, 2212, 0, 0, 169, 60, 2, 0
-.	.	. DMA_CONTROLLER, 1985, 2654, 643, 0, 0, 7, 21, 0, 0
-.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0, 1985, 2654, 643, 0, 0, 7, 21, 0, 0
-.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0, 516, 702, 379, 0, 0, 0, 0, 0, 0
-.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4LiteTARGETCtrl, 92, 93, 0, 0, 0, 0, 0, 0, 0
+.	. FIC_0_PERIPHERALS, 8392, 10126, 2116, 0, 0, 169, 60, 2, 0
+.	.	. DMA_CONTROLLER, 1985, 2710, 623, 0, 0, 7, 21, 0, 0
+.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0, 1985, 2710, 623, 0, 0, 7, 21, 0, 0
+.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4INITIATORDMACtrl_Z33_layer0, 516, 722, 361, 0, 0, 0, 0, 0, 0
+.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_AXI4LiteTARGETCtrl, 92, 91, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_Cache_4s_256s_27s_0s_1024s_3s_11s_8s, 24, 51, 46, 0, 0, 2, 0, 0, 0
 .	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_ram_cache_32s_8s, 0, 0, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_cache, 0, 0, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_ram_cache_32s_8s_0, 0, 0, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_cache_0, 0, 0, 0, 0, 0, 1, 0, 0, 0
-.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle, 1000, 1346, 204, 0, 0, 0, 16, 0, 0
-.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAArbiter_Z26_layer0, 23, 268, 10, 0, 0, 0, 16, 0, 0
+.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAControlle, 1000, 1381, 202, 0, 0, 0, 16, 0, 0
+.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAArbiter_Z26_layer0, 23, 271, 10, 0, 0, 0, 16, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_fixedPriorityArbiter_4s_2s_1s_0s_1s, 5, 5, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intExtDscrptrCache_4s_2s_24s_134s_167s_27s_0s, 8, 214, 2, 0, 0, 0, 16, 0, 0
+.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intExtDscrptrCache_4s_2s_24s_134s_167s_27s_0s, 8, 208, 2, 0, 0, 0, 16, 0, 0
 .	.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_ram_dscCacheM_88s_2s, 0, 0, 0, 0, 0, 0, 8, 0, 0
 .	.	.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_dscCacheM, 0, 0, 0, 0, 0, 0, 8, 0, 0
 .	.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_ram_dscCacheNM_64s_2s, 0, 0, 0, 0, 0, 0, 6, 0, 0
@@ -163,18 +163,18 @@
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiter_4s, 4, 13, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMAStartCtrl_4s_2s, 13, 29, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiterWAck_4s_1_2, 9, 21, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMATranCtrl_Z30_layer0, 737, 659, 161, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intErrorCtrl_Z27_layer0, 97, 276, 60, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_rdTranCtrl_Z28_layer0, 102, 76, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_rdTranQueue_4s_2s_1s_24s, 201, 65, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1, 95, 44, 101, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_DMATranCtrl_Z30_layer0, 737, 686, 159, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intErrorCtrl_Z27_layer0, 97, 297, 58, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_rdTranCtrl_Z28_layer0, 102, 73, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_rdTranQueue_4s_2s_1s_24s, 201, 79, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_transAck_2s_24s_11s_0s_1_2_4_1, 95, 45, 101, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranCtrl_Z29_layer0, 53, 58, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranQueue_4s_2s_1s_24s, 138, 60, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_dscrptrSrcMux_Z24_layer0, 48, 111, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_wrTranQueue_4s_2s_1s_24s, 138, 53, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_dscrptrSrcMux_Z24_layer0, 48, 115, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_roundRobinArbiterWAck_3s_1_2, 7, 13, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_extDscrptrFetchFSM_Z25_layer0, 178, 235, 33, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_extDscrptrFetchFSM_Z25_layer0, 178, 236, 33, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_intStatusMux_2s_1_2, 1, 44, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_bufferDescriptors_Z23_layer0, 287, 413, 14, 0, 0, 5, 0, 0, 0
+.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_bufferDescriptors_Z23_layer0, 287, 416, 14, 0, 0, 5, 0, 0, 0
 .	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_RAM_1K20_wrapper_27s_2s_1_0s, 0, 0, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_ram_bd_32s_9s, 0, 0, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_bd, 0, 0, 0, 0, 0, 1, 0, 0, 0
@@ -197,19 +197,19 @@
 .	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_ram_fifo_0_50s_2s, 0, 1, 0, 0, 0, 0, 5, 0, 0
 .	.	.	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_SRAM_fifo_0, 0, 1, 0, 0, 0, 0, 5, 0, 0
 .	.	.	.	.	. DMA_CONTROLLER_DMA_CONTROLLER_0_CoreAXI4DMAController_interrupt_x_ctrl_1s_0s_27s_0s_0_1, 55, 29, 0, 0, 0, 0, 0, 0, 0
-.	.	. DMA_INITIATOR, 1418, 1070, 143, 0, 0, 0, 16, 1, 0
-.	.	.	. COREAXI4INTERCONNECT_Z36_layer0, 1418, 1070, 143, 0, 0, 0, 16, 1, 0
-.	.	.	.	. caxi4interconnect_MasterConvertor_Z41_layer0, 898, 746, 43, 0, 0, 0, 16, 0, 0
-.	.	.	.	.	. caxi4interconnect_MstrDataWidthConv_Z37_layer0, 436, 500, 43, 0, 0, 0, 16, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_UpConverter_Z39_layer0, 436, 500, 43, 0, 0, 0, 16, 0, 0
+.	.	. DMA_INITIATOR, 1418, 1102, 110, 0, 0, 0, 16, 1, 0
+.	.	.	. COREAXI4INTERCONNECT_Z36_layer0, 1418, 1102, 110, 0, 0, 0, 16, 1, 0
+.	.	.	.	. caxi4interconnect_MasterConvertor_Z41_layer0, 898, 750, 42, 0, 0, 0, 16, 0, 0
+.	.	.	.	.	. caxi4interconnect_MstrDataWidthConv_Z37_layer0, 436, 504, 42, 0, 0, 0, 16, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_UpConverter_Z39_layer0, 436, 504, 42, 0, 0, 0, 16, 0, 0
 .	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_AChannel_32s_8s_1s_32s_64s_30s_1s_0_0_1_0, 60, 30, 8, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_AChannel_32s_8s_1s_32s_64s_30s_1s_0_0_1_1, 52, 30, 8, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_BChannel_8s_1s_4s_0_1s, 14, 32, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_brespCtrl_1s_8s, 4, 12, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_4s_9s_9s_3s_0s_4s_2s_0s_3s, 10, 20, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_4s_3s_0s_2s_4s_0s_1, 10, 20, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s, 99, 143, 15, 0, 0, 0, 8, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_RChan_Ctrl_64s_32s_8s, 24, 40, 15, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_RChannel_8s_1s_16s_4s_64s_32s_0_1s, 99, 142, 15, 0, 0, 0, 8, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_RChan_Ctrl_64s_32s_8s, 24, 39, 15, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_preCalcRChan_Ctrl_64s_32s_1s_8s, 16, 8, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_Hold_Reg_Ctrl_6, 1, 2, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_4s_33s_33s_3s_1s_4s_2s_1s_3s, 10, 21, 0, 0, 0, 0, 2, 0, 0
@@ -218,11 +218,11 @@
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_downsizing_16s_64s_32s_3s_15s_1s_16s_4s_1s_15s, 49, 73, 0, 0, 0, 0, 6, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_16s_15s_1s_4s_16s_0s, 16, 41, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_RAM_BLOCK_16s_4s_67s_0s, 0, 0, 0, 0, 0, 0, 6, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_WChannel_Z38_layer0, 113, 250, 12, 0, 0, 0, 8, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_WChannel_Z38_layer0, 113, 255, 11, 0, 0, 0, 8, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_WChan_Hold_Reg_32s_1s_64s_8s, 8, 2, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_Hold_Reg_Ctrl_COREAXI4INTERCONNECT_Z36_layer0_0, 1, 2, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_WChan_ReadDataFifoCtrl_3s_2s_0_1, 22, 35, 12, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_Wchan_WriteDataFifoCtrl_32s_1s_64s_8s_4s_2s_8s_3s, 46, 53, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_WChan_ReadDataFifoCtrl_3s_2s_0_1, 22, 42, 11, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_DWC_UpConv_Wchan_WriteDataFifoCtrl_32s_1s_64s_8s_4s_2s_8s_3s, 46, 51, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_4s_25s_25s_3s_0s_4s_2s_0s_3s, 10, 21, 0, 0, 0, 0, 1, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_4s_3s_0s_2s_4s_0s_0, 10, 20, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_RAM_BLOCK_4s_2s_25s_0s, 0, 1, 0, 0, 0, 0, 1, 0, 0
@@ -244,35 +244,35 @@
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_76s_0_1_3_0, 132, 69, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_82s_0_1_3_2_COREAXI4INTERCONNECT_Z36_layer0, 148, 77, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	. caxi4interconnect_ResetSycnc_COREAXI4INTERCONNECT_Z36_layer0, 2, 0, 0, 0, 0, 0, 0, 1, 0
-.	.	.	.	. caxi4interconnect_SlaveConvertor_Z45_layer0, 518, 324, 100, 0, 0, 0, 0, 0, 0
+.	.	.	.	. caxi4interconnect_SlaveConvertor_Z45_layer0, 518, 352, 68, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_0, 462, 246, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_12s_0_1_3_0, 6, 6, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_72s_0_1_3_0, 88, 47, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_72s_0_1_3_3, 88, 47, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_77s_0_1_3_0, 132, 69, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_83s_0_1_3_4_COREAXI4INTERCONNECT_Z36_layer0, 148, 77, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. caxi4interconnect_SlvProtocolConverter_Z43_layer0, 56, 78, 100, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_0, 28, 39, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_3_0, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z36_layer0_0, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_1, 28, 39, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_3, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z36_layer0, 28, 34, 50, 0, 0, 0, 0, 0, 0
-.	.	. FIC0_INITIATOR, 4445, 5466, 1242, 0, 0, 4, 23, 1, 0
-.	.	.	. COREAXI4INTERCONNECT_Z63_layer0, 4445, 5466, 1242, 0, 0, 4, 23, 1, 0
-.	.	.	.	. caxi4interconnect_Axi4CrossBar_Z46_layer0, 432, 731, 123, 0, 0, 0, 1, 0, 0
-.	.	.	.	.	. caxi4interconnect_AddressController_Z48_layer0, 128, 172, 4, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_MasterControl_Z53_layer0, 68, 160, 4, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. caxi4interconnect_SlvProtocolConverter_Z43_layer0, 56, 106, 68, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_0, 28, 53, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_3_0, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z36_layer0_0, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_1, 28, 53, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_3, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z36_layer0, 28, 48, 34, 0, 0, 0, 0, 0, 0
+.	.	. FIC0_INITIATOR, 4445, 5497, 1208, 0, 0, 4, 23, 1, 0
+.	.	.	. COREAXI4INTERCONNECT_Z63_layer0, 4445, 5497, 1208, 0, 0, 4, 23, 1, 0
+.	.	.	.	. caxi4interconnect_Axi4CrossBar_Z46_layer0, 432, 734, 121, 0, 0, 0, 1, 0, 0
+.	.	.	.	.	. caxi4interconnect_AddressController_Z48_layer0, 128, 169, 4, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_MasterControl_Z53_layer0, 68, 157, 4, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	. caxi4interconnect_DependenceChecker_Z49_layer0, 0, 29, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_MasterAddressDecoder_2s_3s_1s_32s_32s_0s_1_1610612736_1610616831_7_51_layer0, 0, 1, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s, 68, 131, 4, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_0_15s_1s, 68, 128, 4, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_BitScan0_4s, 0, 9, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_TargetMuxController_Z47_layer0_0, 60, 12, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. caxi4interconnect_AddressController_Z56_layer0, 128, 174, 6, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_MasterControl_Z57_layer0, 68, 160, 4, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_DependenceChecker_Z49_layer0_0, 0, 26, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. caxi4interconnect_AddressController_Z56_layer0, 128, 180, 4, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_MasterControl_Z57_layer0, 68, 166, 2, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_DependenceChecker_Z49_layer0_0, 0, 28, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_MasterAddressDecoder_2s_3s_1s_32s_32s_0s_1_1610612736_1610616831_51_layer0_0, 0, 1, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s, 68, 134, 4, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_TransactionController_2s_9s_4s_2s_8s_4s_1_15s_1s, 68, 138, 2, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_BitScan0_4s_0, 0, 9, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_TargetMuxController_Z47_layer0_1, 60, 14, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. caxi4interconnect_DERR_Slave_Z62_layer0, 44, 23, 17, 0, 0, 0, 0, 0, 0
@@ -341,21 +341,21 @@
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_8s_17s_0s_256s, 0, 0, 0, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_FifoDualPort_0_2s_9s_37s_1, 31, 23, 29, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_DualPort_RAM_SyncWr_SyncRd_9s_37s_0s_512s, 0, 0, 0, 0, 0, 1, 0, 0, 0
-.	.	.	.	. caxi4interconnect_SlaveConvertor_Z76_layer0, 494, 332, 132, 0, 0, 0, 8, 0, 0
+.	.	.	.	. caxi4interconnect_SlaveConvertor_Z76_layer0, 494, 360, 100, 0, 0, 0, 8, 0, 0
 .	.	.	.	.	. caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_1, 438, 234, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_12s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0, 18, 12, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_72s_0_1_3_5, 68, 37, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_72s_0_1_3_6, 56, 31, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_77s_0_1_3_2_COREAXI4INTERCONNECT_Z63_layer0, 148, 77, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. caxi4interconnect_RegSliceFull_83s_0_1_3_4_COREAXI4INTERCONNECT_Z63_layer0, 148, 77, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. caxi4interconnect_SlvProtocolConverter_Z75_layer0, 56, 98, 132, 0, 0, 0, 8, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_2, 28, 49, 66, 0, 0, 0, 4, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_COREAXI4INTERCONNECT_Z63_layer0_0, 28, 43, 66, 0, 0, 0, 4, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z63_layer0_0, 28, 35, 50, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. caxi4interconnect_SlvProtocolConverter_Z75_layer0, 56, 126, 100, 0, 0, 0, 8, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_2, 28, 63, 50, 0, 0, 0, 4, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_COREAXI4INTERCONNECT_Z63_layer0_0, 28, 57, 50, 0, 0, 0, 4, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z63_layer0_0, 28, 49, 34, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_RAM_BLOCK_256s_8s_9s_0s_0, 0, 8, 16, 0, 0, 0, 4, 0, 0
-.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_3, 28, 49, 66, 0, 0, 0, 4, 0, 0
-.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_COREAXI4INTERCONNECT_Z63_layer0, 28, 43, 66, 0, 0, 0, 4, 0, 0
-.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z63_layer0, 28, 35, 50, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	.	. caxi4interconnect_SlvAxi4ProtConvAXI4ID_1_9s_8s_0_3, 28, 63, 50, 0, 0, 0, 4, 0, 0
+.	.	.	.	.	.	.	. caxi4interconnect_FIFO_256s_9s_9s_255s_0s_256s_8s_0s_255s_COREAXI4INTERCONNECT_Z63_layer0, 28, 57, 50, 0, 0, 0, 4, 0, 0
+.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_256s_255s_0s_8s_256s_0s_COREAXI4INTERCONNECT_Z63_layer0, 28, 49, 34, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	. caxi4interconnect_RAM_BLOCK_256s_8s_9s_0s, 0, 8, 16, 0, 0, 0, 4, 0, 0
 .	.	.	.	. caxi4interconnect_SlaveConvertor_Z80_layer0, 1418, 1916, 386, 0, 0, 0, 7, 0, 0
 .	.	.	.	.	. caxi4interconnect_RegisterSlice_1_1_1_1_9s_32s_64s_0s_1s_2, 476, 252, 0, 0, 0, 0, 0, 0, 0
@@ -390,25 +390,25 @@
 .	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_16s_46s_46s_15s_128s_16s_4s_128s_15s_0_caxi4interconnect_SlaveConvertor_Z80_layer0, 16, 40, 0, 0, 0, 0, 3, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_FIFO_CTRL_16s_15s_128s_4s_16s_0s_caxi4interconnect_SlaveConvertor_Z80_layer0, 16, 40, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	.	.	.	. caxi4interconnect_RAM_BLOCK_16s_4s_46s_0s_0_caxi4interconnect_SlaveConvertor_Z80_layer0, 0, 0, 0, 0, 0, 0, 3, 0, 0
-.	.	. MSS_LSRAM, 246, 256, 71, 0, 0, 8, 0, 0, 0
-.	.	.	. MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0, 246, 252, 71, 0, 0, 0, 0, 0, 0
-.	.	.	.	. MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0, 236, 252, 71, 0, 0, 0, 0, 0, 0
+.	.	. MSS_LSRAM, 246, 268, 62, 0, 0, 8, 0, 0, 0
+.	.	.	. MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0, 246, 264, 62, 0, 0, 0, 0, 0, 0
+.	.	.	.	. MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z82_layer0, 236, 264, 62, 0, 0, 0, 0, 0, 0
 .	.	.	.	. MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_64s_32s_1s_1s_1s_2048s_1s_8s_0s, 10, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	. MSS_LSRAM_PF_TPSRAM_AHB_AXI_0_PF_TPSRAM, 0, 4, 0, 0, 0, 8, 0, 0, 0
-.	.	. PF_SRAM_AHBL_AXI_C0, 201, 266, 70, 0, 0, 150, 0, 0, 0
-.	.	.	. PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0, 201, 194, 70, 0, 0, 0, 0, 0, 0
-.	.	.	.	. PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z84_layer0, 191, 194, 70, 0, 0, 0, 0, 0, 0
+.	.	. PF_SRAM_AHBL_AXI_C0, 201, 270, 70, 0, 0, 150, 0, 0, 0
+.	.	.	. PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0, 201, 198, 70, 0, 0, 0, 0, 0, 0
+.	.	.	.	. PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL_Z84_layer0, 191, 198, 70, 0, 0, 0, 0, 0, 0
 .	.	.	.	. PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_SLVIF_32s_32s_1s_1s_1s_76800s_1s_8s_0s, 10, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	. PF_SRAM_AHBL_AXI_C0_PF_DPSRAM_AHB_AXI_0_PF_DPSRAM, 0, 72, 0, 0, 0, 150, 0, 0, 0
-.	.	. lcd_controller_top, 97, 266, 43, 0, 0, 0, 0, 0, 0
-.	. FIC_3_PERIPHERALS, 1111, 1982, 429, 0, 0, 4, 0, 0, 2
+.	.	. lcd_controller_top, 97, 279, 43, 0, 0, 0, 0, 0, 0
+.	. FIC_3_PERIPHERALS, 1111, 1979, 403, 0, 0, 4, 0, 0, 2
 .	.	. CORE_I2C_C0_0_WRAPPER, 102, 375, 10, 0, 0, 0, 0, 0, 2
 .	.	.	. COREI2C_C0, 102, 375, 10, 0, 0, 0, 0, 0, 0
 .	.	.	.	. COREI2C_C0_COREI2C_C0_0_COREI2C_Z85_layer0, 102, 375, 10, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. COREI2C_COREI2CREAL_Z86_layer0, 94, 372, 10, 0, 0, 0, 0, 0, 0
-.	.	. CoreUARTapb_C0, 195, 176, 78, 0, 0, 2, 0, 0, 0
-.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0, 195, 176, 78, 0, 0, 2, 0, 0, 0
-.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s, 171, 141, 70, 0, 0, 2, 0, 0, 0
+.	.	.	.	.	. COREI2C_COREI2CREAL_Z86_layer0, 94, 374, 10, 0, 0, 0, 0, 0, 0
+.	.	. CoreUARTapb_C0, 195, 173, 76, 0, 0, 2, 0, 0, 0
+.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_CoreUARTapb_Z88_layer0, 195, 173, 76, 0, 0, 2, 0, 0, 0
+.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_COREUART_1s_1s_0s_27s_0s_0s, 171, 143, 70, 0, 0, 2, 0, 0, 0
 .	.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_Clock_gen_0s_0s, 19, 10, 14, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_Rx_async_0s_1s_0s_1s_2s_3s, 39, 64, 0, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_Tx_async_0s_1s_0s_1s_2s_3s_4s_5s_6s, 23, 24, 5, 0, 0, 0, 0, 0, 0
@@ -418,16 +418,16 @@
 .	.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_256x8_0s_0s_0, 33, 6, 26, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_fifo_ctrl_256_0s_256s_8s_8s_0, 33, 6, 26, 0, 0, 1, 0, 0, 0
 .	.	.	.	.	.	.	. CoreUARTapb_C0_CoreUARTapb_C0_0_ram256x8_g5_0, 0, 0, 0, 0, 0, 1, 0, 0, 0
-.	.	. FIC_3_ADDRESS_GENERATION, 0, 145, 4, 0, 0, 0, 0, 0, 0
-.	.	.	. APB_ARBITER_28s, 0, 124, 4, 0, 0, 0, 0, 0, 0
-.	.	.	. FIC_3_0x4000_0xxx, 0, 14, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	. CoreAPB3_Z90_layer0, 0, 14, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. COREAPB3_MUXPTOB3_1, 0, 7, 0, 0, 0, 0, 0, 0, 0
-.	.	.	. FIC_3_0x4xxx_xxxx, 0, 5, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	. CoreAPB3_Z89_layer0, 0, 5, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. COREAPB3_MUXPTOB3_0, 0, 1, 0, 0, 0, 0, 0, 0, 0
-.	.	. GPIO, 34, 54, 0, 0, 0, 0, 0, 0, 0
-.	.	.	. GPIO_GPIO_0_CoreGPIO_Z87_layer0, 34, 54, 0, 0, 0, 0, 0, 0, 0
+.	.	. FIC_3_ADDRESS_GENERATION, 0, 186, 0, 0, 0, 0, 0, 0, 0
+.	.	.	. APB_ARBITER_28s, 0, 40, 0, 0, 0, 0, 0, 0, 0
+.	.	.	. FIC_3_0x4000_0xxx, 0, 74, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	. CoreAPB3_Z90_layer0, 0, 74, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. COREAPB3_MUXPTOB3_1, 0, 65, 0, 0, 0, 0, 0, 0, 0
+.	.	.	. FIC_3_0x4xxx_xxxx, 0, 44, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	. CoreAPB3_Z89_layer0, 0, 44, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. COREAPB3_MUXPTOB3_0, 0, 39, 0, 0, 0, 0, 0, 0, 0
+.	.	. GPIO, 34, 42, 0, 0, 0, 0, 0, 0, 0
+.	.	.	. GPIO_GPIO_0_CoreGPIO_Z87_layer0, 34, 42, 0, 0, 0, 0, 0, 0, 0
 .	.	. MIV_IHC_C0, 307, 906, 7, 0, 0, 2, 0, 0, 0
 .	.	.	. MIV_IHC_C0_MIV_IHC_C0_0_MIV_IHC_Z104_layer0, 307, 906, 7, 0, 0, 2, 0, 0, 0
 .	.	.	.	. miv_ihc_core_Z93_layer0, 307, 902, 7, 0, 0, 2, 0, 0, 0
@@ -452,19 +452,19 @@
 .	.	.	.	.	. miv_ihc_ram_singleport_addreg_128s_7s_32s, 0, 0, 0, 0, 0, 2, 0, 0, 0
 .	.	. RECONFIGURATION_INTERFACE, 0, 0, 0, 0, 0, 0, 0, 0, 0
 .	.	.	. RECONFIGURATION_INTERFACE_RECONFIGURATION_INTERFACE_0_PF_DRI, 0, 0, 0, 0, 0, 0, 0, 0, 0
-.	.	. SPI_FOR_7_SEG, 214, 297, 44, 0, 0, 0, 0, 0, 0
-.	.	.	. CORESPI_Z108_layer0, 214, 297, 44, 0, 0, 0, 0, 0, 0
-.	.	.	.	. spi_32s_16s_1s_3s_0_0_0_0s, 214, 297, 44, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. spi_chanctrl_Z107_layer0, 133, 168, 18, 0, 0, 0, 0, 0, 0
+.	.	. SPI_FOR_7_SEG, 214, 272, 30, 0, 0, 0, 0, 0, 0
+.	.	.	. CORESPI_Z108_layer0, 214, 272, 30, 0, 0, 0, 0, 0, 0
+.	.	.	.	. spi_32s_16s_1s_3s_0_0_0_0s, 214, 272, 30, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. spi_chanctrl_Z107_layer0, 133, 147, 18, 0, 0, 0, 0, 0, 0
 .	.	.	.	.	.	. spi_clockmux, 0, 1, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. spi_control_16s, 0, 7, 0, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. spi_fifo_16s_1s_0_0, 11, 23, 13, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. spi_fifo_16s_1s_0_1, 27, 23, 13, 0, 0, 0, 0, 0, 0
-.	.	.	.	.	. spi_rf_32s_3s_0, 43, 74, 0, 0, 0, 0, 0, 0, 0
-.	.	. corepwm_C0, 259, 29, 286, 0, 0, 0, 0, 0, 0
-.	.	.	. corepwm_Z105_layer0, 259, 29, 286, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. spi_control_16s, 0, 2, 0, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. spi_fifo_16s_1s_0_0, 11, 36, 6, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. spi_fifo_16s_1s_0_1, 27, 10, 6, 0, 0, 0, 0, 0, 0
+.	.	.	.	.	. spi_rf_32s_3s_0, 43, 75, 0, 0, 0, 0, 0, 0, 0
+.	.	. corepwm_C0, 259, 25, 280, 0, 0, 0, 0, 0, 0
+.	.	.	. corepwm_Z105_layer0, 259, 25, 280, 0, 0, 0, 0, 0, 0
 .	.	.	.	. corepwm_pwm_gen_1s_32s_0_0s, 1, 5, 48, 0, 0, 0, 0, 0, 0
-.	.	.	.	. corepwm_reg_if_Z106_layer0, 194, 18, 92, 0, 0, 0, 0, 0, 0
+.	.	.	.	. corepwm_reg_if_Z106_layer0, 194, 18, 86, 0, 0, 0, 0, 0, 0
 .	.	.	.	. corepwm_timebase_32s_0s, 64, 2, 146, 0, 0, 0, 0, 0, 0
 .	. MSS_WRAPPER, 0, 9, 0, 0, 0, 0, 0, 0, 80
 .	.	. MPFS_DISCOVERY_KIT_MSS, 0, 9, 0, 0, 0, 0, 0, 0, 71

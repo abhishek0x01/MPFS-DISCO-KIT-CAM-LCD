@@ -1,6 +1,6 @@
 Compile Report
 Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
-Date: Tue Dec 29 16:29:36 2026
+Date: Wed Dec 30 12:27:06 2026
 
 Device Selection
 +------------------------+--------------+
@@ -29,10 +29,10 @@ Resource Usage
 +-----------------------------+-------+-------+------------+
 | Type                        | Used  | Total | Percentage |
 +-----------------------------+-------+-------+------------+
-| 4LUT                        | 33976 | 93516 | 36.33      |
+| 4LUT                        | 34106 | 93516 | 36.47      |
 | DFF                         | 27464 | 93516 | 29.37      |
-| User I/O                    | 70    | 80    | 87.50      |
-| -- Single-ended I/O         | 64    | 80    | 80.00      |
+| User I/O                    | 64    | 80    | 80.00      |
+| -- Single-ended I/O         | 58    | 80    | 72.50      |
 | -- Differential I/O Pairs   | 3     | 40    | 7.50       |
 | -- I/Os using I/O Registers | 0     | 80    | 0.00       |
 | I/O Register Flip-Flops     | 0     | 240   | 0.00       |
@@ -60,28 +60,28 @@ Detailed Logic Resource Usage
 +-----------------------+-------+-------+
 | Type                  | 4LUT  | DFF   |
 +-----------------------+-------+-------+
-| Fabric Logic          | 23956 | 17444 |
+| Fabric Logic          | 24086 | 17444 |
 | uSRAM Interface Logic | 804   | 804   |
 | LSRAM Interface Logic | 8352  | 8352  |
 | Math Interface Logic  | 864   | 864   |
-| Total Used            | 33976 | 27464 |
+| Total Used            | 34106 | 27464 |
 +-----------------------+-------+-------+
 
 Detailed Carry Chains Resource Usage
 +--------+------+
 | Length | Used |
-| 2      | 3    |
+| 2      | 2    |
 | 3      | 4    |
-| 5      | 2    |
-| 6      | 20   |
-| 7      | 23   |
-| 8      | 55   |
-| 9      | 87   |
+| 5      | 1    |
+| 6      | 22   |
+| 7      | 19   |
+| 8      | 42   |
+| 9      | 83   |
 | 10     | 20   |
-| 11     | 20   |
+| 11     | 19   |
 | 12     | 6    |
 | 13     | 15   |
-| 14     | 18   |
+| 14     | 20   |
 | 16     | 7    |
 | 17     | 17   |
 | 18     | 1    |
@@ -92,18 +92,18 @@ Detailed Carry Chains Resource Usage
 | 29     | 2    |
 | 32     | 3    |
 | 33     | 6    |
-| Total  | 338  |
+| Total  | 318  |
 +--------+------+
 
 Detailed 4LUT Groups Resource Usage
 +--------+------+
 | Length | Used |
-| 2      | 196  |
+| 2      | 188  |
 | 5      | 3    |
 | 10     | 64   |
 | 22     | 2    |
 | 46     | 8    |
-| Total  | 273  |
+| Total  | 265  |
 +--------+------+
 
 Detailed Math Chains Resource Usage
@@ -119,7 +119,7 @@ I/O Function
 | Type                          | w/o register | w/ register | w/ DDR register |
 +-------------------------------+--------------+-------------+-----------------+
 | Input I/O                     | 15           | 0           | 0               |
-| Output I/O                    | 38           | 0           | 0               |
+| Output I/O                    | 32           | 0           | 0               |
 | Bidirectional I/O             | 11           | 0           | 0               |
 | Differential Input I/O Pairs  | 3            | 0           | 0               |
 | Differential Output I/O Pairs | 0            | 0           | 0               |
@@ -138,13 +138,13 @@ Nets assigned to chip global resources
 | 4351   | INT_NET | Net   : FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/sysReset_arst                                |
 |        |         | Driver: FIC_0_PERIPHERALS_0/FIC0_INITIATOR_inst_0/FIC0_INITIATOR_0/arst_aclk_sync/sysReset_RNI0DTR/U0_RGB1      |
 |        |         | Source: NETLIST                                                                                                 |
-| 2872   | INT_NET | Net   : dff_arst_1                                                                                              |
+| 2870   | INT_NET | Net   : dff_arst_1                                                                                              |
 |        |         | Driver: CLOCKS_AND_RESETS_0/RESET_FIC_2_CLK/CORERESET_0/dff_15_rep_RNIRBBN7[0]/U0_RGB1                          |
 |        |         | Source: NETLIST                                                                                                 |
-| 2762   | INT_NET | Net   : dff_arst_0                                                                                              |
+| 2758   | INT_NET | Net   : dff_arst_0                                                                                              |
 |        |         | Driver: CLOCKS_AND_RESETS_0/RESET_FIC_0_CLK/CORERESET_0/dff_15_rep_RNIPF347[0]/U0_RGB1                          |
 |        |         | Source: NETLIST                                                                                                 |
-| 1976   | INT_NET | Net   : CAMERA_DDR_1/dff_arst                                                                                   |
+| 1923   | INT_NET | Net   : CAMERA_DDR_1/dff_arst                                                                                   |
 |        |         | Driver: CAMERA_DDR_1/IMX219_IF_TOP_0/CORERESET_PF_C3_0/CORERESET_PF_C3_0_0/dff_15_rep_RNIV6T47[0]/U0_RGB1       |
 |        |         | Source: NETLIST                                                                                                 |
 | 1895   | INT_NET | Net   : CAMERA_DDR_1/IMX219_IF_TOP_0/CAMERA_CLK                                                                 |

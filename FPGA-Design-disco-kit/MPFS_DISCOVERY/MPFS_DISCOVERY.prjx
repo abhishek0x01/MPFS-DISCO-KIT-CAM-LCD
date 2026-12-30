@@ -1602,13 +1602,13 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\CAMERA_DDR\CAMERA_DDR.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798541160"
-SIZE="17996"
+TIME="1798611869"
+SIZE="17520"
 ENDFILE
 VALUE "<project>\component\work\CAMERA_DDR\CAMERA_DDR.v,hdl"
 STATE="utd"
-TIME="1798541159"
-SIZE="34086"
+TIME="1798611868"
+SIZE="33284"
 PARENT="<project>\component\work\CAMERA_DDR\CAMERA_DDR.cxf"
 IS_READONLY="TRUE"
 ENDFILE
@@ -2683,13 +2683,13 @@ IS_READONLY="TRUE"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.cxf,actgen_cxf"
 STATE="utd"
-TIME="1798522058"
-SIZE="20474"
+TIME="1798611884"
+SIZE="19453"
 ENDFILE
 VALUE "<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.v,hdl"
 STATE="utd"
-TIME="1798522057"
-SIZE="92521"
+TIME="1798611883"
+SIZE="85579"
 PARENT="<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.cxf"
 IS_READONLY="TRUE"
 ENDFILE
@@ -3132,8 +3132,8 @@ SIZE="102"
 ENDFILE
 VALUE "<project>\constraint\io\MPFS_CAMERA.pdc,io_pdc"
 STATE="utd"
-TIME="1798517681"
-SIZE="3599"
+TIME="1798606757"
+SIZE="2355"
 IS_TARGET="TRUE"
 ENDFILE
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_7_SEG.pdc,io_pdc"
@@ -3183,7 +3183,7 @@ SIZE="2714"
 ENDFILE
 VALUE "<project>\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc,sdc"
 STATE="utd"
-TIME="1798436655"
+TIME="1798612378"
 SIZE="38614"
 ENDFILE
 VALUE "<project>\hdl\apb_arbiter.v,hdl"
@@ -3225,11 +3225,6 @@ VALUE "<project>\hdl\line_smoother.v,hdl"
 STATE="utd"
 TIME="1798541151"
 SIZE="8074"
-ENDFILE
-VALUE "<project>\hdl\line_smoother.vhd,hdl"
-STATE="utd"
-TIME="1798521413"
-SIZE="6463"
 ENDFILE
 VALUE "<project>\hdl\ram2port.vhd,hdl"
 STATE="utd"
@@ -3362,22 +3357,22 @@ PARENT="<project>\component\Actel\DirectCore\CORESPI\5.2.104\CORESPI.cxf"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT.so,so"
 STATE="utd"
-TIME="1798443940"
+TIME="1798541896"
 SIZE="268"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT.vm,syn_vm"
-STATE="utd"
-TIME="1798541891"
-SIZE="13744815"
+STATE="ood"
+TIME="1798610059"
+SIZE="13744501"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT_syn.prj,prj"
 STATE="utd"
-TIME="1798443941"
-SIZE="44983"
+TIME="1798541897"
+SIZE="45082"
 ENDFILE
 VALUE "<project>\synthesis\MPFS_DISCOVERY_KIT_vm.sdc,syn_sdc"
 STATE="utd"
-TIME="1798443936"
+TIME="1798541892"
 SIZE="4525"
 ENDFILE
 ENDLIST
@@ -3537,6 +3532,12 @@ ENDLIST
 ENDLIST
 LIST "MPFS_DISCOVERY_KIT::work"
 FILE "<project>\component\work\MPFS_DISCOVERY_KIT\MPFS_DISCOVERY_KIT.v,hdl"
+LIST SynthesisConstraints
+VALUE "<project>\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc,sdc"
+ENDLIST
+LIST TimingConstraints
+VALUE "<project>\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc,sdc"
+ENDLIST
 LIST PNRConstraints
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_KIT_BANK_SETTINGS.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_DISCOVERY_KIT_BOARD_MISC.pdc,io_pdc"
@@ -3546,18 +3547,7 @@ VALUE "<project>\constraint\io\MPFS_DISCOVERY_UARTS.pdc,io_pdc"
 VALUE "<project>\constraint\fp\SW_PLL.pdc,fp_pdc"
 VALUE "<project>\constraint\io\MPFS_LCD.pdc,io_pdc"
 VALUE "<project>\constraint\io\MPFS_CAMERA.pdc,io_pdc"
-ENDLIST
-LIST ProjectState5.1
-LIST Impl1
-ideSYNTHESIS(<project>\synthesis\MPFS_DISCOVERY_KIT.vm,syn_vm)=StateSuccess
-LIST FlowOptions
-UsePhySynth=FALSE
-UseSynth=TRUE
-UseFhbAutoInst=FALSE
-ENDLIST
-Used_File_List
-ENDUsed_File_List
-ENDLIST
+VALUE "<project>\constraint\MPFS_DISCOVERY_KIT_derived_constraints.sdc,sdc"
 ENDLIST
 ENDLIST
 LIST "MPFS_DISCOVERY_KIT_MSS::work"
@@ -3986,18 +3976,6 @@ Used_File_List
 ENDUsed_File_List
 ENDLIST
 ENDLIST
-LIST "MPFS_DISCOVERY_KIT::work"
-LIST Impl1
-ideSYNTHESIS(<project>\synthesis\MPFS_DISCOVERY_KIT.vm,syn_vm)=StateSuccess
-LIST FlowOptions
-UsePhySynth=FALSE
-UseSynth=TRUE
-UseFhbAutoInst=FALSE
-ENDLIST
-Used_File_List
-ENDUsed_File_List
-ENDLIST
-ENDLIST
 LIST "PF_IOD_GENERIC_RX_C0_TR_PF_IOD_GENERIC_RX_C0_TR_0_COREBCLKSCLKALIGN::work"
 LIST Impl1
 ideSTIMULUS=StateSuccess
@@ -4025,20 +4003,12 @@ LIST OpenedFileList
 ORIENTATION;HORIZONTAL
 Reports;Reports;0
 ReportsCurrentItem;Run Programming Action:MPFS_DISCOVERY_KIT_PROGRAM.log
-HDL;hdl\line_smoother.v;0
-SmartDesign;CAM_IOD_TIP_TOP;0
-SmartDesign;IMX219_IF_TOP;0
-SmartDesign;CAMERA_DDR;0
-SmartDesign;FIC_3_PERIPHERALS;0
-HDL;constraint\io\MPFS_CAMERA.pdc;0
-SmartDesign;DDR_Write;0
-SmartDesign;MPFS_DISCOVERY_KIT;0
 Constraint Manager;Constraint Manager;0
-StartPage;StartPage;0
-SmartDesign;MSS_WRAPPER;0
-SmartDesign;CLOCKS_AND_RESETS;0
-SmartDesign;FIC_0_PERIPHERALS;0
-ACTIVEVIEW;IMX219_IF_TOP
+SmartDesign;MPFS_DISCOVERY_KIT;0
+SmartDesign;CAMERA_DDR;0
+HDL;constraint\io\MPFS_LCD.pdc;0
+SmartDesign;FIC_3_PERIPHERALS;0
+ACTIVEVIEW;Constraint Manager
 ENDLIST
 LIST ModuleSubBlockList
 LIST "APB_ARBITER::work","hdl\apb_arbiter.v","FALSE","FALSE"

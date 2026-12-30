@@ -1,6 +1,6 @@
 Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
 
-Date      :  Tue Dec 29 10:57:38 2026
+Date      :  Wed Dec 30 11:54:44 2026
 Project   :  C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY
 Component :  MPFS_DISCOVERY_KIT
 Family    :  PolarFireSoC

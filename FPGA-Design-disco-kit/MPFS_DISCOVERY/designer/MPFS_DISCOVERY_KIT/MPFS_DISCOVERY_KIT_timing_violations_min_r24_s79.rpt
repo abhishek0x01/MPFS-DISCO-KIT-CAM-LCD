@@ -1,0 +1,919 @@
+Timing Violation Report Min Delay Analysis
+
+SmartTime Version 2025.2
+Microchip Technology Inc. - Microchip Libero Software Release 2025.2 (Version 2025.2.0.14)
+Date: Wed Dec 30 13:08:31 2026
+
+
+Design: MPFS_DISCOVERY_KIT
+Family: PolarFireSoC
+Die: MPFS095T
+Package: FCSG325
+Temperature Range: 0 - 100 C
+Voltage Range: 0.97 - 1.03 V
+Speed Grade: -1
+Design State: Post-Layout
+Data source: Production
+Multi Corner Report Operating Conditions: slow_lv_lt,fast_hv_lt,slow_lv_ht
+
+
+Path 1
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[9]:D
+  Delay (ns):              0.222
+  Slack (ns):             -7.731
+  Arrival (ns):            3.323
+  Required (ns):          11.054
+  Operating Conditions: slow_lv_ht
+
+Path 2
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[2]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[2]:D
+  Delay (ns):              0.235
+  Slack (ns):             -7.722
+  Arrival (ns):            3.344
+  Required (ns):          11.066
+  Operating Conditions: slow_lv_ht
+
+Path 3
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wbin[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[10]:D
+  Delay (ns):              0.228
+  Slack (ns):             -7.718
+  Arrival (ns):            3.342
+  Required (ns):          11.060
+  Operating Conditions: slow_lv_ht
+
+Path 4
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[1]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[1]:D
+  Delay (ns):              0.241
+  Slack (ns):             -7.717
+  Arrival (ns):            3.350
+  Required (ns):          11.067
+  Operating Conditions: slow_lv_ht
+
+Path 5
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[4]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[4]:D
+  Delay (ns):              0.241
+  Slack (ns):             -7.716
+  Arrival (ns):            3.344
+  Required (ns):          11.060
+  Operating Conditions: slow_lv_ht
+
+Path 6
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[0]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[0]:D
+  Delay (ns):              0.247
+  Slack (ns):             -7.716
+  Arrival (ns):            3.348
+  Required (ns):          11.064
+  Operating Conditions: slow_lv_ht
+
+Path 7
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[7]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[7]:D
+  Delay (ns):              0.244
+  Slack (ns):             -7.712
+  Arrival (ns):            3.346
+  Required (ns):          11.058
+  Operating Conditions: slow_lv_ht
+
+Path 8
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[3]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[3]:D
+  Delay (ns):              0.246
+  Slack (ns):             -7.711
+  Arrival (ns):            3.349
+  Required (ns):          11.060
+  Operating Conditions: slow_lv_ht
+
+Path 9
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[5]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[5]:D
+  Delay (ns):              0.301
+  Slack (ns):             -7.659
+  Arrival (ns):            3.403
+  Required (ns):          11.062
+  Operating Conditions: slow_lv_ht
+
+Path 10
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[6]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[6]:D
+  Delay (ns):              0.302
+  Slack (ns):             -7.658
+  Arrival (ns):            3.404
+  Required (ns):          11.062
+  Operating Conditions: slow_lv_ht
+
+Path 11
+  From: CAMERA_DDR_1/DDR_Write_0/video_fifo_0/wptr[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/video_fifo_0/rwptr1[8]:D
+  Delay (ns):              0.316
+  Slack (ns):             -7.643
+  Arrival (ns):            3.417
+  Required (ns):          11.060
+  Operating Conditions: slow_lv_ht
+
+Path 12
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[3]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:D
+  Delay (ns):              0.405
+  Slack (ns):             -7.533
+  Arrival (ns):            3.499
+  Required (ns):          11.032
+  Operating Conditions: slow_lv_ht
+
+Path 13
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[7]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:D
+  Delay (ns):              0.469
+  Slack (ns):             -7.478
+  Arrival (ns):            3.563
+  Required (ns):          11.041
+  Operating Conditions: slow_lv_ht
+
+Path 14
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:D
+  Delay (ns):              0.476
+  Slack (ns):             -7.462
+  Arrival (ns):            3.570
+  Required (ns):          11.032
+  Operating Conditions: slow_lv_ht
+
+Path 15
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:D
+  Delay (ns):              0.488
+  Slack (ns):             -7.456
+  Arrival (ns):            3.582
+  Required (ns):          11.038
+  Operating Conditions: slow_lv_ht
+
+Path 16
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[6]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[3]:D
+  Delay (ns):              0.491
+  Slack (ns):             -7.453
+  Arrival (ns):            3.587
+  Required (ns):          11.040
+  Operating Conditions: slow_lv_ht
+
+Path 17
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[4]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:D
+  Delay (ns):              0.501
+  Slack (ns):             -7.445
+  Arrival (ns):            3.597
+  Required (ns):          11.042
+  Operating Conditions: slow_lv_ht
+
+Path 18
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:D
+  Delay (ns):              0.501
+  Slack (ns):             -7.445
+  Arrival (ns):            3.597
+  Required (ns):          11.042
+  Operating Conditions: slow_lv_ht
+
+Path 19
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_0/s_cam_fault:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_start_dly1:D
+  Delay (ns):              0.517
+  Slack (ns):             -7.444
+  Arrival (ns):            3.602
+  Required (ns):          11.046
+  Operating Conditions: slow_lv_ht
+
+Path 20
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_0/s_ddr_start:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_start_dly1:D
+  Delay (ns):              0.509
+  Slack (ns):             -7.443
+  Arrival (ns):            3.603
+  Required (ns):          11.046
+  Operating Conditions: slow_lv_ht
+
+Path 21
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:D
+  Delay (ns):              0.499
+  Slack (ns):             -7.438
+  Arrival (ns):            3.594
+  Required (ns):          11.032
+  Operating Conditions: slow_lv_ht
+
+Path 22
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:D
+  Delay (ns):              0.515
+  Slack (ns):             -7.431
+  Arrival (ns):            3.610
+  Required (ns):          11.041
+  Operating Conditions: slow_lv_ht
+
+Path 23
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[5]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[2]:D
+  Delay (ns):              0.541
+  Slack (ns):             -7.402
+  Arrival (ns):            3.637
+  Required (ns):          11.039
+  Operating Conditions: slow_lv_ht
+
+Path 24
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:D
+  Delay (ns):              0.545
+  Slack (ns):             -7.401
+  Arrival (ns):            3.640
+  Required (ns):          11.041
+  Operating Conditions: slow_lv_ht
+
+Path 25
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:D
+  Delay (ns):              0.598
+  Slack (ns):             -7.349
+  Arrival (ns):            3.693
+  Required (ns):          11.042
+  Operating Conditions: slow_lv_ht
+
+Path 26
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              0.982
+  Slack (ns):             -6.847
+  Arrival (ns):            4.078
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 27
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              0.991
+  Slack (ns):             -6.847
+  Arrival (ns):            4.087
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 28
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              0.982
+  Slack (ns):             -6.847
+  Arrival (ns):            4.078
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 29
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              0.982
+  Slack (ns):             -6.847
+  Arrival (ns):            4.078
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 30
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.003
+  Slack (ns):             -6.836
+  Arrival (ns):            4.099
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 31
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.012
+  Slack (ns):             -6.823
+  Arrival (ns):            4.108
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 32
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.013
+  Slack (ns):             -6.817
+  Arrival (ns):            4.108
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 33
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.022
+  Slack (ns):             -6.817
+  Arrival (ns):            4.117
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 34
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.013
+  Slack (ns):             -6.817
+  Arrival (ns):            4.108
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 35
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.013
+  Slack (ns):             -6.817
+  Arrival (ns):            4.108
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 36
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.034
+  Slack (ns):             -6.806
+  Arrival (ns):            4.129
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 37
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.027
+  Slack (ns):             -6.804
+  Arrival (ns):            4.121
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 38
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.036
+  Slack (ns):             -6.804
+  Arrival (ns):            4.130
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 39
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.027
+  Slack (ns):             -6.804
+  Arrival (ns):            4.121
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 40
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.027
+  Slack (ns):             -6.804
+  Arrival (ns):            4.121
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 41
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.029
+  Slack (ns):             -6.801
+  Arrival (ns):            4.124
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 42
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.038
+  Slack (ns):             -6.801
+  Arrival (ns):            4.133
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 43
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.029
+  Slack (ns):             -6.801
+  Arrival (ns):            4.124
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 44
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.029
+  Slack (ns):             -6.801
+  Arrival (ns):            4.124
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 45
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.048
+  Slack (ns):             -6.793
+  Arrival (ns):            4.142
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 46
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.043
+  Slack (ns):             -6.793
+  Arrival (ns):            4.138
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 47
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.050
+  Slack (ns):             -6.790
+  Arrival (ns):            4.145
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 48
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.041
+  Slack (ns):             -6.789
+  Arrival (ns):            4.136
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 49
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.050
+  Slack (ns):             -6.789
+  Arrival (ns):            4.145
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 50
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.041
+  Slack (ns):             -6.789
+  Arrival (ns):            4.136
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 51
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.041
+  Slack (ns):             -6.789
+  Arrival (ns):            4.136
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 52
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.057
+  Slack (ns):             -6.780
+  Arrival (ns):            4.151
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 53
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.062
+  Slack (ns):             -6.778
+  Arrival (ns):            4.157
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 54
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.059
+  Slack (ns):             -6.777
+  Arrival (ns):            4.154
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 55
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:EN
+  Delay (ns):              1.069
+  Slack (ns):             -6.770
+  Arrival (ns):            4.165
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 56
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:EN
+  Delay (ns):              1.069
+  Slack (ns):             -6.769
+  Arrival (ns):            4.165
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 57
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:EN
+  Delay (ns):              1.070
+  Slack (ns):             -6.769
+  Arrival (ns):            4.166
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 58
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:EN
+  Delay (ns):              1.070
+  Slack (ns):             -6.768
+  Arrival (ns):            4.166
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 59
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.071
+  Slack (ns):             -6.765
+  Arrival (ns):            4.166
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 60
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.075
+  Slack (ns):             -6.755
+  Arrival (ns):            4.170
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 61
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.084
+  Slack (ns):             -6.755
+  Arrival (ns):            4.179
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 62
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.075
+  Slack (ns):             -6.755
+  Arrival (ns):            4.170
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 63
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.075
+  Slack (ns):             -6.755
+  Arrival (ns):            4.170
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 64
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.096
+  Slack (ns):             -6.744
+  Arrival (ns):            4.191
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 65
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:EN
+  Delay (ns):              1.100
+  Slack (ns):             -6.740
+  Arrival (ns):            4.195
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 66
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:EN
+  Delay (ns):              1.100
+  Slack (ns):             -6.739
+  Arrival (ns):            4.195
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 67
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:EN
+  Delay (ns):              1.101
+  Slack (ns):             -6.739
+  Arrival (ns):            4.196
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 68
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.093
+  Slack (ns):             -6.738
+  Arrival (ns):            4.187
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 69
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.102
+  Slack (ns):             -6.738
+  Arrival (ns):            4.196
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 70
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.093
+  Slack (ns):             -6.738
+  Arrival (ns):            4.187
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 71
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.093
+  Slack (ns):             -6.738
+  Arrival (ns):            4.187
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 72
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[11]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:EN
+  Delay (ns):              1.101
+  Slack (ns):             -6.738
+  Arrival (ns):            4.196
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 73
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.105
+  Slack (ns):             -6.731
+  Arrival (ns):            4.200
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 74
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.114
+  Slack (ns):             -6.727
+  Arrival (ns):            4.208
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 75
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:EN
+  Delay (ns):              1.114
+  Slack (ns):             -6.727
+  Arrival (ns):            4.208
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 76
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:EN
+  Delay (ns):              1.114
+  Slack (ns):             -6.726
+  Arrival (ns):            4.208
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 77
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:EN
+  Delay (ns):              1.115
+  Slack (ns):             -6.726
+  Arrival (ns):            4.209
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 78
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[15]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:EN
+  Delay (ns):              1.115
+  Slack (ns):             -6.725
+  Arrival (ns):            4.209
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 79
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:EN
+  Delay (ns):              1.116
+  Slack (ns):             -6.724
+  Arrival (ns):            4.211
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 80
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:EN
+  Delay (ns):              1.116
+  Slack (ns):             -6.723
+  Arrival (ns):            4.211
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 81
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:EN
+  Delay (ns):              1.117
+  Slack (ns):             -6.723
+  Arrival (ns):            4.212
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 82
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[12]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:EN
+  Delay (ns):              1.117
+  Slack (ns):             -6.722
+  Arrival (ns):            4.212
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 83
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_0/frame_valid_gen:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_frame_valid_dly1:D
+  Delay (ns):              1.244
+  Slack (ns):             -6.720
+  Arrival (ns):            4.329
+  Required (ns):          11.049
+  Operating Conditions: slow_lv_ht
+
+Path 84
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[9]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.123
+  Slack (ns):             -6.714
+  Arrival (ns):            4.217
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+
+Path 85
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:EN
+  Delay (ns):              1.128
+  Slack (ns):             -6.712
+  Arrival (ns):            4.223
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 86
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:EN
+  Delay (ns):              1.128
+  Slack (ns):             -6.711
+  Arrival (ns):            4.223
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 87
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:EN
+  Delay (ns):              1.129
+  Slack (ns):             -6.711
+  Arrival (ns):            4.224
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 88
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[13]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:EN
+  Delay (ns):              1.129
+  Slack (ns):             -6.710
+  Arrival (ns):            4.224
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 89
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[9]:EN
+  Delay (ns):              1.135
+  Slack (ns):             -6.696
+  Arrival (ns):            4.229
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 90
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[8]:EN
+  Delay (ns):              1.144
+  Slack (ns):             -6.696
+  Arrival (ns):            4.238
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 91
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[5]:EN
+  Delay (ns):              1.135
+  Slack (ns):             -6.696
+  Arrival (ns):            4.229
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 92
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[0]:EN
+  Delay (ns):              1.135
+  Slack (ns):             -6.696
+  Arrival (ns):            4.229
+  Required (ns):          10.925
+  Operating Conditions: slow_lv_ht
+
+Path 93
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[3]:EN
+  Delay (ns):              1.145
+  Slack (ns):             -6.692
+  Arrival (ns):            4.241
+  Required (ns):          10.933
+  Operating Conditions: slow_lv_ht
+
+Path 94
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[10]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[2]:EN
+  Delay (ns):              1.144
+  Slack (ns):             -6.692
+  Arrival (ns):            4.240
+  Required (ns):          10.932
+  Operating Conditions: slow_lv_ht
+
+Path 95
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[11]:EN
+  Delay (ns):              1.156
+  Slack (ns):             -6.685
+  Arrival (ns):            4.250
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 96
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[7]:EN
+  Delay (ns):              1.162
+  Slack (ns):             -6.678
+  Arrival (ns):            4.257
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 97
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[4]:EN
+  Delay (ns):              1.162
+  Slack (ns):             -6.677
+  Arrival (ns):            4.257
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 98
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[1]:EN
+  Delay (ns):              1.163
+  Slack (ns):             -6.677
+  Arrival (ns):            4.258
+  Required (ns):          10.935
+  Operating Conditions: slow_lv_ht
+
+Path 99
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[14]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[10]:EN
+  Delay (ns):              1.163
+  Slack (ns):             -6.676
+  Arrival (ns):            4.258
+  Required (ns):          10.934
+  Operating Conditions: slow_lv_ht
+
+Path 100
+  From: CAMERA_DDR_1/DDR_Write_0/data_packer_SDI_TX_0/s_h_count_latch[8]:CLK
+  To:   CAMERA_DDR_1/DDR_Write_0/DDR_write_controller_0/s_count_max[6]:EN
+  Delay (ns):              1.165
+  Slack (ns):             -6.672
+  Arrival (ns):            4.259
+  Required (ns):          10.931
+  Operating Conditions: slow_lv_ht
+

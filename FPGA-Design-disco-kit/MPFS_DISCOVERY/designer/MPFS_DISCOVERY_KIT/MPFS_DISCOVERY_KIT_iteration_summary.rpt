@@ -182,3 +182,57 @@
           56        55    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r19_s56.rpt  MPFS_DISCOVERY_KIT_r19_s56
           57        56    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r19_s57.rpt  MPFS_DISCOVERY_KIT_r19_s57
           58        57    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r19_s58.rpt  MPFS_DISCOVERY_KIT_r19_s58
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 20   DATE: 10:21:13 30-Dec-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 59 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          59        58    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r20_s59.rpt  MPFS_DISCOVERY_KIT_r20_s59
+          60        59    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r20_s60.rpt  MPFS_DISCOVERY_KIT_r20_s60
+          61        60    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r20_s61.rpt  MPFS_DISCOVERY_KIT_r20_s61
+          62        61    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r20_s62.rpt  MPFS_DISCOVERY_KIT_r20_s62
+          63        62    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r20_s63.rpt  MPFS_DISCOVERY_KIT_r20_s63
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 21   DATE: 10:29:20 30-Dec-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 64 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          64        63    N/A                Layout failed  MPFS_DISCOVERY_KIT_timing_violations_max_r21_s64.rpt  MPFS_DISCOVERY_KIT_r21_s64
+          65        64    N/A               Layout aborted  MPFS_DISCOVERY_KIT_timing_violations_max_r21_s65.rpt  MPFS_DISCOVERY_KIT_r21_s65
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 22   DATE: 10:30:36 30-Dec-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 66 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          66        65    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r22_s66.rpt  MPFS_DISCOVERY_KIT_r22_s66
+          67        66    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r22_s67.rpt  MPFS_DISCOVERY_KIT_r22_s67
+          68        67    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r22_s68.rpt  MPFS_DISCOVERY_KIT_r22_s68
+          69        68    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r22_s69.rpt  MPFS_DISCOVERY_KIT_r22_s69
+          70        69    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r22_s70.rpt  MPFS_DISCOVERY_KIT_r22_s70
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 23   DATE: 11:25:43 30-Dec-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 71 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          71        70    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r23_s71.rpt  MPFS_DISCOVERY_KIT_r23_s71
+          72        71    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r23_s72.rpt  MPFS_DISCOVERY_KIT_r23_s72
+          73        72    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r23_s73.rpt  MPFS_DISCOVERY_KIT_r23_s73
+          74        73    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r23_s74.rpt  MPFS_DISCOVERY_KIT_r23_s74
+          75        74    N/A               Compare failed  MPFS_DISCOVERY_KIT_timing_violations_max_r23_s75.rpt  MPFS_DISCOVERY_KIT_r23_s75
+#------------------------------------------------------------------------------------------------------------------------------------------
+# RUN NUMBER: 24   DATE: 12:27:17 30-Dec-2026
+# INVOKED AS: C:/Microchip/Libero_SoC_2025.2/Libero_SoC/Designer/bin/libero.exe extended_run_lib.tcl -skip_open_project -root {C:\CAM-LCD-disco-kit\FPGA-Design-disco-kit\MPFS_DISCOVERY\designer\MPFS_DISCOVERY_KIT} -n 5 -starting_seed_index 76 -compare_criteria violations -analysis max -slack_criteria worst -stop_on_success
+#------------------------------------------------------------------------------------------------------------------------------------------
+# Seed Index  Seed      Maximum Delay        Worst Slack  Report Analyzed                                Saved Design
+# ==========  ========  ===============  ===============  =============================================  ===================================
+          76        75    N/A                       -9.229  MPFS_DISCOVERY_KIT_timing_violations_max_r24_s76.rpt  MPFS_DISCOVERY_KIT_r24_s76
+          77        76    N/A                       -9.019  MPFS_DISCOVERY_KIT_timing_violations_max_r24_s77.rpt  MPFS_DISCOVERY_KIT_r24_s77
+          78        77    N/A                       -8.958  MPFS_DISCOVERY_KIT_timing_violations_max_r24_s78.rpt  MPFS_DISCOVERY_KIT_r24_s78
+          79        78    N/A                       -8.952  MPFS_DISCOVERY_KIT_timing_violations_max_r24_s79.rpt  MPFS_DISCOVERY_KIT_r24_s79
+          80        79    N/A                       -8.855  MPFS_DISCOVERY_KIT_timing_violations_max_r24_s80.rpt  MPFS_DISCOVERY_KIT_r24_s80
+  The best result MPFS_DISCOVERY_KIT_r24_s80 has been saved into the project.
+

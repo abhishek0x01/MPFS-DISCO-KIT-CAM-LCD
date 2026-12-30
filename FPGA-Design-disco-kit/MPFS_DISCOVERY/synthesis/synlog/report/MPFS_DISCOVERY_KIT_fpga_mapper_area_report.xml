@@ -13,7 +13,7 @@ The file contains the area information from mapper to be displayed as part of th
 <title>Hierarchical Area Report</title>
 </report_link>
 <parameter tooltip="Total Carry Cells used" name="Carry Cells">
-<data>5247</data>
+<data>5087</data>
 </parameter>
 <parameter tooltip="Total Sequential Cells used" name="Sequential Cells">
 <data>17441</data>
@@ -22,7 +22,7 @@ The file contains the area information from mapper to be displayed as part of th
 <data>24</data>
 </parameter>
 <parameter tooltip="Total I/O Cells used" name="I/O Cells">
-<data>136</data>
+<data>130</data>
 </parameter>
 <parameter tooltip="Total Global Clock Buffers used" name="Global Clock Buffers">
 <data>17</data>
@@ -34,6 +34,6 @@ The file contains the area information from mapper to be displayed as part of th
 <data>67</data>
 </parameter>
 <parameter tcl_name="total_luts" tooltip="Total LUTs used" name="LUTs">
-<data>22180</data>
+<data>22312</data>
 </parameter>
 </report_table>

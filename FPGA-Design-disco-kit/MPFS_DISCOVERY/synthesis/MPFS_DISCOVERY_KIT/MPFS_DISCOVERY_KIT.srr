@@ -1,4 +1,4 @@
-# Tue Dec 29 16:27:15 2026
+# Wed Dec 30 12:23:55 2026
 
 
 Copyright (C) 1994-2025 Synopsys, Inc.
@@ -50,42 +50,42 @@ Finished loading timing files (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h
 
 @N: MF105 |Performing bottom-up mapping of Top level view:work.MPFS_DISCOVERY_KIT(verilog) 
 
-Start loading ILMs (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 452MB peak: 452MB)
+Start loading ILMs (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 455MB peak: 455MB)
 
 
 Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
 
-Start creating ILM for FPGA CAMERA_DDR (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:02s; Memory used current: 477MB peak: 477MB)
+Start creating ILM for FPGA CAMERA_DDR (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 480MB peak: 480MB)
 
 
-Finished creating ILM for FPGA CAMERA_DDR (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 477MB peak: 477MB)
+Finished creating ILM for FPGA CAMERA_DDR (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 480MB peak: 481MB)
 
 
-Start creating ILM for FPGA DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 404MB peak: 478MB)
+Start creating ILM for FPGA DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 407MB peak: 481MB)
 
 
-Finished creating ILM for FPGA DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 404MB peak: 478MB)
+Finished creating ILM for FPGA DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 407MB peak: 481MB)
 
 
-Start creating ILM for FPGA COREAXI4INTERCONNECT_Z36_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 411MB peak: 478MB)
+Start creating ILM for FPGA COREAXI4INTERCONNECT_Z36_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 413MB peak: 481MB)
 
 
-Finished creating ILM for FPGA COREAXI4INTERCONNECT_Z36_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 411MB peak: 478MB)
+Finished creating ILM for FPGA COREAXI4INTERCONNECT_Z36_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 413MB peak: 481MB)
 
 
-Start creating ILM for FPGA COREAXI4INTERCONNECT_Z63_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 406MB peak: 478MB)
+Start creating ILM for FPGA COREAXI4INTERCONNECT_Z63_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 409MB peak: 481MB)
 
 
-Finished creating ILM for FPGA COREAXI4INTERCONNECT_Z63_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 406MB peak: 478MB)
+Finished creating ILM for FPGA COREAXI4INTERCONNECT_Z63_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 409MB peak: 481MB)
 
 
-Start creating ILM for FPGA miv_ihc_core_Z93_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 372MB peak: 478MB)
+Start creating ILM for FPGA miv_ihc_core_Z93_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 375MB peak: 481MB)
 
 
-Finished creating ILM for FPGA miv_ihc_core_Z93_layer0 (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:03s; Memory used current: 372MB peak: 478MB)
+Finished creating ILM for FPGA miv_ihc_core_Z93_layer0 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 375MB peak: 481MB)
 
 
-Finished loading ILMs (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 372MB peak: 478MB)
+Finished loading ILMs (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 375MB peak: 481MB)
 
 
 Begin compile point sub-process log
@@ -94,7 +94,7 @@ Begin compile point sub-process log
 		 RTL and/or Constraints changed.
 
 
-Starting Optimization and Mapping (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 372MB peak: 478MB)
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:04s; Memory used current: 375MB peak: 481MB)
 
 @N: MO111 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram.v":166:30:166:38|Tristate driver FAULT_DET (in view: work.MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0(verilog)) on net FAULT_DET (in view: work.MSS_LSRAM_COREAXI4SRAM_0_COREAXI4SRAM_Z81_layer0(verilog)) has its enable tied to GND.
 @N: MO111 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram.v":166:30:166:38|Tristate driver FAULT_DET (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0(verilog)) on net FAULT_DET (in view: work.PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_COREAXI4SRAM_Z83_layer0(verilog)) has its enable tied to GND.
@@ -123,10 +123,10 @@ Starting Optimization and Mapping (Real Time elapsed 0h:00m:04s; CPU Time elapse
 @W: BN132 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":464:0:464:5|Removing sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[4].APB_32.edge_both[4] because it is equivalent to instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[4].APB_32.edge_neg[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
 @W: BN132 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":424:0:424:5|Removing sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[4].APB_32.edge_pos[4] because it is equivalent to instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1.GEN_BITS[4].APB_32.edge_neg[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
 
-Finished RTL optimizations (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 371MB peak: 478MB)
+Finished RTL optimizations (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 384MB peak: 481MB)
 
 
-Starting area decomp  (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 371MB peak: 478MB)
+Starting area decomp  (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:10s; Memory used current: 384MB peak: 481MB)
 
 Encoding state machine U_DMAController.extDscrptrFetchFSM_inst.currState[7:0] (in view: work.DMA_CONTROLLER_DMA_CONTROLLER_0_COREAXI4DMACONTROLLER_Z34_layer0(verilog))
 original code -> new code
@@ -267,10 +267,10 @@ original code -> new code
    101 -> 0100000
    110 -> 1000000
 
-Finished area decomp  (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:16s; Memory used current: 380MB peak: 478MB)
+Finished area decomp  (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:15s; Memory used current: 388MB peak: 481MB)
 
 
-Starting factoring (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:16s; Memory used current: 379MB peak: 478MB)
+Starting factoring (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:16s; Memory used current: 388MB peak: 481MB)
 
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":628:6:628:11|Removing sequential instance COREAXI4SRAM_0.genblk1\.genblk1\.U_MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1\.waddr_aligned_load_r[0] (in view: work.MSS_LSRAM(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\mss_lsram\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":628:6:628:11|Removing sequential instance COREAXI4SRAM_0.genblk1\.genblk1\.U_MSS_LSRAM_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1\.waddr_aligned_load_r[1] (in view: work.MSS_LSRAM(verilog)) because it does not drive other instances.
@@ -306,7 +306,7 @@ Starting factoring (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:16s; M
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":628:6:628:11|Removing sequential instance COREAXI4SRAM_0.genblk1\.genblk1\.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1\.waddr_aligned_load_r[17] (in view: work.PF_SRAM_AHBL_AXI_C0(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\pf_sram_ahbl_axi_c0\coreaxi4sram_0\rtl\vlog\core\coreaxi4sram_mainctrl.v":628:6:628:11|Removing sequential instance COREAXI4SRAM_0.genblk1\.genblk1\.U_PF_SRAM_AHBL_AXI_C0_COREAXI4SRAM_0_CoreAXI4SRAM_MAINCTRL.genblk1\.waddr_aligned_load_r[18] (in view: work.PF_SRAM_AHBL_AXI_C0(verilog)) because it does not drive other instances.
 
-Finished factoring (Real Time elapsed 0h:00m:18s; CPU Time elapsed 0h:00m:18s; Memory used current: 396MB peak: 478MB)
+Finished factoring (Real Time elapsed 0h:00m:17s; CPU Time elapsed 0h:00m:17s; Memory used current: 398MB peak: 481MB)
 
 
 Available hyper_sources - for debug and ip models
@@ -314,28 +314,35 @@ Available hyper_sources - for debug and ip models
 
 NConnInternalConnection caching is on
 
-Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:21s; CPU Time elapsed 0h:00m:20s; Memory used current: 384MB peak: 478MB)
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:20s; CPU Time elapsed 0h:00m:19s; Memory used current: 392MB peak: 481MB)
 
 
-Starting Early Timing Optimization (Real Time elapsed 0h:00m:23s; CPU Time elapsed 0h:00m:23s; Memory used current: 388MB peak: 478MB)
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:22s; CPU Time elapsed 0h:00m:21s; Memory used current: 394MB peak: 481MB)
 
 
-Finished Early Timing Optimization (Real Time elapsed 0h:00m:27s; CPU Time elapsed 0h:00m:27s; Memory used current: 388MB peak: 478MB)
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:24s; CPU Time elapsed 0h:00m:24s; Memory used current: 394MB peak: 481MB)
 
 
-Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:28s; CPU Time elapsed 0h:00m:27s; Memory used current: 388MB peak: 478MB)
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:25s; CPU Time elapsed 0h:00m:25s; Memory used current: 394MB peak: 481MB)
 
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\corei2c\7.2.101\rtl\vlog\core\corei2creal.v":1890:3:1890:8|Removing sequential instance FIC_3_PERIPHERALS_0.CORE_I2C_C0_0_WRAPPER_1.COREI2C_C0_0.COREI2C_C0_0.I2C_NUM_GENERATION\[0\]\.ui2c.fsmsync[7] (in view: work.MPFS_DISCOVERY_KIT(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\actel\directcore\corespi\5.2.104\rtl\vlog\core\spi_chanctrl.v":286:0:286:5|Removing sequential instance FIC_3_PERIPHERALS_0.SPI_FOR_7_SEG_0.SPI_FOR_7_SEG_0.USPI.UCC.spi_clk_next (in view: work.MPFS_DISCOVERY_KIT(verilog)) because it does not drive other instances.
 
-Finished preparing to map (Real Time elapsed 0h:00m:30s; CPU Time elapsed 0h:00m:30s; Memory used current: 390MB peak: 478MB)
+Finished preparing to map (Real Time elapsed 0h:00m:28s; CPU Time elapsed 0h:00m:28s; Memory used current: 385MB peak: 481MB)
 
 
-Finished technology mapping (Real Time elapsed 0h:00m:32s; CPU Time elapsed 0h:00m:31s; Memory used current: 449MB peak: 478MB)
+Finished technology mapping (Real Time elapsed 0h:00m:30s; CPU Time elapsed 0h:00m:30s; Memory used current: 437MB peak: 481MB)
 
 Pass		 CPU time		Worst Slack		Luts / Registers
 ------------------------------------------------------------
-   1		0h:00m:32s		     1.09ns		3090 /      2241
+   1		0h:00m:31s		    -0.56ns		3086 /      2241
+   2		0h:00m:31s		    -0.56ns		3034 /      2241
+
+   3		0h:00m:33s		    -0.56ns		3034 /      2241
+
+
+   4		0h:00m:35s		    -0.97ns		3038 /      2241
+   5		0h:00m:36s		    -0.55ns		3038 /      2241
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":444:0:444:5|Removing sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1\.GEN_BITS\[6\]\.APB_32\.edge_neg[6] (in view: work.MPFS_DISCOVERY_KIT(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":424:0:424:5|Removing sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1\.GEN_BITS\[5\]\.APB_32\.edge_pos[5] (in view: work.MPFS_DISCOVERY_KIT(verilog)) because it does not drive other instances.
 @N: BN362 :"c:\cam-lcd-disco-kit\fpga-design-disco-kit\mpfs_discovery\component\work\gpio\gpio_0\rtl\vlog\core\coregpio.v":444:0:444:5|Removing sequential instance FIC_3_PERIPHERALS_0.COREGPIO_C0.GPIO_0.xhdl1\.GEN_BITS\[4\]\.APB_32\.edge_neg[4] (in view: work.MPFS_DISCOVERY_KIT(verilog)) because it does not drive other instances.
@@ -370,10 +377,10 @@ Added 0 Cells via replication
 	Added 0 Sequential Cells via replication
 	Added 0 Combinational Cells via replication
 
-Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:36s; CPU Time elapsed 0h:00m:36s; Memory used current: 450MB peak: 478MB)
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:39s; CPU Time elapsed 0h:00m:39s; Memory used current: 439MB peak: 481MB)
 
 
-Finished restoring hierarchy (Real Time elapsed 0h:00m:37s; CPU Time elapsed 0h:00m:37s; Memory used current: 453MB peak: 478MB)
+Finished restoring hierarchy (Real Time elapsed 0h:00m:41s; CPU Time elapsed 0h:00m:40s; Memory used current: 442MB peak: 481MB)
 
 
 End compile point sub-process log
@@ -387,7 +394,7 @@ Name                   Status       Reason
 MPFS_DISCOVERY_KIT     Remapped     Design changed
 ==================================================
 
-Process took 0h:00m:37s realtime, 0h:00m:37s cputime
-# Tue Dec 29 16:27:53 2026
+Process took 0h:00m:41s realtime, 0h:00m:41s cputime
+# Wed Dec 30 12:24:37 2026
 
 ###########################################################]
